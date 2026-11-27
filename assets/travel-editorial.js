@@ -43,6 +43,8 @@
   const search = document.querySelector('.archive-search');
   if (!search) return;
   const query = document.getElementById('travel-query');
+  const initialQuery = new URLSearchParams(location.search).get('q')?.trim();
+  if (initialQuery && initialQuery !== '{search_term_string}') query.value = initialQuery;
   const country = document.getElementById('travel-country');
   const cards = [...document.querySelectorAll('.archive-section .post-card')];
   const topicButtons = [...document.querySelectorAll('[data-filter-topic]')];

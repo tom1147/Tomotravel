@@ -129,6 +129,7 @@
 /blog/cebu2nd2.html /cebu2nd2 301!
 /category/philippines-ktv /ktv/indexktv 301!
 /blog/category/cebu /blog 301!
+/search /blog#articles 301!
 /author/tomo /#about 301!
 /tomogame_v1.0/index.html /tomogame_v1.0/ 301!
 /scripts/* /404.html 404!

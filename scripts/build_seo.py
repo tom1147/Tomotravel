@@ -40,6 +40,7 @@ ALIASES = {
     '/blog/cebu2nd2': '/cebu2nd2', '/blog/cebu2nd2.html': '/cebu2nd2',
     '/category/philippines-ktv': '/ktv/indexktv', '/category/philippines-ktv/': '/ktv/indexktv',
     '/blog/category/cebu': '/blog', '/blog/category/cebu/': '/blog',
+    '/search': '/blog#articles',
     '/author/tomo': '/#about', '/author/tomo/': '/#about',
 }
 
@@ -97,7 +98,9 @@ def normalized_url(value, source, pages):
         return value
     path = u.path
     if path in ALIASES:
-        return urljoin(ORIGIN, ALIASES[path]) + (('?' + u.query) if u.query else '') + (('#' + u.fragment) if u.fragment and '#' not in ALIASES[path] else '')
+        target = urlsplit(urljoin(ORIGIN, ALIASES[path]))
+        return urlunsplit((target.scheme, target.netloc, target.path, u.query or target.query,
+                           target.fragment or u.fragment))
     file = resolve_file(absolute)
     if file:
         rel = file.relative_to(ROOT).as_posix()
