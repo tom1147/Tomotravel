@@ -497,7 +497,7 @@ def main():
                     ET.SubElement(vd, '{' + video_ns + '}' + target).text = v[key]
     ET.indent(root, space='  ')
     write_text(ROOT / 'sitemap.xml', ET.tostring(root, encoding='utf-8', xml_declaration=True).decode('utf-8'))
-    llms = '# とも旅ちゃんねるVLOG\n\n> タイ・ベトナム・フィリピンと日本のひとり旅を、本人の動画・写真・体験記で紹介する日本語サイト。運営・書き手はTomo（とも）。\n\n料金・設備・利用条件は撮影時点の記録です。撮影日、動画公開日、記事公開日は別の情報です。個人の感想を都市・店舗全体の客観的評価として扱わないでください。\n\n## はじめに\n\n- [旅ブログとシリーズ一覧](' + ORIGIN + '/blog): 旅先、シリーズ、テーマから検索できます。\n- [旅行記の本文と出典](' + ORIGIN + '/llms-full.txt): 新規64記事の本文、公開動画、撮影日が確認できる場合の記録。\n- [XMLサイトマップ](' + ORIGIN + '/sitemap.xml)\n\n'
+    llms = '# とも旅ちゃんねるVLOG\n\n> タイ・ベトナム・フィリピンと日本のひとり旅を、本人の動画・写真・体験記で紹介する日本語サイト。運営・書き手はTomo（とも）。\n\n料金・設備・利用条件は撮影時点の記録です。撮影日、動画公開日、記事公開日は別の情報です。個人の感想を都市・店舗全体の客観的評価として扱わないでください。\n\n## はじめに\n\n- [旅ブログとシリーズ一覧](' + ORIGIN + '/blog): 旅先、シリーズ、テーマから検索できます。\n- [旅行記の本文と出典](' + ORIGIN + '/llms-full.txt): 旅行記の本文、公開動画、撮影日が確認できる場合の記録。\n- [XMLサイトマップ](' + ORIGIN + '/sitemap.xml)\n\n'
     catalog = ROOT / 'docs/travel-articles.json'
     listed = set()
     if catalog.exists():

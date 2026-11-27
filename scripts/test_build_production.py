@@ -103,6 +103,38 @@ class BuildProductionTests(unittest.TestCase):
                 else:
                     self.assertEqual(output, (self.root / relative).read_text(encoding='utf-8'))
 
+    def test_new_blog_articles_are_eligible_without_registering_a_path(self):
+        pages = {
+            'blog/later/arrival.html': ('<title>空港から街へ</title>', '', '<h2>町歩き</h2><p>道沿いにKTVの看板があった。</p>', True),
+            'blog/later/jtv.html': ('<title>ＪＴＶ訪問記</title>', '', '<h2>店の様子</h2>', False),
+            'blog/later/lounge.html': ('<title>夜の記録</title>', '', '<h2>K・T・Vの店内へ</h2>', False),
+            'blog/later/night.html': ('<meta content="KTVの店内を取材" name="description">', '', '<h2>夜の記録</h2>', False),
+            'blog/later/visit.html': ('<title>夜の記録</title>', '', '<p>ホテル近くのKTVに入りました。</p>', False),
+            'blog/later/venue.html': ('<title>夜の記録</title>', 'data-adsense="off"', '<h2>撮影の様子</h2>', False),
+            'blog/index.html': ('<title>ブログ一覧</title>', '', '<h2>記事一覧</h2>', False),
+        }
+        for relative, (head, attributes, content, _) in pages.items():
+            path = self.root / relative
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(
+                f"<html><head>{head}</head><body><article {attributes} class='story-prose layout'>"
+                f'{content}<nav>次の記事</nav></article></body></html>',
+                encoding='utf-8',
+            )
+
+        self.build()
+
+        for relative, (_, _, _, eligible) in pages.items():
+            with self.subTest(page=relative):
+                source = (self.root / relative).read_text(encoding='utf-8')
+                output = (self.output / relative).read_text(encoding='utf-8')
+                if eligible:
+                    self.assertEqual(output.count('data-ad-slot='), 1)
+                    self.assertLess(output.index('</nav>'), output.index('data-ad-slot='))
+                    self.assertLess(output.index('data-ad-slot='), output.index('</article>'))
+                else:
+                    self.assertEqual(output, source)
+
     def test_netlify_does_not_clear_other_directories(self):
         for output in [self.root, self.root / 'other', Path(self.temp.name) / 'local-output']:
             with self.subTest(output=output):

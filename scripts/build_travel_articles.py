@@ -154,6 +154,7 @@ def refresh():
         # Keep local source paths and editor-only cautions out of the public dataset.
         fields = ['slug', 'summary', 'lead', 'recordedOn', 'location', 'themes', 'keyFacts', 'sections', 'closing']
         row = {key: draft.get(key) for key in fields}
+        row.update({key: draft[key] for key in ('publishedOn', 'ktvRelated') if key in draft})
         row.update({key: item[key] for key in ['series', 'episode', 'youtubeId', 'youtubeTitle', 'uploadDate']})
         row.update({'file': f"blog/{item['slug']}.html", 'duration': videos[item['youtubeId']]['duration'],
                     'images': [{k: im[k] for k in ['index', 'sectionId', 'time', 'output', 'width', 'height', 'alt', 'processing'] if k in im}
@@ -162,6 +163,12 @@ def refresh():
         rows.append(row)
     rows += freeze_legacy()
     freeze_legacy_index()
+    # Keep articles added after the source archive was frozen.
+    if DATA.exists():
+        saved = {row['slug']: row for row in read_json(DATA)['articles']}
+        for row in rows:
+            saved[row['slug']] = {**saved.get(row['slug'], {}), **row}
+        rows = list(saved.values())
     save_json(DATA, {'publishedOn': PUBLISHED, 'articles': rows})
     # Merge rather than replace metadata used by the existing Cebu/store pages.
     existing = read_json(ROOT / 'scripts/video_metadata.json')
@@ -181,9 +188,11 @@ def footer():
     return '''<footer class="travel-footer"><div class="travel-shell"><a class="footer-brand" href="/">とも旅ちゃんねる</a><p>楽しかったことも、うまくいかなかったことも。自分で歩いた旅を、動画と文章で。</p><nav aria-label="フッターメニュー"><a href="/blog">旅のブログ</a><a href="/videos/">動画一覧</a><a href="/games/">ゲーム</a><a href="https://www.youtube.com/@TomoTravel-PM" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="/sitemap">サイトマップ</a><a href="/privacy-policy">プライバシーポリシー</a></nav><div class="footer-last"><span>© 2026 とも旅ちゃんねるVLOG</span><a href="#top">ページの先頭へ ↑</a></div></div></footer>'''
 
 
-def shell(title, description, body, *, series='', page_type='article', image='', file='blog.html'):
+def shell(title, description, body, *, series='', page_type='article', image='', file='blog.html', published_on=None, modified_on=None):
     style = SERIES.get(series, ('', '', '', 'wide-editorial', 'cobalt-paper', ''))
     series_meta = f'<meta name="travel-series-name" content="{style[0]}"><meta name="travel-series-url" content="{ORIGIN + route(hub_path(series))}">' if series else ''
+    published_on = published_on or PUBLISHED
+    modified_on = modified_on or published_on
     return f'''<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JKY9ZSJK82"></script>
@@ -192,7 +201,7 @@ def shell(title, description, body, *, series='', page_type='article', image='',
 <meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta name="travel-page-type" content="{page_type}">
 {series_meta}
-<meta property="article:published_time" content="{PUBLISHED}"><meta property="article:modified_time" content="{PUBLISHED}">
+<meta property="article:published_time" content="{published_on}"><meta property="article:modified_time" content="{modified_on}">
 <meta property="og:image" content="{ORIGIN + '/' + image.lstrip('/') if image else ORIGIN + '/images/tomoicon.png'}">
 <link rel="canonical" href="{ORIGIN + route(file)}"><link rel="icon" href="/favicon.ico">
 <link rel="stylesheet" href="/assets/travel-editorial.css?v=20261011"><script src="/assets/travel-editorial.js?v=20261011" defer></script>
@@ -234,6 +243,8 @@ def article(row, articles):
     label, english, country, layout, palette, _ = SERIES[row['series']]
     siblings = sorted([r for r in articles if r['series'] == row['series']], key=lambda r: r['episode'])
     seq = next(i for i, r in enumerate(siblings) if r['slug'] == row['slug'])
+    published_on = row.get('publishedOn', PUBLISHED)
+    ad_setting = ' data-adsense="off"' if row.get('ktvRelated') else ''
     date_label = '2日目の記録' if row['slug'] == 'manila3-01' else '撮影'
     record = f'{date_label} <time datetime="{row["recordedOn"]}">{row["recordedOn"].replace("-", ".")}</time>' if row.get('recordedOn') else '動画をもとにした旅の記録'
     mast = f'''<header class="story-opening"><nav class="travel-breadcrumb" aria-label="パンくず"><a href="/blog">旅のブログ</a><span>/</span><a href="{route(hub_path(row['series']))}">{label}</a><span>/</span><span>第{row['episode']}回</span></nav><div class="opening-grid"><div><p class="eyebrow">{english} <span>{row['episode']:02} / {len(siblings):02}</span></p><h1>{esc(row['youtubeTitle'])}</h1></div><div class="opening-note"><p>{esc(row['summary'])}</p><div class="story-byline"><img src="/images/tomoicon.png" alt="" width="32" height="32"><span>とも / Tomo<small>{record}</small></span></div></div></div></header>'''
@@ -263,9 +274,9 @@ def article(row, articles):
     series_links = ''.join(f'<a href="{route(s["file"])}" {"aria-current=page" if s["slug"] == row["slug"] else ""}>第{s["episode"]}回</a>' for s in siblings)
     pic = hero(row)
     source_note = '日本語字幕・本編映像' if row.get('subtitleSource') != 'official-youtube-auto-ja' else '本編映像・YouTubeの日本語自動字幕'
-    source = f'''<section class="story-source" aria-label="記事と写真の出典"><h2>この記録について</h2><p>{source_note}をもとに、Tomoの旅を時系列でまとめました。感想や料金は訪問時のものです。写真は本編から切り出し、一部はAIによる画像補修で国旗・字幕・テロップを除去しています。元映像のプライバシー保護のぼかしは維持しています。</p><p>出典：<a href="https://www.youtube.com/watch?v={row['youtubeId']}" target="_blank" rel="noopener noreferrer">{esc(row['youtubeTitle'])}</a>（動画公開 {japan_date(row['uploadDate']).replace('-', '.')}）</p><p>記事公開・更新 <time datetime="{PUBLISHED}">{PUBLISHED.replace('-', '.')}</time> · 書き手 <a href="/#about">とも / Tomo</a></p></section>'''
-    page = f'''<main id="main-content" class="travel-shell article-main" tabindex="-1">{mast}{video(row)}<div class="reading-grid"><article class="story-prose"><div class="story-intro">{intro}</div><p class="record-note">{esc(row['location'])}の旅行記。掲載情報は撮影時点の体験です。</p><details class="mobile-contents"><summary>この記事の目次</summary>{contents(row)}</details>{''.join(body)}{closing}{notes}{source}<div class="share-line"><button type="button" data-copy-link>記事リンクをコピー</button><span data-copy-status role="status" aria-live="polite"></span></div><nav class="story-next" aria-label="前後の記事">{''.join(prev_next)}</nav></article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="この記事の目次"><h2>この記事の目次</h2>{contents(row)}</nav><div class="rail-series"><p class="eyebrow">TRAVEL SERIES</p><h2><a href="{route(hub_path(row['series']))}">{label}</a></h2><nav aria-label="シリーズの各回">{series_links}</nav><a class="rail-all" href="{route(hub_path(row['series']))}">シリーズ一覧へ →</a></div><a class="rail-game" href="/games/">旅の合間に、ゲームでひと休み ↗</a></div></aside></div></main>'''
-    write_text(ROOT / row['file'], shell(row['youtubeTitle'], row['summary'], page, series=row['series'], image=pic['output'] if pic else '', file=row['file']))
+    source = f'''<section class="story-source" aria-label="記事と写真の出典"><h2>この記録について</h2><p>{source_note}をもとに、Tomoの旅を時系列でまとめました。感想や料金は訪問時のものです。写真は本編から切り出し、一部はAIによる画像補修で国旗・字幕・テロップを除去しています。元映像のプライバシー保護のぼかしは維持しています。</p><p>出典：<a href="https://www.youtube.com/watch?v={row['youtubeId']}" target="_blank" rel="noopener noreferrer">{esc(row['youtubeTitle'])}</a>（動画公開 {japan_date(row['uploadDate']).replace('-', '.')}）</p><p>記事公開・更新 <time datetime="{published_on}">{published_on.replace('-', '.')}</time> · 書き手 <a href="/#about">とも / Tomo</a></p></section>'''
+    page = f'''<main id="main-content" class="travel-shell article-main" tabindex="-1">{mast}{video(row)}<div class="reading-grid"><article class="story-prose"{ad_setting}><div class="story-intro">{intro}</div><p class="record-note">{esc(row['location'])}の旅行記。掲載情報は撮影時点の体験です。</p><details class="mobile-contents"><summary>この記事の目次</summary>{contents(row)}</details>{''.join(body)}{closing}{notes}{source}<div class="share-line"><button type="button" data-copy-link>記事リンクをコピー</button><span data-copy-status role="status" aria-live="polite"></span></div><nav class="story-next" aria-label="前後の記事">{''.join(prev_next)}</nav></article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="この記事の目次"><h2>この記事の目次</h2>{contents(row)}</nav><div class="rail-series"><p class="eyebrow">TRAVEL SERIES</p><h2><a href="{route(hub_path(row['series']))}">{label}</a></h2><nav aria-label="シリーズの各回">{series_links}</nav><a class="rail-all" href="{route(hub_path(row['series']))}">シリーズ一覧へ →</a></div><a class="rail-game" href="/games/">旅の合間に、ゲームでひと休み ↗</a></div></aside></div></main>'''
+    write_text(ROOT / row['file'], shell(row['youtubeTitle'], row['summary'], page, series=row['series'], image=pic['output'] if pic else '', file=row['file'], published_on=published_on))
 
 
 def card(row):
@@ -282,7 +293,8 @@ def series_hub(series, rows):
     path = hub_path(series)
     photo = hero(rows[0])
     page = f'''<main id="main-content" class="travel-shell series-main" tabindex="-1"><nav class="travel-breadcrumb" aria-label="パンくず"><a href="/blog">旅のブログ</a><span>/</span><span>{label}</span></nav><header class="collection-opening"><div><p class="eyebrow">{english} / {len(rows):02} STORIES</p><h1>{label}</h1><p>{description}</p><a class="collection-start" href="{route(rows[0]['file'])}">第1回から読む →</a></div><figure>{image_tag(photo, eager=True, sizes="(min-width:1100px) 540px, 92vw", editorial=False) if photo else ''}</figure></header><div class="collection-meta"><span>{country} · とも / Tomoの旅行記</span><span>{len(rows)}記事</span></div><section class="article-grid" aria-label="{label}の記事一覧">{''.join(card(row) for row in rows)}</section><nav class="collection-bottom" aria-label="ブログ一覧へ"><a href="/blog">すべての旅を見る →</a><a href="/games/">ゲームで遊ぶ ↗</a></nav></main>'''
-    write_text(ROOT / path, shell(label + '｜動画と写真で読む旅行記', description, page, series=series, page_type='series', image=photo['output'] if photo else '', file=path))
+    modified_on = max(row.get('publishedOn', PUBLISHED) for row in rows)
+    write_text(ROOT / path, shell(label + '｜動画と写真で読む旅行記', description, page, series=series, page_type='series', image=photo['output'] if photo else '', file=path, modified_on=modified_on))
 
 
 def blog_index(rows):
@@ -302,7 +314,8 @@ def blog_index(rows):
     topic_names = [('all', 'すべて'), ('walk', '街歩き'), ('hotel', 'ホテル'), ('food', '食事・カフェ'), ('night', '夜の街'), ('tips', '移動・旅のメモ')]
     topics = ''.join(f'<button type="button" data-filter-topic="{key}" aria-pressed="{str(key == "all").lower()}">{label}</button>' for key, label in topic_names)
     page = f'''<main id="main-content" class="travel-shell blog-main" tabindex="-1"><header class="blog-opening"><div><p class="eyebrow">TOMO TRAVEL JOURNAL</p><h1>ひとりで歩く。<br>その街を、知る。</h1><p>タイ、ベトナム、フィリピン。そして日本。<br>食事も、移動も、夜の街も。動画と写真で読む、ともの旅。</p><a class="collection-start" href="#articles">{count}本の旅行記を読む ↓</a></div><a class="blog-feature" href="{route(featured['file'])}">{image_tag(pic, eager=True, sizes="(min-width:1100px) 700px, 94vw", editorial=False)}<span><small>{SERIES[featured['series']][0]} · 第{featured['episode']}回</small>{esc(featured['youtubeTitle'])}<b aria-hidden="true">↗</b></span></a></header><section class="series-directory" aria-labelledby="series-title"><div class="index-section-heading"><h2 id="series-title">シリーズから選ぶ</h2><p>旅の始まりから、順番に。</p></div><div class="series-directory-links">{''.join(series_links)}<a href="#articles" data-legacy-filter><span>セブ島 ファースト・セカンド・サード</span><small>20記事</small><span aria-hidden="true">↓</span></a></div></section><section id="articles" class="archive-section" aria-labelledby="articles-title"><div class="index-section-heading"><h2 id="articles-title">すべての旅行記</h2><p>{count} STORIES</p></div><form class="archive-search" role="search"><label for="travel-query">記事を探す</label><input id="travel-query" type="search" placeholder="地名・お店・気になること" autocomplete="off"><label class="country-label" for="travel-country">旅先</label><select id="travel-country"><option value="all">すべての旅先</option><option>タイ</option><option>ベトナム</option><option>フィリピン</option><option>日本</option><option>旅の機材</option></select><button type="reset">リセット</button></form><div class="topic-filters" role="group" aria-label="記事のテーマ">{topics}</div><p class="archive-status" role="status" aria-live="polite">{count}件の記事</p><div class="article-grid">{cards}</div><p class="archive-empty" hidden>該当する記事がありません。地名やテーマを変えて探してみてください。</p><div class="archive-more" hidden><button type="button" data-show-more>続きを表示 ↓</button></div></section></main>'''
-    write_text(ROOT / 'blog.html', shell('旅ブログ｜タイ・ベトナム・フィリピン・日本のひとり旅', 'とも旅ちゃんねるの旅行記。タイ、マニラ、セブ、ホーチミン、ハノイ、金沢、高輪ゲートウェイを、本人の動画と写真で紹介。旅先・シリーズ・テーマから記事を探せます。', page, page_type='index', image=pic['output'], file='blog.html'))
+    modified_on = max(row.get('publishedOn', PUBLISHED) for row in rows)
+    write_text(ROOT / 'blog.html', shell('旅ブログ｜タイ・ベトナム・フィリピン・日本のひとり旅', 'とも旅ちゃんねるの旅行記。タイ、マニラ、セブ、ホーチミン、ハノイ、金沢、高輪ゲートウェイを、本人の動画と写真で紹介。旅先・シリーズ・テーマから記事を探せます。', page, page_type='index', image=pic['output'], file='blog.html', modified_on=modified_on))
 
 
 def full_text(rows):
@@ -312,7 +325,7 @@ def full_text(rows):
         return plain(markup)
     output = ['# とも旅ちゃんねるVLOG — 旅行記本文', '', '> 各記事と同じ体験記の本文です。営業時間・価格・設備は撮影時点の記録です。公開動画と記事URLを出典として併記しています。', '']
     for row in rows:
-        output += ['## ' + row['youtubeTitle'], '', '記事: ' + ORIGIN + route(row['file']), 'シリーズ: ' + SERIES[row['series']][0] + f' 第{row["episode"]}回', '出典動画: https://www.youtube.com/watch?v=' + row['youtubeId'], '動画公開日: ' + japan_date(row['uploadDate']), '記事公開日: ' + PUBLISHED]
+        output += ['## ' + row['youtubeTitle'], '', '記事: ' + ORIGIN + route(row['file']), 'シリーズ: ' + SERIES[row['series']][0] + f' 第{row["episode"]}回', '出典動画: https://www.youtube.com/watch?v=' + row['youtubeId'], '動画公開日: ' + japan_date(row['uploadDate']), '記事公開日: ' + row.get('publishedOn', PUBLISHED)]
         if row.get('recordedOn'):
             output.append(('2日目の記録: ' if row['slug'] == 'manila3-01' else '撮影日: ') + row['recordedOn'])
         output += ['', row['summary'], '']
@@ -341,7 +354,8 @@ def main():
         PUBLISHED = args.date
     rows = refresh() if args.refresh else read_json(DATA)['articles']
     if args.strict:
-        assert len(rows) == 64, f'Expected 58 new + 6 existing stories, got {len(rows)}'
+        assert {row['series'] for row in rows} == SERIES.keys(), 'Series inventory differs from the publishing configuration'
+        assert len({row['slug'] for row in rows}) == len(rows), 'Duplicate article slugs'
         incomplete = [r['slug'] for r in rows if r['imageStatus'] != 'complete' or not r['images']]
         assert not incomplete, 'Incomplete images: ' + ', '.join(incomplete)
         for row in rows:

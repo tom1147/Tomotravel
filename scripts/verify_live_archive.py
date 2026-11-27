@@ -27,12 +27,13 @@ def main():
     args = p.parse_args()
     origin = args.origin.rstrip('/')
     rows = json.loads((ROOT / 'docs/travel-articles.json').read_text(encoding='utf-8'))['articles']
+    legacy = json.loads((ROOT / 'docs/travel-legacy-index.json').read_text(encoding='utf-8'))
     checks = []
     for row in rows:
         checks.append({'path': '/' + row['file'].removesuffix('.html'), 'title': row['youtubeTitle'], 'video': row['youtubeId']})
     hubs = sorted(set('/blog/hochiminh' if r['series'] == 'hochiminh' else '/blog/series-' + r['series'] for r in rows))
     checks += [{'path': path} for path in hubs]
-    checks += [{'path': '/blog', 'cards': 85}, {'path': '/games/'}, {'path': '/sitemap.xml'}, {'path': '/llms.txt'}, {'path': '/llms-full.txt'}]
+    checks += [{'path': '/blog', 'cards': len(rows) + len(legacy)}, {'path': '/games/'}, {'path': '/sitemap.xml'}, {'path': '/llms.txt'}, {'path': '/llms-full.txt'}]
     photos = sorted(set('/' + next((p for p in r['images'] if p['index'] == r['heroIndex']), r['images'][0])['output'] for r in rows))
     checks += [{'path': path, 'head': True} for path in photos]
     def check(item):
@@ -66,6 +67,7 @@ def main():
         report['githubStatus'] = status.get('state')
         report['deployChecks'] = [{key: s.get(key) for key in ['context', 'state', 'target_url', 'description']} for s in status.get('statuses', [])]
     out = ROOT / 'artifacts/travel-archive/live-verification.json'
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8', newline='\n')
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return not errors

@@ -8,18 +8,15 @@ from urllib.parse import urlsplit, urljoin
 
 from PIL import Image
 from audit_seo import Document, LD, ORIGIN, ROOT, resolve_file
-from build_travel_articles import SERIES, hub_path, route, PUBLISHED
+from build_travel_articles import SERIES, freeze_legacy_index, hub_path, route, PUBLISHED
 
 
 def verify():
     errors = []
     rows = json.loads((ROOT / 'docs/travel-articles.json').read_text(encoding='utf-8'))['articles']
     videos = json.loads((ROOT / 'scripts/video_metadata.json').read_text(encoding='utf-8'))
-    expected_counts = {'thailand': 8, 'manila': 7, 'kanazawa': 1, 'cebu4': 7, 'hochiminh2': 9,
-                       'manila-cebu': 11, 'takanawa': 1, 'manila2': 9, 'manila3': 1,
-                       'hanoi-hochiminh': 4, 'hochiminh': 6}
     counts = Counter(r['series'] for r in rows)
-    if counts != expected_counts:
+    if counts.keys() != SERIES.keys():
         errors.append(f'Wrong series inventory: {counts}')
     for key in ('slug', 'file', 'youtubeId'):
         if len({r[key] for r in rows}) != len(rows):
@@ -46,8 +43,8 @@ def verify():
             expected = videos[row['youtubeId']].get('title' if key == 'name' else key)
             if video.get(key) != expected:
                 errors.append(f'{source}: VideoObject {key} differs from official video metadata')
-        if article.get('datePublished') != PUBLISHED:
-            errors.append(f'{source}: article date must not be backdated to video publication')
+        if article.get('datePublished') != row.get('publishedOn', PUBLISHED):
+            errors.append(f'{source}: incorrect article publication date')
         if row['imageStatus'] != 'complete' or len(row['images']) < (1 if row.get('isLegacy') else 2):
             errors.append(f'{source}: images not complete')
         section_ids = {s['id'] for s in row['sections']}
@@ -87,7 +84,8 @@ def verify():
                 value = el.get(attr, '')
                 if value.startswith('/') and not resolve_file(value):
                     errors.append(f'{source}: missing local dependency {value}')
-    for series, count in expected_counts.items():
+    for series in SERIES:
+        count = counts[series]
         path = ROOT / hub_path(series)
         text = path.read_text(encoding='utf-8')
         card_count = len(re.findall(r'<article class="post-card"', text))
@@ -99,14 +97,16 @@ def verify():
     blog = (ROOT / 'blog.html').read_text(encoding='utf-8')
     cards = re.findall(r'<article class="post-card"[^>]*>(.*?)</article>', blog, re.S)
     targets = [urlsplit(Document(card).select('a')[0]['href']).path for card in cards]
-    if len(targets) != 85 or len(set(targets)) != 85:
-        errors.append('Blog directory must contain 85 distinct stories')
+    expected_total = len(rows) + len(freeze_legacy_index())
+    if len(targets) != expected_total or len(set(targets)) != expected_total:
+        errors.append(f'Blog directory must contain {expected_total} distinct stories')
     for row in rows:
         if route(row['file']) not in targets:
             errors.append(f'{row["file"]}: not linked from blog')
     report = {'stories': len(rows), 'new_source_videos': len([r for r in rows if not r.get('isLegacy')]),
               'series': dict(counts), 'reviewed_hero_and_body_photos': images_count, 'blog_cards': len(cards), 'errors': errors}
     out = ROOT / 'artifacts/travel-archive/verification.json'
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8', newline='\n')
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return not errors

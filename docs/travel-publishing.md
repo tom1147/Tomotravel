@@ -1,8 +1,8 @@
 # 旅行記の制作・公開手順
 
-今回の追加対象は58動画。既存のホーチミン編6記事も同じ記事基盤へ移し、ブログには以前の21記事を含む85記事を掲載する。
+既存の旅行記と同じ記事基盤で、マニラサード編の第2回・第3回を公開した。ブログには以前の21記事を含む87記事を掲載する。
 
-| シリーズ | 今回の記事数 |
+| シリーズ | 記事数 |
 | --- | ---: |
 | タイ編 | 8 |
 | マニラ編 | 7 |
@@ -12,7 +12,7 @@
 | マニラ・セブ最終回編 | 11 |
 | 高輪ゲートウェイ編 | 1 |
 | マニラセカンド編 | 9 |
-| マニラサード編 | 1 |
+| マニラサード編 | 3 |
 | ハノイ・ホーチミン編 | 4 |
 
 ## 編集データ
@@ -41,7 +41,7 @@
 
 ## 再生成と確認
 
-公開原稿から再生成するだけなら、元のドライブや画像生成サービスは不要。
+公開原稿から再生成するだけなら、元のドライブや画像生成サービスは不要。追加分は記事ごとの `publishedOn` に実際の公開日を記録する。
 
 ```powershell
 python scripts/build_travel_articles.py --strict
@@ -61,9 +61,9 @@ python scripts/build_production.py --output <空のビルド専用フォルダ>
 python scripts/preview_site.py --root <同じフォルダ> --port 8768
 ```
 
-記事には本文・画像・YouTube iframeが最初からHTMLにある。ブログの全85件へのリンクもHTMLに残り、JavaScriptは絞り込みだけを補助する。記事は `BlogPosting`、シリーズ一覧は `CollectionPage` と `ItemList`、動画は確認済みの `VideoObject` として出力する。
+記事には本文・画像・YouTube iframeが最初からHTMLにある。ブログの全記事へのリンクもHTMLに残り、JavaScriptは絞り込みだけを補助する。記事は `BlogPosting`、シリーズ一覧は `CollectionPage` と `ItemList`、動画は確認済みの `VideoObject` として出力する。
 
-本番ビルドは `scripts/blog_ads.py` に登録したブログ記事の末尾にAdSenseを1枠挿入する。新しい記事の公開時は、KTV・JTVや同種の接客店を取り上げているかを確認し、広告対象の記事をこのリストに追加する。
+本番ビルドは `/blog` 配下の個別記事で、対象の記事末尾にAdSenseを自動で1枠挿入する。タイトル・概要・見出しや本文からKTV・JTVの訪問や紹介を判定する。店名だけで紹介する場合などは原稿の `ktvRelated` を `true` にすると広告の対象外になる。既存記事の個別除外は `scripts/blog_ads.py` に記録している。
 
 生成物はXML/HTMLサイトマップ、`llms.txt`、出典付き本文の `llms-full.txt`。AI向けテキストは補助資料であり、検索順位やAIでの採用を保証するものではない。[GoogleのAI検索に関する公式説明](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)、[動画の公式ガイド](https://developers.google.com/search/docs/appearance/video)に従い、本文の読み取りやすさ、出典、動画の発見性を優先する。
 

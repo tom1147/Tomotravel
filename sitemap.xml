@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://tomotravel-pm.com/blog</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/takanawa-01/scene-02.webp</image:loc>
     </image:image>
@@ -20,6 +20,12 @@
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-01/scene-01.webp</image:loc>
@@ -1966,6 +1972,46 @@
     </video:video>
   </url>
   <url>
+    <loc>https://tomotravel-pm.com/blog/manila3-02</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-03.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3mcgK8N7dBc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>【マニラの現実】怪しい客引き、マッサージの会計、少年に中指立てられるも夜の美女の元へ…</video:title>
+      <video:description>体調が戻り切らないまま昼のマラテを歩き、馬車と客引きを見送り、飛び込みでマッサージへ。夕方はマニラ湾のHarbor Viewで食事をして、夜はホテル3階のKTV「Charm Music Lounge」を再訪しました。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/3mcgK8N7dBc</video:player_loc>
+      <video:publication_date>2026-10-31T09:00:21Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://tomotravel-pm.com/blog/manila3-03</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-03.webp</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/6mUQGiByq_U/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>【フィリピン】夜のマラテ、絶対に近づきたくないエリア【マニラ】</video:title>
+      <video:description>深夜のマラテで、歩くつもりだった僕を知人がトライシクルで送ってくれました。ペドロヒル通りからアドリアティコ通りを回り、G-Styleに短く立ち寄って、帰りはすぐ近くの宿までGrabで戻ります。</video:description>
+      <video:player_loc>https://www.youtube.com/embed/6mUQGiByq_U</video:player_loc>
+      <video:publication_date>2026-11-21T09:00:19Z</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://tomotravel-pm.com/blog/series-cebu4</loc>
     <lastmod>2026-10-12</lastmod>
     <image:image>
@@ -2139,9 +2185,15 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-manila3</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2603,6 +2655,6 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/sitemap</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
 </urlset>
