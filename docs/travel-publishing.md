@@ -63,6 +63,8 @@ python scripts/preview_site.py --root <同じフォルダ> --port 8768
 
 記事には本文・画像・YouTube iframeが最初からHTMLにある。ブログの全85件へのリンクもHTMLに残り、JavaScriptは絞り込みだけを補助する。記事は `BlogPosting`、シリーズ一覧は `CollectionPage` と `ItemList`、動画は確認済みの `VideoObject` として出力する。
 
+本番ビルドは `scripts/blog_ads.py` に登録したブログ記事の末尾にAdSenseを1枠挿入する。新しい記事の公開時は、KTV・JTVや同種の接客店を取り上げているかを確認し、広告対象の記事をこのリストに追加する。
+
 生成物はXML/HTMLサイトマップ、`llms.txt`、出典付き本文の `llms-full.txt`。AI向けテキストは補助資料であり、検索順位やAIでの採用を保証するものではない。[GoogleのAI検索に関する公式説明](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)、[動画の公式ガイド](https://developers.google.com/search/docs/appearance/video)に従い、本文の読み取りやすさ、出典、動画の発見性を優先する。
 
 公開前に、対象記事数、動画ID、写真の所属・寸法、シリーズ連番、ゲームメニュー、スマホ320/375/414/768pxの表示を確認する。push後はGitの到達と本番ページの反映をそれぞれ確認する。

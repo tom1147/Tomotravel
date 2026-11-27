@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from blog_ads import BLOG_AD_ARTICLES, render_blog_ad
 from external_assets import ROOT, ensure_assets
 
 EXCLUDED = {'.git', '.netlify', '.codex', '.agents', '.aws', 'artifacts', 'docs', 'scripts',
@@ -30,6 +31,11 @@ def build(output, asset_directory=None):
     assets, data = ensure_assets(asset_directory)
     with tempfile.TemporaryDirectory(prefix='tomotravel-seo-') as checks:
         subprocess.run([sys.executable, str(ROOT / 'scripts/verify_seo.py'), '--output', str(Path(checks) / 'seo.json')], check=True, env=dict(os.environ, TOMO_DESIGN_ASSET_DIR=str(assets)))
+    blog_ads = {
+        relative: render_blog_ad(ROOT / relative)
+        for relative in BLOG_AD_ARTICLES
+        if (ROOT / relative).is_file()
+    }
     if rebuild and output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -48,7 +54,10 @@ def build(output, asset_directory=None):
             if relative.as_posix() == 'VideoInstructionEditor.html':
                 target = output / 'videoinstructioneditor.html'
             target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(path, target)
+            if relative.as_posix() in blog_ads:
+                target.write_text(blog_ads[relative.as_posix()], encoding='utf-8', newline='\n')
+            else:
+                shutil.copy2(path, target)
             count += 1
     public_assets = output / data['directory']
     public_assets.mkdir(parents=True, exist_ok=True)
