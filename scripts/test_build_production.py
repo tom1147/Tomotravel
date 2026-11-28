@@ -71,8 +71,8 @@ class BuildProductionTests(unittest.TestCase):
         pages = {
             'blog/takanawa-01.html': ('story-prose', True),
             'blog/cebu1st1.html': ('blog-content', True),
-            'blog/manila2-03.html': ('story-prose', False),
-            'blog/cebu1st2.html': ('blog-content', False),
+            'blog/manila2-03.html': ('story-prose', True),
+            'blog/cebu1st2.html': ('blog-content', True),
             'blog/series-takanawa.html': ('post-card', False),
             'blog.html': ('post-card', False),
             'cebu2nd1.html': ('blog-content', False),
@@ -106,11 +106,11 @@ class BuildProductionTests(unittest.TestCase):
     def test_new_blog_articles_are_eligible_without_registering_a_path(self):
         pages = {
             'blog/later/arrival.html': ('<title>空港から街へ</title>', '', '<h2>町歩き</h2><p>道沿いにKTVの看板があった。</p>', True),
-            'blog/later/jtv.html': ('<title>ＪＴＶ訪問記</title>', '', '<h2>店の様子</h2>', False),
-            'blog/later/lounge.html': ('<title>夜の記録</title>', '', '<h2>K・T・Vの店内へ</h2>', False),
-            'blog/later/night.html': ('<meta content="KTVの店内を取材" name="description">', '', '<h2>夜の記録</h2>', False),
-            'blog/later/visit.html': ('<title>夜の記録</title>', '', '<p>ホテル近くのKTVに入りました。</p>', False),
-            'blog/later/venue.html': ('<title>夜の記録</title>', 'data-adsense="off"', '<h2>撮影の様子</h2>', False),
+            'blog/later/jtv.html': ('<title>ＪＴＶ訪問記</title>', '', '<h2>店の様子</h2>', True),
+            'blog/later/lounge.html': ('<title>夜の記録</title>', '', '<h2>K・T・Vの店内へ</h2>', True),
+            'blog/later/night.html': ('<meta content="KTVの店内を取材" name="description">', '', '<h2>夜の記録</h2>', True),
+            'blog/later/visit.html': ('<title>夜の記録</title>', '', '<p>ホテル近くのKTVに入りました。</p>', True),
+            'blog/manila3-02.html': ('<title>夜の記録</title>', 'data-adsense="off"', '<h2>撮影の様子</h2>', True),
             'blog/index.html': ('<title>ブログ一覧</title>', '', '<h2>記事一覧</h2>', False),
         }
         for relative, (head, attributes, content, _) in pages.items():

@@ -63,7 +63,7 @@ python scripts/preview_site.py --root <同じフォルダ> --port 8768
 
 記事には本文・画像・YouTube iframeが最初からHTMLにある。ブログの全記事へのリンクもHTMLに残り、JavaScriptは絞り込みだけを補助する。記事は `BlogPosting`、シリーズ一覧は `CollectionPage` と `ItemList`、動画は確認済みの `VideoObject` として出力する。
 
-本番ビルドは `/blog` 配下の個別記事で、対象の記事末尾にAdSenseを自動で1枠挿入する。タイトル・概要・見出しや本文からKTV・JTVの訪問や紹介を判定する。店名だけで紹介する場合などは原稿の `ktvRelated` を `true` にすると広告の対象外になる。既存記事の個別除外は `scripts/blog_ads.py` に記録している。
+本番ビルドは `/blog/` 配下のすべての個別記事で、前後の記事リンクの下にAdSenseを自動で1枠挿入する。KTV・JTVを扱うブログ記事も含む。
 
 生成物はXML/HTMLサイトマップ、`llms.txt`、出典付き本文の `llms-full.txt`。AI向けテキストは補助資料であり、検索順位やAIでの採用を保証するものではない。[GoogleのAI検索に関する公式説明](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)、[動画の公式ガイド](https://developers.google.com/search/docs/appearance/video)に従い、本文の読み取りやすさ、出典、動画の発見性を優先する。
 

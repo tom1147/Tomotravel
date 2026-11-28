@@ -154,7 +154,8 @@ def refresh():
         # Keep local source paths and editor-only cautions out of the public dataset.
         fields = ['slug', 'summary', 'lead', 'recordedOn', 'location', 'themes', 'keyFacts', 'sections', 'closing']
         row = {key: draft.get(key) for key in fields}
-        row.update({key: draft[key] for key in ('publishedOn', 'ktvRelated') if key in draft})
+        if 'publishedOn' in draft:
+            row['publishedOn'] = draft['publishedOn']
         row.update({key: item[key] for key in ['series', 'episode', 'youtubeId', 'youtubeTitle', 'uploadDate']})
         row.update({'file': f"blog/{item['slug']}.html", 'duration': videos[item['youtubeId']]['duration'],
                     'images': [{k: im[k] for k in ['index', 'sectionId', 'time', 'output', 'width', 'height', 'alt', 'processing'] if k in im}
@@ -244,7 +245,6 @@ def article(row, articles):
     siblings = sorted([r for r in articles if r['series'] == row['series']], key=lambda r: r['episode'])
     seq = next(i for i, r in enumerate(siblings) if r['slug'] == row['slug'])
     published_on = row.get('publishedOn', PUBLISHED)
-    ad_setting = ' data-adsense="off"' if row.get('ktvRelated') else ''
     date_label = '2日目の記録' if row['slug'] == 'manila3-01' else '撮影'
     record = f'{date_label} <time datetime="{row["recordedOn"]}">{row["recordedOn"].replace("-", ".")}</time>' if row.get('recordedOn') else '動画をもとにした旅の記録'
     mast = f'''<header class="story-opening"><nav class="travel-breadcrumb" aria-label="パンくず"><a href="/blog">旅のブログ</a><span>/</span><a href="{route(hub_path(row['series']))}">{label}</a><span>/</span><span>第{row['episode']}回</span></nav><div class="opening-grid"><div><p class="eyebrow">{english} <span>{row['episode']:02} / {len(siblings):02}</span></p><h1>{esc(row['youtubeTitle'])}</h1></div><div class="opening-note"><p>{esc(row['summary'])}</p><div class="story-byline"><img src="/images/tomoicon.png" alt="" width="32" height="32"><span>とも / Tomo<small>{record}</small></span></div></div></div></header>'''
@@ -275,7 +275,7 @@ def article(row, articles):
     pic = hero(row)
     source_note = '日本語字幕・本編映像' if row.get('subtitleSource') != 'official-youtube-auto-ja' else '本編映像・YouTubeの日本語自動字幕'
     source = f'''<section class="story-source" aria-label="記事と写真の出典"><h2>この記録について</h2><p>{source_note}をもとに、Tomoの旅を時系列でまとめました。感想や料金は訪問時のものです。写真は本編から切り出し、一部はAIによる画像補修で国旗・字幕・テロップを除去しています。元映像のプライバシー保護のぼかしは維持しています。</p><p>出典：<a href="https://www.youtube.com/watch?v={row['youtubeId']}" target="_blank" rel="noopener noreferrer">{esc(row['youtubeTitle'])}</a>（動画公開 {japan_date(row['uploadDate']).replace('-', '.')}）</p><p>記事公開・更新 <time datetime="{published_on}">{published_on.replace('-', '.')}</time> · 書き手 <a href="/#about">とも / Tomo</a></p></section>'''
-    page = f'''<main id="main-content" class="travel-shell article-main" tabindex="-1">{mast}{video(row)}<div class="reading-grid"><article class="story-prose"{ad_setting}><div class="story-intro">{intro}</div><p class="record-note">{esc(row['location'])}の旅行記。掲載情報は撮影時点の体験です。</p><details class="mobile-contents"><summary>この記事の目次</summary>{contents(row)}</details>{''.join(body)}{closing}{notes}{source}<div class="share-line"><button type="button" data-copy-link>記事リンクをコピー</button><span data-copy-status role="status" aria-live="polite"></span></div><nav class="story-next" aria-label="前後の記事">{''.join(prev_next)}</nav></article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="この記事の目次"><h2>この記事の目次</h2>{contents(row)}</nav><div class="rail-series"><p class="eyebrow">TRAVEL SERIES</p><h2><a href="{route(hub_path(row['series']))}">{label}</a></h2><nav aria-label="シリーズの各回">{series_links}</nav><a class="rail-all" href="{route(hub_path(row['series']))}">シリーズ一覧へ →</a></div><a class="rail-game" href="/games/">旅の合間に、ゲームでひと休み ↗</a></div></aside></div></main>'''
+    page = f'''<main id="main-content" class="travel-shell article-main" tabindex="-1">{mast}{video(row)}<div class="reading-grid"><article class="story-prose"><div class="story-intro">{intro}</div><p class="record-note">{esc(row['location'])}の旅行記。掲載情報は撮影時点の体験です。</p><details class="mobile-contents"><summary>この記事の目次</summary>{contents(row)}</details>{''.join(body)}{closing}{notes}{source}<div class="share-line"><button type="button" data-copy-link>記事リンクをコピー</button><span data-copy-status role="status" aria-live="polite"></span></div><nav class="story-next" aria-label="前後の記事">{''.join(prev_next)}</nav></article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="この記事の目次"><h2>この記事の目次</h2>{contents(row)}</nav><div class="rail-series"><p class="eyebrow">TRAVEL SERIES</p><h2><a href="{route(hub_path(row['series']))}">{label}</a></h2><nav aria-label="シリーズの各回">{series_links}</nav><a class="rail-all" href="{route(hub_path(row['series']))}">シリーズ一覧へ →</a></div><a class="rail-game" href="/games/">旅の合間に、ゲームでひと休み ↗</a></div></aside></div></main>'''
     write_text(ROOT / row['file'], shell(row['youtubeTitle'], row['summary'], page, series=row['series'], image=pic['output'] if pic else '', file=row['file'], published_on=published_on))
 
 
