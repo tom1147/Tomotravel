@@ -38,7 +38,7 @@ Tomo Travel 側のファイルや設定は一切変更していません。
 | `/portfolio/about/` | プロフィール |
 | `/portfolio/contact/` | お問い合わせフォーム（Tomo Travel の Netlify フォームに届きます） |
 
-実績の詳細ページ：`tomo-travel` / `k-amigo` / `kiss-me` / `k-sayuri` / `tomo-travel-music` / `tomo-game` / `tomo-nightwalker` / `tomo-travel-channel`
+実績の詳細ページ：`tomo-travel` / `k-amigo` / `kiss-me` / `k-sayuri` / `tomo-travel-music` / `tomo-game` / `tomo-nightwalker` / `nyanko-rush` / `tomo-travel-channel` / `tomo-planet-snowfield` / `futeneko-avatar`
 
 ## 直して公開するまで
 

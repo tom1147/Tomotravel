@@ -64,7 +64,7 @@
 }
 
 /* 作品を見せる面と、締めの帯は、どちらのテーマでも夜色 */
-.panel, .gameband, .exhibit__stage, .gallery-panel, .wcard__stage, .contact-band {
+.panel, .gameband, .exhibit__stage, .gallery-panel, .wcard__stage, .contact-band, .wfeature, .wchannel, .gstage {
   --bg: #0d0e18; --bg-2: #161827; --bg-3: #1d2032;
   --text: #f4f3f9; --text-2: #b9bbcb; --text-3: #8f91a5;
   --line: rgb(255 255 255 / 0.1); --line-2: rgb(255 255 255 / 0.24);
@@ -600,10 +600,10 @@ main { position: relative; isolation: isolate; overflow-x: clip; }
 .gameband + .wgrid { margin-top: clamp(32px, 4vw, 56px); }
 .wgrid { display: grid; gap: clamp(56px, 6vw, 80px) 28px; }
 @media (min-width: 900px) { .wgrid { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1100px) {
+@media (min-width: 900px) {
   .wgrid--games { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .wgrid--games .wcard__stage { padding: 24px; }
-  .wgrid--games .wcard__name { font-size: clamp(1.75rem, 2.4vw, 2.5rem); }
+  .wgrid--games .wcard__stage { padding: clamp(16px, 1.8vw, 24px); }
+  .wgrid--games .wcard__name { font-size: clamp(1.625rem, 2.4vw, 2.5rem); }
 }
 .wcard { display: grid; gap: 24px; text-decoration: none; color: var(--text); }
 .wcard__stage {
@@ -624,6 +624,76 @@ main { position: relative; isolation: isolate; overflow-x: clip; }
 .wcard:hover .wcard__name { color: var(--moon); }
 .wcard__short { color: var(--text-2); margin-top: 12px; }
 .group-title { font-size: var(--fs-h3); padding-top: 22px; border-top: 1px solid var(--line-2); margin-bottom: clamp(32px, 4vw, 56px); }
+
+/* 実績一覧：ジャンルから探す（画像つきの目次） */
+.works-head { padding-bottom: 0; }
+.cat-index { margin-top: clamp(32px, 4vw, 52px); }
+.cat-index ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 900px) { .cat-index ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
+.cat-index a { display: grid; gap: 12px; height: 100%; padding: 8px 8px 14px; border-radius: var(--r-l); background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); text-decoration: none; color: var(--text); transition: box-shadow 0.3s var(--ease), transform 0.3s var(--ease); }
+.cat-index a:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--moon) 60%, transparent), 0 20px 40px -28px rgb(20 18 50 / 0.5); transform: translateY(-2px); }
+.cat-index__img { display: block; border-radius: var(--r-m); overflow: hidden; background: var(--tint, #0d0e18); }
+.cat-index__img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; transition: transform 0.6s var(--ease-out); }
+.cat-index a:hover img { transform: scale(1.04); }
+.cat-index__text { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; padding-inline: 6px; }
+.cat-index__text strong { font-size: 1rem; line-height: 1.45; }
+@media (max-width: 699px) { .cat-index__text { flex-direction: column; align-items: flex-start; } }
+.cat-index__text small { flex: none; font-size: var(--fs-sm); font-weight: 700; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.cat-index a:hover strong { color: var(--moon); }
+
+/* ジャンルの見出し：線で区切り、見出し＋説明をひとつの型に */
+.sh--group { padding-top: clamp(28px, 3vw, 40px); border-top: 1px solid var(--line-2); }
+
+/* VRChat：キービジュアルの下にプレビューを3枚 */
+.wgrid--vr .wcard__img img { aspect-ratio: 16 / 10; }
+.wcard__strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px); margin-top: clamp(10px, 1.2vw, 16px); }
+.wcard__strip img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 12px 24px -16px rgb(0 0 0 / 0.7); transition: transform 0.7s var(--ease-out); }
+.wcard:hover .wcard__strip img { transform: translateY(-3px); }
+
+/* 最新作のゲーム：文字とゲーム画面を夜色のパネルで大きく */
+.wfeature { position: relative; isolation: isolate; overflow: hidden; display: grid; gap: clamp(32px, 4vw, 56px); align-items: center; margin-bottom: clamp(56px, 6vw, 80px); padding: clamp(28px, 4.4vw, 64px); border-radius: var(--r-xl); background: radial-gradient(70% 90% at 88% 0%, color-mix(in srgb, var(--glow) 32%, transparent), transparent 70%), radial-gradient(50% 60% at 0% 100%, color-mix(in srgb, var(--glow) 12%, transparent), transparent 70%), var(--tint); box-shadow: inset 0 0 0 1px var(--line); }
+@media (min-width: 1000px) { .wfeature { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.wfeature__label { display: inline-flex; align-items: center; gap: 12px; font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0.08em; color: color-mix(in srgb, var(--glow) 72%, #fff); }
+.wfeature__label::before { content: ''; width: 28px; height: 2px; border-radius: 2px; background: currentColor; }
+.wfeature .panel__genre { margin-top: 20px; color: var(--text-2); }
+.wfeature__name { margin-top: 10px; font-size: clamp(2rem, 1rem + 2.2vw, 3.25rem); font-weight: 900; line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere; }
+.wfeature__name.en { font-size: clamp(2.5rem, 1rem + 3.4vw, 4.25rem); }
+.wfeature__name.en { font-weight: 700; line-height: 0.95; }
+.wfeature__name a { text-decoration: none; transition: color 0.2s; }
+.wfeature__name a:hover { color: color-mix(in srgb, var(--glow) 55%, #fff); }
+.wfeature__summary { margin-top: 20px; color: var(--text-2); max-width: 28em; }
+.wfeature .actions { margin-top: 30px; }
+.wfeature__apk { margin-top: 20px; }
+
+/* ゲームの展示（キービジュアル＋スマートフォン画面） */
+.gstage { position: relative; isolation: isolate; overflow: hidden; border-radius: var(--r-xl); padding: clamp(24px, 4vw, 64px); background: radial-gradient(70% 90% at 85% 0%, color-mix(in srgb, var(--glow) 32%, transparent), transparent 70%), var(--tint); box-shadow: inset 0 0 0 1px var(--line); }
+.gstage--bare { overflow: visible; padding: 0; border-radius: 0; background: none; box-shadow: none; }
+.gstage__cover { width: 82%; border-radius: var(--r-m); overflow: hidden; box-shadow: var(--shadow-device); }
+.gstage__cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.gstage__phones { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6%; align-items: end; width: 66%; margin: -22% 0 0 auto; }
+.gstage__phone--1 { transform: translateY(-12%); }
+/* 詳細ページ：キービジュアルを背景に、ゲーム画面を大きく */
+.gstage:not(.gstage--bare) .gstage__cover { position: absolute; inset: 0; z-index: -1; width: auto; border-radius: 0; box-shadow: none; }
+.gstage:not(.gstage--bare) .gstage__cover img { height: 100%; aspect-ratio: auto; opacity: 0.42; filter: blur(2px) saturate(1.15); transform: scale(1.04); }
+.gstage:not(.gstage--bare) .gstage__cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--tint) 30%, transparent) 0%, var(--tint) 100%); }
+.gstage:not(.gstage--bare) .gstage__phones { width: min(100%, 820px); margin: 0 auto; gap: clamp(12px, 3.4vw, 48px); padding-top: 3%; }
+
+/* 動画：チャンネルの紹介と動画をひとつのパネルに */
+.wchannel { display: grid; gap: clamp(32px, 4vw, 56px); padding: clamp(28px, 4.4vw, 64px); border-radius: var(--r-xl); background: radial-gradient(70% 90% at 92% 0%, color-mix(in srgb, var(--glow) 24%, transparent), transparent 70%), var(--tint); box-shadow: inset 0 0 0 1px var(--line); }
+@media (min-width: 1000px) { .wchannel { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); align-items: start; } .wchannel__text { position: sticky; top: calc(var(--header-h) + 32px); } }
+.wchannel .panel__genre { color: color-mix(in srgb, var(--glow) 60%, #fff); }
+.wchannel__name { margin-top: 12px; font-size: clamp(2rem, 1rem + 2.4vw, 3.25rem); font-weight: 900; line-height: 1.25; }
+.wchannel__name.en { font-weight: 700; line-height: 0.95; }
+.wchannel__name a { text-decoration: none; }
+.wchannel__name a:hover { color: color-mix(in srgb, var(--glow) 50%, #fff); }
+.wchannel__short { margin-top: 18px; color: var(--text-2); max-width: 26em; }
+.wchannel .actions { margin-top: 28px; }
+@media (max-width: 639px) {
+  .wchannel__videos { grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; margin-inline: calc(clamp(28px, 4.4vw, 64px) * -1); padding-inline: clamp(28px, 4.4vw, 64px); padding-bottom: 8px; scrollbar-width: none; }
+  .wchannel__videos::-webkit-scrollbar { display: none; }
+  .wchannel__videos .vcard { scroll-snap-align: center; }
+}
+.wchannel .vcard__thumb { box-shadow: 0 0 0 1px var(--line), 0 18px 40px -24px rgb(0 0 0 / 0.75); }
 
 /* 実績詳細 */
 .detail-head { display: grid; gap: 40px clamp(32px, 6vw, 96px); }
@@ -687,6 +757,15 @@ main { position: relative; isolation: isolate; overflow-x: clip; }
 @media (min-width: 760px) { .shotgrid { grid-template-columns: repeat(2, 1fr); } }
 .shot { border-radius: var(--r-m); overflow: hidden; box-shadow: var(--shadow-device), 0 0 0 1px var(--line); }
 
+/* VRChat の詳細：キービジュアルを夜色のパネルに */
+.vstage__img { max-width: 960px; margin-inline: auto; border-radius: var(--r-m); overflow: hidden; box-shadow: var(--shadow-device); }
+.vstage__img img { width: 100%; }
+
+/* 外部サイトでの紹介 */
+.press { display: grid; justify-items: start; gap: 6px; margin-top: 24px; padding: 16px 20px; border-radius: var(--r-m); background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); font-size: var(--fs-sm); line-height: 1.75; color: var(--text-2); }
+.press strong { color: var(--text); font-size: var(--fs-xs); letter-spacing: 0.06em; }
+.press .textlink { margin-top: 2px; font-size: var(--fs-sm); }
+
 /* ---------- リスト ---------- */
 .checks li, .ticks li { position: relative; padding-left: 28px; margin-top: 10px; line-height: 1.7; }
 .checks li::before, .ticks li::before { content: ''; position: absolute; left: 2px; top: 0.52em; width: 12px; height: 6px; border-left: 2px solid var(--moon); border-bottom: 2px solid var(--moon); transform: rotate(-45deg); }
@@ -710,6 +789,8 @@ main { position: relative; isolation: isolate; overflow-x: clip; }
 
 .cards3 { display: grid; gap: 16px; }
 @media (min-width: 900px) { .cards3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 700px) { .cards3--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .cards3--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .card { display: flex; flex-direction: column; border-radius: var(--r-l); overflow: hidden; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
 .card__media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
 .card__body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: clamp(24px, 2.4vw, 32px); }

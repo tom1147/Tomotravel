@@ -3,15 +3,22 @@ import { Image } from 'astro:assets';
 import { useI18n } from '../i18n';
 import { isLatin, type LocalizedWork } from '../data/works';
 
-interface Props { work: LocalizedWork }
-const { work } = Astro.props;
+/** strip を付けると、キービジュアルの下にギャラリーの画像を3枚並べます（VRChat など） */
+interface Props { work: LocalizedWork; strip?: boolean }
+const { work, strip = false } = Astro.props;
 const { u } = useI18n(Astro.url);
+const thumbs = strip ? (work.gallery?.pc ?? []).slice(0, 3) : [];
 ---
 <a class="wcard" href={u(`works/${work.slug}/`)}>
   <div class="wcard__stage wcard__stage--plain" style={`--tint:${work.tint};--glow:${work.glow}`}>
     <div class="wcard__img">
       <Image src={work.cover.src} alt={work.cover.alt} widths={[480, 800, work.cover.src.width]} sizes="(min-width: 900px) 40vw, 90vw" loading="lazy" decoding="async" />
     </div>
+    {thumbs.length > 0 && (
+      <div class="wcard__strip" aria-hidden="true">
+        {thumbs.map((s) => <Image src={s.src} alt="" widths={[240, 400]} sizes="(min-width: 900px) 13vw, 28vw" loading="lazy" decoding="async" />)}
+      </div>
+    )}
   </div>
   <div>
     <p class="wcard__genre">{work.t.genre}</p>

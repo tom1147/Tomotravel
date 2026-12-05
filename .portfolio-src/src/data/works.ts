@@ -40,7 +40,7 @@ type WorkText = {
 
 type RawWork = {
   slug: string;
-  kind: 'web' | 'video' | 'game';
+  kind: 'web' | 'video' | 'game' | 'vrchat';
   url?: string;
   apk?: string;
   itch?: string;
@@ -60,6 +60,10 @@ type RawWork = {
   mobile?: RawShot;
   mobileFull?: RawShot;
   gallery?: { pc: RawShot[]; sp: RawShot[] };
+  /** 縦画面のゲーム画面（スマートフォンの枠で見せる。9:16） */
+  phones?: RawShot[];
+  /** 外部サイトでの紹介・掲載 */
+  press?: { url: string; text: L; link: L };
   text: Record<Lang, WorkText>;
 };
 
@@ -97,7 +101,7 @@ const works: RawWork[] = [
         short: 'A travel media site linked to my YouTube channel — every article and game made by me.',
         genre: 'Travel media and YouTube companion site',
         summary:
-          'The official website for my travel YouTube channel. I designed and built the site, write the travel guides and made its three browser games. The articles cover prices, directions and travel tips that don’t fit in a video, so viewers can use both while planning their trip.',
+          'The official website for my travel YouTube channel. I designed and built the site, write the travel guides and made its four browser games. The articles cover prices, directions and travel tips that don’t fit in a video, so viewers can use both while planning their trip.',
         audience: 'Japanese travelers planning trips to Southeast Asia (the Philippines, Vietnam, Thailand and more), and viewers of the channel',
         role: 'Planning, design, development, writing, game development and operation',
         design: [
@@ -109,7 +113,7 @@ const works: RawWork[] = [
           'Two-way links between articles and videos (related videos in articles, articles from the video list)',
           'Articles organized by region and series — Cebu, Manila, Ho Chi Minh City and more',
           'Video directory and KTV guide pages',
-          'Three original games spanning merge puzzles (Tomo Game), tower defense (Tomo Nightwalker) and rhythm games (Tomo Travel Music)',
+          'Four original games: a merge puzzle (Tomo Game), tower defense (Tomo Nightwalker), a rhythm game (Tomo Travel Music) and a shooting runner (Nyanko Rush!)',
           'Contact form',
           'SEO basics such as structured data and sitemaps',
           'Responsive design',
@@ -120,7 +124,7 @@ const works: RawWork[] = [
         short: 'YouTubeチャンネルと連動した旅行メディア。記事やゲームも含めて、すべて自分で制作しています。',
         genre: '旅行メディア・YouTube連携サイト',
         summary:
-          '旅行YouTube「とも旅ちゃんねる」の公式サイトです。サイトのデザインと実装、旅行記の執筆、ブラウザで遊べる3本のゲームの制作を手がけています。記事では料金や行き方など、旅の準備をするときに動画とあわせて読みたい情報をまとめました。',
+          '旅行YouTube「とも旅ちゃんねる」の公式サイトです。サイトのデザインと実装、旅行記の執筆、ブラウザで遊べる4本のゲームの制作を手がけています。記事では料金や行き方など、旅の準備をするときに動画とあわせて読みたい情報をまとめました。',
         audience: 'フィリピン・ベトナム・タイなど、東南アジアへの旅行を考えている日本人旅行者と、チャンネルの視聴者',
         role: '企画・デザイン・実装・記事執筆・ゲーム制作・運営',
         design: [
@@ -132,7 +136,7 @@ const works: RawWork[] = [
           '記事と動画の相互リンク（記事内の関連動画、動画一覧から紹介記事へ）',
           'セブ島・マニラ・ホーチミンなど、地域とシリーズ別の記事構成',
           '動画一覧ページとKTV情報ページ',
-          'オリジナルゲーム3本（マージパズル「Tomo Game」、タワーディフェンス「Tomo Nightwalker」、リズムゲーム「とも旅ミュージック」）',
+          'オリジナルゲーム4本（マージパズル「Tomo Game」、タワーディフェンス「Tomo Nightwalker」、リズムゲーム「とも旅ミュージック」、弾幕シューティング「にゃんこラッシュ！」）',
           'お問い合わせフォーム',
           '構造化データやサイトマップなど、SEOの基本設定',
           'レスポンシブデザイン',
@@ -143,7 +147,7 @@ const works: RawWork[] = [
         short: '与我的YouTube频道联动的旅行媒体网站，文章和游戏也都由我亲手制作。',
         genre: '旅行媒体・YouTube联动网站',
         summary:
-          '这是我运营的旅行YouTube频道的官方网站。网站设计与开发、游记撰写和三款浏览器游戏的制作都由我负责。文章整理了视频里讲不完的价格、交通和旅行信息，方便观众在规划行程时对照查阅。',
+          '这是我运营的旅行YouTube频道的官方网站。网站设计与开发、游记撰写和四款浏览器游戏的制作都由我负责。文章整理了视频里讲不完的价格、交通和旅行信息，方便观众在规划行程时对照查阅。',
         audience: '计划前往菲律宾、越南、泰国等东南亚地区旅行的日本游客，以及频道观众',
         role: '策划・设计・开发・撰稿・游戏制作・运营',
         design: [
@@ -155,7 +159,7 @@ const works: RawWork[] = [
           '文章与视频互相链接（文章内的相关视频、从视频列表跳转到介绍文章）',
           '按宿务、马尼拉、胡志明市等地区和系列整理的文章结构',
           '视频列表页和KTV信息页',
-          '三款原创游戏，分别是合成益智游戏“Tomo Game”、塔防游戏“Tomo Nightwalker”和节奏游戏“Tomo Travel Music”',
+          '四款原创游戏：合成益智游戏“Tomo Game”、塔防游戏“Tomo Nightwalker”、节奏游戏“Tomo Travel Music”和弹幕射击跑酷“Nyanko Rush!”',
           '联系表单',
           '结构化数据、网站地图等基础SEO设置',
           '响应式设计',
@@ -476,30 +480,39 @@ const works: RawWork[] = [
       ],
       sp: [],
     },
+    press: {
+      url: 'https://game-ac.com/free/music/beat-tripper/',
+      text: l(
+        'A customized version, BEAT TRIPPER, was featured in the rhythm game section of Action Game no Iori, a Japanese browser game site running since 2007.',
+        'カスタマイズ版「BEAT TRIPPER」が、2007年から続くブラウザゲーム紹介サイト「アクションゲームの庵」の音ゲーカテゴリで紹介されました。',
+        '定制版《BEAT TRIPPER》被自2007年运营至今的日本浏览器游戏介绍网站“アクションゲームの庵”收录于音乐游戏分类。',
+      ),
+      link: l('Read the feature', '掲載ページを見る', '查看介绍页面'),
+    },
     text: {
       en: {
         name: 'Tomo Travel Music',
         short: 'Pick a record from the jukebox and play travel-inspired songs on six keys.',
         genre: 'Rhythm game (browser / Android)',
-        summary: 'A six-key rhythm game built around a jukebox. Flip through record sleeves, listen to a preview and play along as notes reach the judgment line. Each of the 27 songs has five difficulty levels, for a total of 135 charts.',
+        summary: 'A six-key rhythm game built around a jukebox. Flip through record sleeves, listen to a preview and play along as notes reach the judgment line. It now includes 33 songs and 170 charts across several difficulty levels.',
         role: 'Game design and development, chart production',
-        features: ['15-second song previews in the jukebox', 'Personal bests for score and combo, plus clear records for each chart', 'Portrait and landscape play with Japanese and English menus'],
+        features: ['15-second song previews in the jukebox', 'Customized version BEAT TRIPPER featured on a browser game site', 'Personal bests for score and combo, plus clear records for each chart', 'Portrait and landscape play with Japanese and English menus'],
       },
       ja: {
         name: 'とも旅ミュージック',
         short: 'ジュークボックスでレコードを選び、旅をテーマにした曲を6つのキーで演奏します。',
         genre: 'リズムゲーム（ブラウザ / Android）',
-        summary: 'レコードのジャケットをめくり、気になる曲を試聴してから演奏できるリズムゲームです。音符が判定ラインに重なる瞬間に6つのキーを叩きます。全27曲に5段階の難易度があり、135譜面から選べます。',
+        summary: 'レコードのジャケットをめくり、気になる曲を試聴してから演奏できるリズムゲームです。音符が判定ラインに重なる瞬間に6つのキーを叩きます。現在は全33曲・170譜面を収録し、難易度を選んで遊べます。',
         role: 'ゲームの企画・開発、譜面制作',
-        features: ['選曲画面でサビ付近を約15秒試聴', '譜面ごとに最高スコア・最高コンボ・クリア状況を記録', '縦画面・横画面でのプレイ、日本語・英語の表示に対応'],
+        features: ['選曲画面でサビ付近を約15秒試聴', 'カスタマイズ版「BEAT TRIPPER」がブラウザゲーム紹介サイトに掲載', '譜面ごとに最高スコア・最高コンボ・クリア状況を記録', '縦画面・横画面でのプレイ、日本語・英語の表示に対応'],
       },
       zh: {
         name: 'Tomo Travel Music',
         short: '在点唱机里挑一张唱片，用六个按键演奏以旅行为主题的乐曲。',
         genre: '节奏游戏（浏览器 / 安卓）',
-        summary: '翻看唱片封套、试听曲目，再跟着音乐演奏。当音符到达判定线时，按下对应的键。游戏收录27首歌曲，每首有五档难度，共135张谱面。',
+        summary: '翻看唱片封套、试听曲目，再跟着音乐演奏。当音符到达判定线时，按下对应的键。目前收录33首歌曲、共170张谱面，可按难度选择挑战。',
         role: '游戏策划与开发、谱面制作',
-        features: ['选曲时可以试听约15秒的副歌片段', '每张谱面分别记录最高分、最高连击数和通关情况', '支持横屏和竖屏游玩，界面可切换日语和英语'],
+        features: ['选曲时可以试听约15秒的副歌片段', '定制版《BEAT TRIPPER》被浏览器游戏介绍网站收录', '每张谱面分别记录最高分、最高连击数和通关情况', '支持横屏和竖屏游玩，界面可切换日语和英语'],
       },
     },
   },
@@ -616,6 +629,100 @@ const works: RawWork[] = [
     },
   },
   {
+    slug: 'nyanko-rush',
+    kind: 'game',
+    ...site.games['nyanko-rush'],
+    tint: '#2B1033',
+    glow: '#FF6B9D',
+    cover: {
+      src: img('works/nyanko-rush/cover.webp'),
+      alt: l(
+        'Nyanko Rush! key art: a Russian Blue leader cat and a crowd of cats charging toward glowing paw-print gates',
+        '「にゃんこラッシュ！」のキービジュアル。赤い首輪のロシアンブルーを先頭に、ネコの群れが肉球マークの光るゲートへ駆けていく',
+        '《Nyanko Rush!》主视觉：戴红项圈的俄罗斯蓝猫带领猫群，冲向发光的肉球门',
+      ),
+    },
+    phones: [
+      {
+        src: img('works/nyanko-rush/title.webp'),
+        alt: l(
+          'Title screen with stage select, the daily challenge, treasure chests and menus for upgrades, gacha, missions and the collection',
+          'タイトル画面。ステージ選択、今日のお題、宝箱、強化・ガチャ・ミッション・図鑑のメニューが並ぶ',
+          '标题画面：关卡选择、每日挑战、宝箱，以及强化、扭蛋、任务和图鉴菜单',
+        ),
+      },
+      {
+        src: img('works/nyanko-rush/play.webp'),
+        alt: l(
+          'Gameplay: after the +33 and +11 gates, a swarm of 420 cats fires “Meow!” bullets at the crowd',
+          'プレイ画面。「+33」「+11」のゲートで420匹に増えたネコたちが「ニャー！」弾幕を放つ',
+          '游戏画面：穿过“+33”“+11”门后增至420只的猫群发射“喵！”弹幕',
+        ),
+      },
+      {
+        src: img('works/nyanko-rush/boss.webp'),
+        alt: l(
+          'Boss cut-in: “WARNING!!” flashes as the stage boss, the Super Cat Maniac, appears',
+          'ボス登場のカットイン。「WARNING!!」の文字とともにステージボス「超・猫マニア」が現れる',
+          'Boss登场过场：伴随“WARNING!!”字样，关卡Boss“超・猫狂人”现身',
+        ),
+      },
+    ],
+    text: {
+      en: {
+        name: 'Nyanko Rush!',
+        short: 'Pass through number gates to grow an army of cats, then hold back a horde of cat lovers with “Meow!” bullets.',
+        genre: 'Shooting runner (browser / Android)',
+        headline: 'Multiply your cats at the gates. Push the crowd back with “Meow!”',
+        summary:
+          'A portrait-mode shooting runner. Steer your cats through “+10” and “×2” gates to grow the swarm, then hold back an oncoming crowd of cat lovers with a barrage of “Meow!” bullets. It includes 24 stages, an endless mode, a daily challenge, a lucky-cat gacha that runs on in-game coins only and eight different endings. Menus switch between Japanese and English.',
+        role: 'Game design and development, balance tuning, browser and Android versions',
+        features: [
+          '24 stages across two worlds, each with its own boss',
+          'Endless mode and a daily challenge where every player gets the same stage and rules',
+          'Eight endings that change with your results, plus an ending gallery',
+          'Lucky-cat gacha and upgrades that use in-game coins only (no real money)',
+          'One-tap switching between Japanese and English',
+          'Play in the browser (it can be added to the home screen) or as an Android app',
+        ],
+      },
+      ja: {
+        name: 'にゃんこラッシュ！',
+        short: 'ゲートをくぐって仲間ネコを増やし、「ニャー！」弾幕で猫好き人間の大群を撃退する縦画面アクションです。',
+        genre: '弾幕シューティング・ランナー（ブラウザ / Android）',
+        headline: 'ゲートで仲間を増やして、「ニャー！」で押し返す。',
+        summary:
+          '「+10」「×2」の猫耳ネオンゲートをくぐって仲間ネコを増やし、迫りくる猫好き人間の大群を「ニャー！」弾幕で撃退する縦画面のシューティング・ランナーです。全24ステージとエンドレスモード、今日のお題、ゲーム内コインで回す招き猫ガチャ、全8種のエンディングを収録。日本語と英語の切り替えにも対応しています。',
+        role: 'ゲームの企画・開発、バランス調整、ブラウザ版・Android版の制作',
+        features: [
+          '2つのワールドに全24ステージ。ステージごとに固有のボスが登場',
+          'エンドレスモードと、全員が同じ条件で挑む「今日のお題」',
+          'プレイ結果で分岐する全8種のエンディングと、エンディング図鑑',
+          'ゲーム内コインだけで回せる招き猫ガチャと強化（課金なし）',
+          '日本語・英語をワンタップで切り替え',
+          'ブラウザ（ホーム画面に追加して全画面でも遊べる）とAndroidアプリに対応',
+        ],
+      },
+      zh: {
+        name: 'Nyanko Rush!',
+        short: '穿过数字门让猫咪伙伴越变越多，再用“喵！”弹幕击退蜂拥而来的爱猫人群。',
+        genre: '弹幕射击跑酷（浏览器 / 安卓）',
+        headline: '穿过数字门壮大猫群，\u200b用“喵！”把人群推回去。',
+        summary:
+          '一款竖屏射击跑酷游戏。带领猫咪穿过“+10”“×2”的猫耳霓虹门，让伙伴越来越多，再用“喵！”弹幕击退蜂拥而来的爱猫人群。收录24个关卡、无尽模式、每日挑战、只用游戏内金币抽取的招财猫扭蛋和8种结局，并支持日语与英语切换。',
+        role: '游戏策划与开发、数值平衡调整、浏览器版与安卓版制作',
+        features: [
+          '两个世界共24个关卡，每关都有专属Boss',
+          '无尽模式，以及所有玩家条件相同的“每日挑战”',
+          '根据游戏结果分支的8种结局与结局图鉴',
+          '只用游戏内金币即可抽取的招财猫扭蛋与强化（无需付费）',
+          '一键切换日语和英语',
+          '支持浏览器（可添加到主屏幕全屏游玩）和安卓应用',
+        ],
+      },
+    },
+  },
+  {
     slug: 'tomo-travel-channel',
     kind: 'video',
     url: 'https://www.youtube.com/@TomoTravel-PM',
@@ -656,6 +763,305 @@ const works: RawWork[] = [
       },
     },
   },
+  {
+    slug: 'tomo-planet-snowfield',
+    kind: 'vrchat',
+    tint: '#231036',
+    glow: '#E79AFF',
+    cover: {
+      src: img('works/tomo-planet-snowfield/cover.webp'),
+      alt: l(
+        'Snowfield Lounge in VRChat: a purple night sky, pink snowfield, full moon, crescent monuments and falling heart-shaped snow',
+        'VRChatワールド「とも旅プラネット 雪原ラウンジ」。紫の夜空とピンクの雪原に、満月と三日月のモニュメント、ハートの雪が舞う景色',
+        'VRChat世界“Tomo Travel Planet 雪原酒廊”：紫色夜空与粉色雪原上，满月、新月雕塑与飘落的心形雪花相映',
+      ),
+    },
+    gallery: {
+      pc: [
+        {
+          src: img('works/tomo-planet-snowfield/lounge.webp'),
+          alt: l(
+            'Moon-viewing lounge deck with lanterns, seating for six and interactive snowballs',
+            '灯籠の明かりがゆらめく月見席と、手に取って投げ合える雪玉の台',
+            '灯笼微光摇曳的赏月席，以及可以拾起互掷的雪球台',
+          ),
+        },
+        {
+          src: img('works/tomo-planet-snowfield/rest.webp'),
+          alt: l(
+            'Futon resting area where visitors can lie back and look up at the starry sky',
+            '仰向けに寝転んで星空や流れ星を見上げられる布団の休憩スペース',
+            '可以仰躺下来仰望星空和流星的被褥休息区',
+          ),
+        },
+        {
+          src: img('works/tomo-planet-snowfield/vr-rhythm.webp'),
+          alt: l(
+            'Built-in 7-song rhythm game playable with VR hand swings or PC keys, with personal best tracking',
+            'ワールド内で遊べる7曲収録の音ゲー。VRは手を振って、PCはキー操作でノーツを斬る',
+            '世界内置的7曲节奏游戏，VR可挥手切音符，PC可用键盘游玩并记录个人最佳成绩',
+          ),
+        },
+        {
+          src: img('works/tomo-planet-snowfield/mirror.webp'),
+          alt: l(
+            'Round moon mirror with local switches for off, high-quality and lightweight modes',
+            'OFF・高画質・軽量を自分の画面だけで切り替えられる「月の鏡」と操作パネル',
+            '可仅在本地画面切换关闭、高画质和轻量模式的“月之镜”与控制面板',
+          ),
+        },
+      ],
+      sp: [],
+    },
+    text: {
+      en: {
+        name: 'Snowfield Lounge',
+        short: 'An original VRChat world under a purple night sky, with a moon-viewing lounge, rest area and built-in rhythm game.',
+        genre: 'VRChat world (PC and Quest)',
+        headline: 'A relaxing moonlit snowfield in VRChat — built for both PC and Quest.',
+        summary:
+          'An original VRChat world inspired by Tomo Travel. Visitors can relax in the moon-viewing lounge, lie on futons to watch shooting stars, toss snowballs, leave footprints in the snow and play a built-in seven-song rhythm game in VR or on PC.',
+        audience: 'VRChat players looking for a calm hangout space with friends, on PC or standalone Quest',
+        role: 'Concept, 3D modeling, world lighting, interactive gimmicks and Unity build (PC and Quest)',
+        design: [
+          {
+            title: 'A gentle moonlit atmosphere',
+            body: 'Soft moonlight, warm lanterns, occasional shooting stars and heart-shaped snowflakes create a calm night space that feels inviting without being harsh on the eyes.',
+          },
+          {
+            title: 'Personal comfort controls',
+            body: 'Each visitor can independently adjust snowfall intensity, ambient snow sound volume and mirror quality (off, high quality or lightweight) without affecting anyone else.',
+          },
+          {
+            title: 'Relaxation plus playful gimmicks',
+            body: 'Alongside quiet seating and futons, visitors can throw synced snowballs or step into a built-in 7-song rhythm game with saved personal bests and an instance leaderboard.',
+          },
+        ],
+        features: [
+          'Compatible with both PC VR / Desktop and standalone Meta Quest',
+          'Footprints and crisp snow footsteps when walking across the field',
+          'Moon-viewing seating for 6 and 3 futon beds for stargazing',
+          'Built-in 7-song rhythm game (4 difficulties, PC keys and VR hand-swing saber play)',
+          'Saved personal settings and best scores with an in-instance leaderboard',
+          'Synced throwable snowballs that return automatically',
+          'Round moon mirror with Off, High-quality and Lightweight toggles',
+          'Local control panels for snowfall amount and ambient sound volume',
+        ],
+      },
+      ja: {
+        name: 'とも旅プラネット 雪原ラウンジ',
+        short: '紫の夜空とピンクの雪原で月を眺め、音楽や音ゲーも楽しめるVRChat用オリジナルワールド。',
+        genre: 'VRChatワールド（PC / Quest）',
+        headline: '月を眺めてくつろぎ、音ゲーでも遊べるVRChatオリジナルワールド。',
+        summary:
+          '「とも旅ちゃんねる」の世界観をもとに制作した、PC・Quest両対応のVRChatワールドです。月見席や布団でのんびり過ごせるほか、歩くと雪に足跡と足音が残る演出、投げ合える雪玉、月の鏡、さらにVRでもPCでも遊べる7曲収録のノーツ斬り音ゲーまで組み込んでいます。',
+        audience: 'VRChatで友達とゆっくり話したり、音楽やミニゲームを楽しんだりしたいPC・Questユーザー',
+        role: '企画・3Dモデリング・ライティング・ギミック実装・Unityビルド（PC / Quest）',
+        design: [
+          {
+            title: '目にやさしく幻想的な夜の世界観',
+            body: '紫の夜空とピンクの雪原に、やわらかな月明かりと灯籠の光を組み合わせました。ときどき流れる流れ星やハートの雪で、長く居たくなる空気感をつくっています。',
+          },
+          {
+            title: '一人ひとりに合わせられる快適設定',
+            body: '降る雪の量、雪の環境音、月の鏡（OFF・高画質・軽量）はすべて自分の画面だけに反映されるため、端末の性能や好みに合わせて快適に過ごせます。',
+          },
+          {
+            title: 'くつろぎと遊びの両立',
+            body: '月見席や星空を見上げられる布団に加え、同期して投げ合える雪玉や、7曲・4難易度で遊べて自己ベストが保存される音ゲーも用意しています。',
+          },
+        ],
+        features: [
+          'PC版（VR・デスクトップ）および Quest 単体版に対応',
+          '歩くと雪面に足跡が残り、雪を踏む足音が鳴る演出',
+          '月見席（6席）と、仰向けに寝転んで星空を見上げられる布団（3組）',
+          '7曲・4難易度収録のワールド内蔵リズムゲーム（PCキー操作・VR両対応）',
+          '設定や自己ベストの保存機能と、同じインスタンス内のランキング表示',
+          'ほかの人にも同期して見える、拾って投げられる雪玉',
+          'OFF・高画質・軽量を切り替えられる「月の鏡」',
+          '雪の量（0〜200%）と環境音の音量を調整できるパネル',
+        ],
+      },
+      zh: {
+        name: 'Tomo Travel Planet 雪原酒廊',
+        short: '在紫色夜空与粉色雪原下赏月、听音乐、玩节奏游戏的VRChat原创世界。',
+        genre: 'VRChat世界（PC / Quest）',
+        headline: '既能静静赏月休息，也能游玩节奏游戏的VRChat原创世界。',
+        summary:
+          '基于“Tomo Travel”世界观打造的VRChat原创世界，同时支持PC与Quest。访客可以在赏月席小坐、躺在被褥上仰望星空、互掷雪球、在雪地上留下脚印，还可以用VR挥手或PC按键游玩内置的7首乐曲节奏游戏。',
+        audience: '想在VRChat里和朋友轻松聊天、体验音乐与小游戏的PC及Quest用户',
+        role: '策划・3D建模・灯光・互动机关开发・Unity打包（PC / Quest）',
+        design: [
+          {
+            title: '柔和梦幻的月夜氛围',
+            body: '紫色夜空搭配粉色雪原、柔和月光与温暖灯笼，点缀偶尔划过的流星和心形雪花，营造久待也舒适的空间。',
+          },
+          {
+            title: '照顾每位访客的本地设置',
+            body: '降雪量、环境音效音量以及月之镜的画质（关闭・高画质・轻量）都仅在本地生效，可根据设备性能和个人喜好自由调节。',
+          },
+          {
+            title: '放松与互动兼备',
+            body: '除了安静的赏月席与星空被褥，还加入了全员同步的雪球互动，以及可保存个人最佳成绩并显示房间排行榜的7曲节奏游戏。',
+          },
+        ],
+        features: [
+          '同时支持PC（VR与桌面）以及Meta Quest独立版',
+          '在雪地上行走会留下脚印并响起踩雪音效',
+          '6人赏月席与3组可仰望星空的被褥休息区',
+          '内置7首曲目・4档难度的节奏游戏（支持PC按键与VR挥手切音符）',
+          '保存个人设置与最高分，并显示同一房间的排行榜',
+          '可拾起并互掷、自动复位的同步雪球',
+          '支持关闭・高画质・轻量切换的“月之镜”',
+          '可自由调节降雪量与环境音音量的本地面板',
+        ],
+      },
+    },
+  },
+  {
+    slug: 'futeneko-avatar',
+    kind: 'vrchat',
+    tint: '#1A1728',
+    glow: '#F2A359',
+    cover: {
+      src: img('works/futeneko-avatar/cover.webp'),
+      alt: l(
+        'Futeneko original 3D cat avatar for VRChat wearing a tilted Halloween mini silk hat over one ear',
+        'ハロウィン風ミニシルクハットを片耳にちょこんと乗せた、VRChat用3D猫アバター「ふてねこ」',
+        '单耳斜戴万圣节风格迷你礼帽的VRChat原创3D猫咪虚拟形象“Futeneko”',
+      ),
+    },
+    gallery: {
+      pc: [
+        {
+          src: img('works/futeneko-avatar/hat-closeup.webp'),
+          alt: l(
+            'Close-up of the detachable Halloween mini silk hat with ribbon, gold buckle, pumpkin charm and bat wings',
+            '着脱可能なハロウィン風ミニシルクハットのクローズアップ。リボン、ゴールドバックル、ミニかぼちゃ、コウモリ羽を造形',
+            '可摘戴的万圣节迷你礼帽特写：配有丝带、复古金扣、迷你南瓜与蝙蝠翅膀装饰',
+          ),
+        },
+        {
+          src: img('works/futeneko-avatar/base-avatar.webp'),
+          alt: l(
+            'Base Futeneko avatar with the silk hat toggled off, showing plush felt texture and zipper belly detail',
+            'EXメニューで帽子を外した素のふてねこ。ぬいぐるみ風の布目質感とお腹のジッパー＆肉球ワッペン',
+            '在菜单中摘下礼帽后的基础形态，呈现毛绒织物质感与腹部的拉链及肉球徽章细节',
+          ),
+        },
+        {
+          src: img('works/futeneko-avatar/back-view.webp'),
+          alt: l(
+            'Back three-quarter view showing the PhysBone-animated tail and ribbon tails on the silk hat',
+            '後ろ姿。PhysBoneで自然に揺れる尻尾と、シルクハット後方のリボン飾り',
+            '背面视角：展示带有PhysBone自然摆动效果的尾巴与礼帽后方的丝带尾饰',
+          ),
+        },
+      ],
+      sp: [],
+    },
+    text: {
+      en: {
+        name: 'Futeneko',
+        short: 'An original plush-style cat 3D avatar for VRChat with facial expressions, a swishing tail and a toggleable Halloween silk hat.',
+        genre: 'VRChat 3D avatar (PC and Quest)',
+        headline: 'A plush-style original cat avatar with a toggleable silk hat — optimized for PC and Quest.',
+        summary:
+          'An original 3D cat avatar built from scratch with Blender and Unity for VRChat. Designed with soft plush fabric textures, tuned VR eye position and arm proportions, eight switchable facial expressions, a PhysBone tail and a detachable Halloween mini silk hat that perches neatly over one ear.',
+        audience: 'Creators, streamers and VRChat users looking for an original character avatar or custom accessories',
+        role: '3D modeling, texturing, rigging, VR IK tuning, accessory creation and VRChat SDK setup (PC and Quest)',
+        design: [
+          {
+            title: 'Soft plush look and distinct charm',
+            body: 'Fine diagonal fabric textures, expressive sleepy eyes, a front zipper and paw-pad patch give the character a handcrafted plush-toy feel in VR.',
+          },
+          {
+            title: 'Toggleable one-ear silk hat',
+            body: 'The Halloween mini silk hat fits cleanly over one ear without clipping and can be put on or taken off anytime from VRChat’s radial menu, synced for everyone.',
+          },
+          {
+            title: 'Tuned for real VR movement and Quest',
+            body: 'Viewpoint and shoulder-to-arm proportions are calibrated for natural VR posture, and the Quest build stays within the Medium triangle budget (under 15,000 triangles) even with the hat equipped.',
+          },
+        ],
+        features: [
+          'Compatible with both PC and standalone Meta Quest (Quest Medium rank maintained)',
+          'Full 15-viseme lip sync, automatic blinking and natural eye tracking',
+          '8 switchable facial expressions via the Expression Menu',
+          'Toggleable Halloween mini silk hat accessory (saved and synced across players)',
+          'PhysBone-driven tail that swishes naturally with movement and can be grabbed',
+          'VR viewpoint and humanoid rig tuned for comfortable standing and arm posture',
+          'Android-compatible toon shaders and shared texture atlases for lightweight rendering',
+        ],
+      },
+      ja: {
+        name: 'ふてねこ',
+        short: 'ぬいぐるみ風の質感に、8種の表情切替と着脱できるハロウィン風シルクハットを備えたVRChat用3D猫アバター。',
+        genre: 'VRChat 3Dアバター（PC / Quest）',
+        headline: '表情切替と着脱シルクハットを備えた、PC・Quest両対応のオリジナル猫アバター。',
+        summary:
+          'BlenderとUnityで制作した、VRChat用のオリジナル3D猫アバターです。ぬいぐるみ風の布目質感とお腹のジッパー・肉球ワッペンを特徴とし、リップシンクや目線追従、PhysBoneで揺れる尻尾、8種類の表情切替に加え、片耳にちょこんと乗るハロウィン風ミニシルクハットをVRChat内のメニューからいつでも着脱できます。',
+        audience: 'オリジナルキャラクターのアバター化や、VRChat向けアクセサリ制作を検討しているクリエイター・個人の方',
+        role: '3Dモデリング・テクスチャ制作・リギング・VR視点／IK調整・アクセサリ制作・Unityセットアップ（PC / Quest）',
+        design: [
+          {
+            title: 'ぬいぐるみのようなやさしい質感',
+            body: '細かな布目のテクスチャ、ジト目の表情、お腹のジッパーや肉球ワッペンまで丁寧に作り込み、VR空間で近くから見ても愛着のわく仕上がりを目指しました。',
+          },
+          {
+            title: '片耳にちょこんと乗る着脱式シルクハット',
+            body: '猫耳が突き抜けない形状でフィットさせたハロウィン風ミニシルクハットを制作。VRChat内のEXメニューからワンタップで付け外しでき、ほかの人にも同期して見えます。',
+          },
+          {
+            title: 'VRでの自然な動きとQuest軽量化の両立',
+            body: 'VR装着時に腕が自然に下りるよう視点とボーン比率を調整。Quest版は帽子込みでも15,000ポリゴン以内（Medium帯）に収まるよう軽量化しています。',
+          },
+        ],
+        features: [
+          'PC版および Quest 単体版の両対応（Quest版は帽子込みでMediumランク基準内）',
+          '15音素のリップシンク・まばたき・自然な目線追従（Eye Look）',
+          'EXメニューから切り替えられる8種類の表情アニメーション',
+          'ワンタップで着脱でき、状態保存・他プレイヤー同期に対応したハロウィン風シルクハット',
+          '動きに合わせて自然に揺れ、掴むこともできるPhysBone尻尾',
+          'VR装着時の立ち姿勢・腕の角度を検証したリグおよび視点調整',
+          'モバイル対応トゥーンシェーダーとアトラス化による軽量設計',
+        ],
+      },
+      zh: {
+        name: 'Futeneko 傲娇猫',
+        short: '拥有毛绒织物质感、8种表情切换与可摘戴万圣节迷你礼帽的VRChat原创3D猫咪虚拟形象。',
+        genre: 'VRChat 3D虚拟形象（PC / Quest）',
+        headline: '支持表情切换与礼帽摘戴的PC・Quest双端原创猫咪3D形象。',
+        summary:
+          '使用Blender和Unity打造的VRChat原创3D猫咪虚拟形象。以柔和的毛绒织物质感与腹部拉链、肉球徽章为特色，具备口型同步、视线追踪、PhysBone摆动尾巴与8种表情切换，还配备了一顶单耳斜戴的万圣节迷你礼帽，可在VRChat菜单中随时摘戴。',
+        audience: '希望制作原创3D虚拟形象或VRChat专属配饰的创作者与个人用户',
+        role: '3D建模・贴图绘制・骨骼绑定・VR视角与IK调优・配饰制作・Unity配置（PC / Quest）',
+        design: [
+          {
+            title: '柔软的毛绒玩偶质感',
+            body: '细腻的斜纹织物贴图、慵懒的眼神、腹部拉链与肉球徽章等细节，让角色在VR中近距离观看也充满亲和力。',
+          },
+          {
+            title: '单耳斜戴的可摘戴礼帽',
+            body: '万圣节迷你礼帽精准贴合单侧猫耳不穿模，可通过VRChat菜单一键佩戴或摘下，并向其他玩家同步显示。',
+          },
+          {
+            title: '兼顾VR自然姿态与Quest轻量化',
+            body: '精细校准了VR视角与肩臂比例，让双臂自然下垂；Quest版即使佩戴礼帽也控制在15,000面以内（Medium等级标准）。',
+          },
+        ],
+        features: [
+          '同时支持PC与Meta Quest独立版（Quest版含礼帽保持在Medium面数标准内）',
+          '15音素口型同步、自动眨眼与自然视线追踪',
+          '可通过表情菜单切换的8种面部表情动画',
+          '支持一键摘戴、状态保存与多人同步的万圣节迷你礼帽配饰',
+          '随动作自然摆动、支持抓取互动的PhysBone尾巴',
+          '针对VR站姿与手臂角度验证校准的人形骨骼与视角设置',
+          '采用移动端卡通着色器与贴图图集，保证流畅轻量运行',
+        ],
+      },
+    },
+  },
 ];
 
 const shot = (s: RawShot | undefined, lang: Lang): Shot | undefined => (s ? { src: s.src, alt: s.alt[lang] } : undefined);
@@ -677,6 +1083,8 @@ function localize(w: RawWork, lang: Lang) {
     mobile: shot(w.mobile, lang),
     mobileFull: shot(w.mobileFull, lang),
     gallery: w.gallery && { pc: w.gallery.pc.map((s) => shot(s, lang)!), sp: w.gallery.sp.map((s) => shot(s, lang)!) },
+    phones: w.phones?.map((s) => shot(s, lang)!),
+    press: w.press && { url: w.press.url, text: w.press.text[lang], link: w.press.link[lang] },
     t: { ...w.text[lang], tabTitle: w.tabTitle },
   };
 }

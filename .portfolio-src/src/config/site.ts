@@ -52,6 +52,10 @@ export const site = {
       itch: 'https://tomotravel.itch.io/tomo-nightwalker',
       apk: 'https://tomo-nightwalker-apk.tom-middle-pakipaki2.workers.dev/TomoNightwalker-Android-latest.apk',
     },
+    'nyanko-rush': {
+      url: 'https://nyanko-rush.pages.dev/',
+      apk: 'https://nyanko-rush.pages.dev/NyankoRush.apk',
+    },
   },
 } as const;
 

@@ -1,35 +1,68 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Browser from '../components/Browser.astro';
 import Phone from '../components/Phone.astro';
 import MediaWorkCard from '../components/MediaWorkCard.astro';
+import GameStage from '../components/GameStage.astro';
+import SectionHead from '../components/SectionHead.astro';
+import VideoCard from '../components/VideoCard.astro';
+import ExtLink from '../components/ExtLink.astro';
+import Icon from '../components/Icon.astro';
 import ContactBand from '../components/ContactBand.astro';
 import { useI18n } from '../i18n';
-import { worksFor } from '../data/works';
+import { site } from '../config/site';
+import { worksFor, videosFor, isLatin } from '../data/works';
 
-const { t, u, lang } = useI18n(Astro.url);
+const { t, u, lang, sep } = useI18n(Astro.url);
 
 const p = t.worksPage;
 const works = worksFor(lang);
 const webWorks = works.filter((w) => w.kind === 'web');
 const games = works.filter((w) => w.kind === 'game');
-const mediaGroups = [
-  { id: 'games', title: p.gamesTitle(games.length), works: games },
-  { id: 'video', title: p.videoTitle, works: works.filter((w) => w.kind === 'video') },
-];
+// いちばん新しいゲームを大きく見せ、残りは3列で並べる
+const featured = games.find((w) => w.slug === 'nyanko-rush') ?? games[0];
+const otherGames = games.filter((w) => w.slug !== featured.slug);
+const vrWorks = works.filter((w) => w.kind === 'vrchat');
+const channel = works.find((w) => w.kind === 'video')!;
+const videos = videosFor(lang);
+
+// ページ上部の「ジャンルから探す」
+const index = [
+  { id: 'web', name: p.webTitle, count: webWorks.length, thumb: webWorks.find((w) => w.slug === 'k-amigo')!.desktop!.src, tint: '#22091e' },
+  { id: 'games', name: p.gamesNav, count: games.length, thumb: featured.cover.src, tint: featured.tint },
+  { id: 'vrchat', name: p.vrchatNav, count: vrWorks.length, thumb: vrWorks[0].cover.src, tint: vrWorks[0].tint },
+  { id: 'video', name: p.videoTitle, count: 1, thumb: videos[0].thumb, tint: channel.tint },
+].filter((g) => g.count > 0);
+
+const featuredDetail = u(`works/${featured.slug}/`);
 ---
 <Base title={p.title} description={p.lead} og="works.jpg">
-  <div class="wrap page-head">
+  <div class="wrap page-head works-head">
     <h1 id="works-title">{p.title}</h1>
     <p class="page-head__lead">{p.lead}</p>
-    <nav class="works-jumps" aria-labelledby="works-title">
-      <a class="textlink" href="#web-title">{p.webTitle}</a>
-      {mediaGroups.map((group) => <a class="textlink" href={`#${group.id}`}>{group.title}</a>)}
+    <nav class="cat-index" aria-label={p.indexLabel}>
+      <ul>
+        {index.map((g) => (
+          <li>
+            <a href={`#${g.id}`}>
+              <span class="cat-index__img" style={`--tint:${g.tint}`}>
+                <Image src={g.thumb} alt="" widths={[240, 480]} sizes="(min-width: 1100px) 320px, (min-width: 700px) 22vw, 44vw" loading="eager" decoding="async" />
+              </span>
+              <span class="cat-index__text">
+                <strong>{g.name}</strong>
+                <small>{p.count(g.count)}</small>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </nav>
   </div>
 
-  <section class="wrap" aria-labelledby="web-title">
-    <h2 class="group-title" id="web-title">{p.webTitle}</h2>
+  <!-- Webサイト -->
+  <section class="wrap works-group" id="web" aria-labelledby="web-title">
+    <SectionHead title={p.webTitle} lead={p.webLead} id="web-title" class="sh--group" />
     <ul class="wgrid">
       {webWorks.map((w) => (
         <li>
@@ -49,14 +82,58 @@ const mediaGroups = [
     </ul>
   </section>
 
-  {mediaGroups.map((group) => (
-    <section class="wrap works-group" aria-labelledby={group.id}>
-      <h2 class="group-title" id={group.id}>{group.title}</h2>
-      <ul class:list={['wgrid', { 'wgrid--games': group.id === 'games' }]}>
-        {group.works.map((work) => <li><MediaWorkCard work={work} /></li>)}
+  <!-- ゲーム：最新作を大きく、ほかは3列 -->
+  <section class="wrap works-group" id="games" aria-labelledby="games-title">
+    <SectionHead title={p.gamesTitle(games.length)} lead={p.gamesLead} id="games-title" class="sh--group" />
+    <article class="wfeature" style={`--tint:${featured.tint};--glow:${featured.glow}`} aria-labelledby="featured-game">
+      <div class="wfeature__text">
+        <p class="wfeature__label">{p.latest}</p>
+        <p class="panel__genre">{featured.t.genre}</p>
+        <h3 class:list={['wfeature__name', { en: isLatin(featured.t.name) }]} id="featured-game"><a href={featuredDetail}>{featured.t.name}</a></h3>
+        <p class="wfeature__summary">{featured.t.short}</p>
+        <div class="actions">
+          <a class="btn" href={featuredDetail}>{t.common.viewDetail}<span class="visually-hidden">{sep}{featured.t.name}</span></a>
+          {featured.url && <ExtLink href={featured.url} class="btn btn--ghost">{t.gameDetail.play}</ExtLink>}
+        </div>
+        {featured.apk && (
+          <p class="wfeature__apk"><a class="textlink" href={featured.apk} rel="noopener">{t.gameDetail.apk}<Icon name="download" /></a></p>
+        )}
+      </div>
+      <GameStage work={featured} bare />
+    </article>
+    <ul class="wgrid wgrid--games">
+      {otherGames.map((work) => <li><MediaWorkCard work={work} /></li>)}
+    </ul>
+  </section>
+
+  <!-- VRChat -->
+  {vrWorks.length > 0 && (
+    <section class="wrap works-group" id="vrchat" aria-labelledby="vrchat-title">
+      <SectionHead title={p.vrchatTitle} lead={p.vrchatLead} id="vrchat-title" class="sh--group" />
+      <ul class="wgrid wgrid--vr">
+        {vrWorks.map((work) => <li><MediaWorkCard work={work} strip /></li>)}
       </ul>
     </section>
-  ))}
+  )}
+
+  <!-- 動画：チャンネルと動画をひとつのパネルで -->
+  <section class="wrap works-group" id="video" aria-labelledby="video-title">
+    <SectionHead title={p.videoTitle} lead={p.videoLead} id="video-title" class="sh--group" />
+    <div class="wchannel" style={`--tint:${channel.tint};--glow:${channel.glow}`}>
+      <div class="wchannel__text">
+        <p class="panel__genre">{channel.t.genre}</p>
+        <h3 class:list={['wchannel__name', { en: isLatin(channel.t.name) }]}><a href={u(`works/${channel.slug}/`)}>{channel.t.name}</a></h3>
+        <p class="wchannel__short">{channel.t.short}</p>
+        <div class="actions">
+          <a class="btn" href={u(`works/${channel.slug}/`)}>{t.common.viewDetail}<span class="visually-hidden">{sep}{channel.t.name}</span></a>
+          <ExtLink href={site.social.youtube} class="btn btn--ghost">{t.videoDetail.channel}</ExtLink>
+        </div>
+      </div>
+      <div class="videos wchannel__videos">
+        {videos.map((v) => <VideoCard video={v} />)}
+      </div>
+    </div>
+  </section>
 
   <ContactBand />
 </Base>

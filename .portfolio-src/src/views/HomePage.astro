@@ -19,6 +19,7 @@ const h = t.home;
 const works = worksFor(lang);
 const webWorks = works.filter((work) => work.kind === 'web');
 const games = works.filter((work) => work.kind === 'game');
+const vrWorks = works.filter((work) => work.kind === 'vrchat');
 const nightwalker = getWork('tomo-nightwalker', lang);
 const videos = videosFor(lang);
 const s = h.services;
@@ -29,6 +30,7 @@ const rowThumbs = {
   care: img('works/k-amigo/d1.webp'),
   video: img('video/T8fWpREZLpY.webp'),
   digital: img('works/tomo-nightwalker/battle-rift.webp'),
+  vrchat: img('works/tomo-planet-snowfield/cover.webp'),
 } as const;
 ---
 <Base>
@@ -155,11 +157,25 @@ const rowThumbs = {
           {nightwalker.apk && <p class="gameband__note">{h.game.apkNote}</p>}
         </div>
       </div>
-      <ul class="wgrid">
+      <ul class="wgrid wgrid--games">
         {games.filter((work) => work.slug !== nightwalker.slug).map((work) => <li><MediaWorkCard work={work} /></li>)}
       </ul>
     </div>
   </section>
+
+  <!-- VRChat（ワールド・3Dアバター） -->
+  {vrWorks.length > 0 && (
+    <section class="section" aria-labelledby="vr-title">
+      <div class="wrap">
+        <SectionHead title={h.vrchat.title} lead={h.vrchat.lead} id="vr-title">
+          <a class="textlink" href={u('works/#vrchat')}>{h.vrchat.more}</a>
+        </SectionHead>
+        <ul class="wgrid wgrid--vr">
+          {vrWorks.map((work) => <li><MediaWorkCard work={work} strip /></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
 
   <!-- プロフィール -->
   <section class="section" aria-labelledby="about-title">

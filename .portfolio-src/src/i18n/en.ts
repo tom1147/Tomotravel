@@ -54,12 +54,12 @@ const en: Dict = {
     },
     works: {
       title: 'Selected work',
-      lead: 'I design and run Tomo Travel, write its articles and make its three games. Here are a few of the websites I’ve built.',
+      lead: 'I design and run Tomo Travel, write its articles and make its four games. Here are a few of the websites I’ve built.',
       more: 'View all work',
     },
     services: {
       title: 'What I can do for you',
-      lead: 'My main focus is websites for freelancers, creators and small businesses. I also offer updates after launch, video production and small games.',
+      lead: 'My main focus is websites for freelancers, creators and small businesses. I also offer updates after launch, video production, small games and VRChat worlds and 3D avatars.',
       rows: [
         {
           key: 'web',
@@ -96,6 +96,15 @@ const en: Dict = {
           amount: '',
           unit: 'Quote on request',
           href: 'works/#games',
+        },
+        {
+          key: 'vrchat',
+          title: 'VRChat worlds and 3D avatars',
+          body: 'Original VRChat worlds, 3D avatars and toggleable accessories built for both PC and Quest.',
+          pre: '',
+          amount: '',
+          unit: 'Quote on request',
+          href: 'works/#vrchat',
         },
       ],
       priceNote: 'All prices are in US dollars.',
@@ -140,14 +149,19 @@ const en: Dict = {
       ctaApk: 'Android app (APK)',
       apkNote: 'The APK is a large file, so downloading over Wi-Fi is recommended.',
     },
+    vrchat: {
+      title: 'VRChat worlds and 3D avatars',
+      lead: 'I also create original VRChat worlds, 3D character avatars and toggleable accessories optimized for both PC and standalone Quest.',
+      more: 'See VRChat work',
+    },
     about: {
       title: 'One person, from first message to launch.',
-      body: 'I’m an independent creator based in Japan. Alongside websites and landing pages, I run a travel YouTube channel and develop browser games. You talk directly to the person building your site, so communication stays simple and small adjustments are easy.',
+      body: 'I’m an independent creator based in Japan. Alongside websites and landing pages, I run a travel YouTube channel, develop browser games and create 3D avatars and worlds for VRChat. You talk directly to the person building your project, so communication stays simple and small adjustments are easy.',
       more: 'More about me',
       facts: [
         { k: 'Based in', v: 'Japan' },
         { k: 'YouTube', v: 'Tomo Travel Channel' },
-        { k: 'Makes', v: 'Web, video and games' },
+        { k: 'Makes', v: 'Web, video, games and VRChat' },
       ],
     },
   },
@@ -197,12 +211,18 @@ const en: Dict = {
       items: ['Original mini games', 'Interactive web content', 'AI-assisted images and video'],
       link: 'Explore the games',
     },
+    vrchat: {
+      title: 'VRChat worlds and 3D avatars',
+      body: 'Original VRChat worlds and custom 3D avatars with facial expressions and toggleable accessories, built for both PC and Quest.',
+      items: ['Original VRChat worlds and gimmicks', 'Custom 3D avatars (PC and Quest)', 'Toggleable hats and accessories'],
+      link: 'See VRChat work',
+    },
     priceButton: 'View pricing',
   },
 
   servicesPage: {
     title: 'Services',
-    lead: 'My main service is websites for freelancers, creators and small businesses. I can also help with updates after launch, video and games.',
+    lead: 'My main service is websites for freelancers, creators and small businesses. I can also help with updates after launch, video, games and VRChat worlds and 3D avatars.',
     otherTitle: 'More ways I can help',
     whyTitle: 'Why work with me',
     combo: {
@@ -304,7 +324,7 @@ const en: Dict = {
     role: 'Freelance web designer and video creator',
     intro: [
       'I’m an independent creator based in Japan. I design and build websites and landing pages for individuals, creators and small businesses, handling everything myself from design to launch.',
-      'I also plan, film and edit the videos on my YouTube channel, Tomo Travel Channel. My travels inspired the channel’s website and three browser games spanning merge puzzles, tower defense and rhythm games.',
+      'I also plan, film and edit the videos on my YouTube channel, Tomo Travel Channel. Alongside the channel’s website and four browser games, I build original VRChat worlds and 3D character avatars compatible with both PC and Quest.',
     ],
     doLabel: 'What I do',
     do: [
@@ -313,6 +333,7 @@ const en: Dict = {
       'Video planning, filming and editing',
       'Running Tomo Travel Channel on YouTube',
       'Browser games and interactive content',
+      'VRChat worlds, 3D avatars and accessories',
     ],
     whyLabel: 'How I work',
     why: [
@@ -342,6 +363,7 @@ const en: Dict = {
         { label: 'Website or landing page', value: '【ポートフォリオ EN】Webサイト・LP制作のご相談' },
         { label: 'Updates or fixes', value: '【ポートフォリオ EN】公開後の更新・修正のご相談' },
         { label: 'Video production', value: '【ポートフォリオ EN】動画制作のご相談' },
+        { label: 'VRChat world or 3D avatar', value: '【ポートフォリオ EN】VRChatワールド・3Dアバター制作のご相談' },
         { label: 'Games or something else', value: '【ポートフォリオ EN】ゲーム・そのほかのご相談' },
       ],
       messagePlaceholder: 'Tell me about your goals, the content you’d like and your ideal launch date — whatever you know so far.',
@@ -378,10 +400,20 @@ const en: Dict = {
 
   worksPage: {
     title: 'Work',
-    lead: 'A selection of the websites, videos and games I’ve made. Open any project for details and a link to the live site.',
+    lead: 'A selection of the websites, games, VRChat projects and videos I’ve made. Open any project to see the real screens and what I worked on.',
     webTitle: 'Websites',
     gamesTitle: (count: number) => `Original games (${count})`,
+    vrchatTitle: 'VRChat (worlds and 3D avatars)',
     videoTitle: 'Video',
+    gamesNav: 'Original games',
+    vrchatNav: 'VRChat',
+    indexLabel: 'Browse by category',
+    count: (n: number) => `${n} ${n === 1 ? 'project' : 'projects'}`,
+    webLead: 'Websites for venues and media, from design to launch. Each project page shows the real desktop and mobile screens.',
+    gamesLead: 'All four games play instantly in the browser, and three of them also come as Android apps.',
+    vrchatLead: 'An original world and a 3D avatar for VRChat, built to run on both PC and standalone Quest.',
+    videoLead: 'I plan, film and edit every video on my travel channel. Here are a few of them.',
+    latest: 'Latest',
   },
 
   workDetail: {
@@ -395,6 +427,7 @@ const en: Dict = {
     spLabel: 'Mobile',
     ctaTitle: 'Want a site like this? Let’s talk about your project.',
     ctaGame: 'Interested in an original game? Let’s talk.',
+    ctaVrchat: 'Interested in a VRChat world or 3D avatar? Let’s talk.',
     ctaVideo: 'Need a video? Let’s talk.',
     ctaServices: 'View pricing',
     ctaContact: 'Get in touch',
@@ -417,6 +450,7 @@ const en: Dict = {
     apk: 'Download for Android (APK)',
     apkNote: 'The APK is a large file, so downloading over Wi-Fi is recommended.',
     itch: 'itch.io',
+    pressLabel: 'Featured',
     screens: 'Screenshots',
     gameplay: 'Gameplay',
     aiTitle: 'First playable version in 4 days — and still improving.',
@@ -440,6 +474,20 @@ const en: Dict = {
     titleNote: 'Video titles have been rewritten to describe what each video is about.',
     skills: 'What I do',
     imageAlt: 'A person standing on a beach under a starry night sky — a photo also used on the Tomo Travel website',
+  },
+
+  vrchatDetail: {
+    screens: 'Previews',
+    features: 'Key specs and gimmicks',
+    yourTitle: 'I can also create custom VRChat worlds and 3D avatars for you.',
+    ideas: [
+      'A VRChat world built around your shop, venue or brand',
+      'Relaxing hangout lounges and event spaces with built-in mini games',
+      'Original 3D character avatars for both PC and standalone Quest',
+      'Toggleable hats and accessories fitted to an existing avatar',
+      'Expression menus, lip sync and PhysBone movement setup',
+      'Lightweight optimization so Quest visitors enjoy smooth performance',
+    ],
   },
 
   notFound: {

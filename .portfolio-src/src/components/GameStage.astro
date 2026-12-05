@@ -1,0 +1,32 @@
+---
+/**
+ * 縦画面ゲームの展示：キービジュアルの上に、スマートフォンの実際の画面を重ねて見せる。
+ * bare を付けると背景（夜色のパネル）なしで、親のパネルの中に置けます。
+ */
+import { Image } from 'astro:assets';
+import Phone from './Phone.astro';
+import type { LocalizedWork } from '../data/works';
+
+interface Props { work: LocalizedWork; bare?: boolean; eager?: boolean }
+const { work, bare = false, eager = false } = Astro.props;
+const phones = (work.phones ?? []).slice(0, 3);
+---
+<div class:list={['gstage', { 'gstage--bare': bare }]} style={`--tint:${work.tint};--glow:${work.glow}`}>
+  <div class="gstage__cover">
+    <Image
+      src={work.cover.src}
+      alt={work.cover.alt}
+      widths={[480, work.cover.src.width]}
+      sizes="(min-width: 1000px) 44vw, 80vw"
+      loading={eager ? 'eager' : 'lazy'}
+      decoding={eager ? 'auto' : 'async'}
+    />
+  </div>
+  {phones.length > 0 && (
+    <div class="gstage__phones">
+      {phones.map((s, i) => (
+        <Phone shot={s} ratio="9 / 16" eager={eager} class={`gstage__phone gstage__phone--${i}`} sizes="(min-width: 1000px) 220px, 28vw" />
+      ))}
+    </div>
+  )}
+</div>

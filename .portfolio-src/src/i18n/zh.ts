@@ -54,12 +54,12 @@ const zh: Dict = {
     },
     works: {
       title: '作品',
-      lead: '我设计并运营旅行媒体网站“Tomo Travel”，也负责撰写文章和开发三款游戏。这里选了几个我做过的网站。',
+      lead: '我设计并运营旅行媒体网站“Tomo Travel”，也负责撰写文章和开发四款游戏。这里选了几个我做过的网站。',
       more: '查看全部作品',
     },
     services: {
       title: '我能为你做什么',
-      lead: '主要业务是为个人和小型店铺制作网站，也可以承接上线后的更新、视频制作和小游戏开发。',
+      lead: '主要业务是为个人和小型店铺制作网站，也可以承接上线后的更新、视频制作、小游戏开发，以及VRChat世界和3D虚拟形象的制作。',
       rows: [
         {
           key: 'web',
@@ -96,6 +96,15 @@ const zh: Dict = {
           amount: '',
           unit: '根据内容报价',
           href: 'works/#games',
+        },
+        {
+          key: 'vrchat',
+          title: 'VRChat世界・3D虚拟形象制作',
+          body: '制作同时支持PC和Quest的VRChat原创世界、3D虚拟形象与可摘戴配饰。',
+          pre: '',
+          amount: '',
+          unit: '根据内容报价',
+          href: 'works/#vrchat',
         },
       ],
       priceNote: '所有价格均以美元计。',
@@ -140,14 +149,19 @@ const zh: Dict = {
       ctaApk: '安卓版（APK）',
       apkNote: 'APK文件较大，建议在Wi-Fi环境下下载。',
     },
+    vrchat: {
+      title: 'VRChat世界・3D虚拟形象',
+      lead: '我也制作同时支持PC和Quest独立版的VRChat原创世界、3D角色形象和可摘戴的配饰。',
+      more: '查看VRChat作品',
+    },
     about: {
       title: '从咨询到上线，全部亲手完成。',
-      body: '我是一名住在日本的独立创作者。以网站和落地页制作为主，同时运营旅行YouTube频道，也开发浏览器游戏。直接与制作者本人沟通，交流简单，细节调整也能灵活应对。',
+      body: '我是一名住在日本的独立创作者。以网站和落地页制作为主，同时运营旅行YouTube频道，开发浏览器游戏，也制作VRChat的3D虚拟形象和世界。直接与制作者本人沟通，交流简单，细节调整也能灵活应对。',
       more: '了解更多',
       facts: [
         { k: '所在地', v: '日本' },
         { k: 'YouTube', v: 'Tomo Travel Channel' },
-        { k: '制作', v: '网站・视频・游戏' },
+        { k: '制作', v: '网站・视频・游戏・VRChat' },
       ],
     },
   },
@@ -197,12 +211,18 @@ const zh: Dict = {
       items: ['原创小游戏', '互动网页内容', '运用AI制作图片・视频'],
       link: '查看游戏作品',
     },
+    vrchat: {
+      title: 'VRChat世界・3D虚拟形象制作',
+      body: '制作同时支持PC和Quest的VRChat原创世界，以及带表情切换和可摘戴配饰的3D虚拟形象。',
+      items: ['VRChat原创世界与互动机关', '原创3D虚拟形象（PC / Quest）', '帽子等可摘戴配饰'],
+      link: '查看VRChat作品',
+    },
     priceButton: '查看价格',
   },
 
   servicesPage: {
     title: '服务',
-    lead: '主要业务是为个人和小型店铺制作网站，也可以承接上线后的更新、视频和游戏制作。',
+    lead: '主要业务是为个人和小型店铺制作网站，也可以承接上线后的更新、视频、游戏，以及VRChat世界和3D虚拟形象的制作。',
     otherTitle: '其他服务',
     whyTitle: '选择我的理由',
     combo: {
@@ -304,7 +324,7 @@ const zh: Dict = {
     role: '自由网页设计师 / 视频创作者',
     intro: [
       '我是一名住在日本的独立创作者。为个人、创作者和小型店铺制作网站和落地页，从设计到上线全部独立完成。',
-      '我还负责旅行YouTube频道“Tomo Travel Channel”的视频策划、拍摄和剪辑。我为频道制作了旅行网站，也从旅途中取材，开发了合成益智、塔防和节奏三款浏览器游戏。',
+      '我还负责旅行YouTube频道“Tomo Travel Channel”的视频策划、拍摄和剪辑。除了频道的官方网站和四款浏览器游戏，我也制作同时支持PC和Quest的VRChat原创世界与3D角色形象。',
     ],
     doLabel: '主要工作',
     do: [
@@ -313,6 +333,7 @@ const zh: Dict = {
       '视频策划・拍摄・剪辑',
       '运营YouTube频道“Tomo Travel Channel”',
       '浏览器游戏・数字内容制作',
+      'VRChat世界・3D虚拟形象・配饰制作',
     ],
     whyLabel: '工作方式',
     why: [
@@ -342,6 +363,7 @@ const zh: Dict = {
         { label: '网站・落地页制作', value: '【ポートフォリオ ZH】Webサイト・LP制作のご相談' },
         { label: '上线后的更新・修改', value: '【ポートフォリオ ZH】公開後の更新・修正のご相談' },
         { label: '视频制作', value: '【ポートフォリオ ZH】動画制作のご相談' },
+        { label: 'VRChat世界・3D虚拟形象制作', value: '【ポートフォリオ ZH】VRChatワールド・3Dアバター制作のご相談' },
         { label: '游戏・其他', value: '【ポートフォリオ ZH】ゲーム・そのほかのご相談' },
       ],
       messagePlaceholder: '请在已知的范围内填写网站目的、想放的内容、希望上线的时间等。',
@@ -378,10 +400,20 @@ const zh: Dict = {
 
   worksPage: {
     title: '作品',
-    lead: '从我制作过的网站、视频和游戏中精选介绍。在详情页可以查看实际网站。',
+    lead: '从我制作过的网站、游戏、VRChat作品和视频中精选介绍。在详情页可以查看实际画面和负责内容。',
     webTitle: '网站',
     gamesTitle: (count: number) => `原创游戏（${count}款）`,
+    vrchatTitle: 'VRChat（世界・3D虚拟形象）',
     videoTitle: '视频',
+    gamesNav: '原创游戏',
+    vrchatNav: 'VRChat',
+    indexLabel: '按类别浏览',
+    count: (n: number) => `${n}项`,
+    webLead: '为店铺和媒体制作网站，从设计到上线全程负责。详情页可以查看电脑端和手机端的实际画面。',
+    gamesLead: '四款游戏都能在浏览器中直接游玩，其中三款还有安卓版。',
+    vrchatLead: '同时支持PC和Quest独立版的VRChat原创世界与3D虚拟形象。',
+    videoLead: '旅行YouTube频道“Tomo Travel Channel”的视频，从策划、拍摄到剪辑都由我亲自完成。',
+    latest: '最新作品',
   },
 
   workDetail: {
@@ -395,6 +427,7 @@ const zh: Dict = {
     spLabel: '手机端',
     ctaTitle: '想做类似的网站？欢迎咨询。',
     ctaGame: '想做原创游戏？欢迎咨询。',
+    ctaVrchat: '想制作VRChat世界或3D虚拟形象？欢迎咨询。',
     ctaVideo: '需要制作视频？欢迎咨询。',
     ctaServices: '查看价格',
     ctaContact: '咨询',
@@ -417,6 +450,7 @@ const zh: Dict = {
     apk: '下载安卓版（APK）',
     apkNote: 'APK文件较大，建议在Wi-Fi环境下下载。',
     itch: 'itch.io',
+    pressLabel: '媒体收录',
     screens: '游戏画面',
     gameplay: '游戏内容',
     aiTitle: '首个版本4天上线，至今仍在改进。',
@@ -440,6 +474,20 @@ const zh: Dict = {
     titleNote: '视频标题已改写为便于理解内容的说明。',
     skills: '负责内容',
     imageAlt: '站在夜晚海边、仰望星空的人物。这张照片也用于Tomo Travel网站。',
+  },
+
+  vrchatDetail: {
+    screens: '预览画面',
+    features: '主要规格与机关',
+    yourTitle: '也可以为你制作VRChat原创世界和3D虚拟形象。',
+    ideas: [
+      '再现店铺或品牌世界观的VRChat世界',
+      '适合活动与交流的休闲酒廊，或内置小游戏的世界',
+      '原创角色的3D虚拟形象（支持PC / Quest）',
+      '为现有形象添加帽子等可摘戴配饰',
+      '表情菜单与PhysBone摆动效果的设置',
+      '让Quest独立版也能流畅运行的轻量化优化',
+    ],
   },
 
   notFound: {

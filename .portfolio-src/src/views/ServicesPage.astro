@@ -17,6 +17,7 @@ const others = [
   { ...s.care, href: 'pricing/', image: img('works/k-amigo/d1.webp'), alt: '' },
   { ...s.video, href: 'works/tomo-travel-channel/', image: img('video/T8fWpREZLpY.webp'), alt: '' },
   { ...s.digital, href: 'works/#games', image: img('works/tomo-nightwalker/battle-rift.webp'), alt: '' },
+  { ...s.vrchat, href: 'works/#vrchat', image: img('works/tomo-planet-snowfield/cover.webp'), alt: '' },
 ];
 ---
 <Base title={p.title} description={p.lead} og="services.jpg">
@@ -63,7 +64,7 @@ const others = [
   <section class="section" aria-labelledby="other-title">
     <div class="wrap">
       <SectionHead title={p.otherTitle} id="other-title" />
-      <ul class="cards3">
+      <ul class:list={['cards3', { 'cards3--4': others.length === 4 }]}>
         {others.map((o) => (
           <li class="card">
             <div class="card__media"><Image src={o.image} alt={o.alt} widths={[480, 800]} sizes="(min-width: 900px) 30vw, 90vw" loading="lazy" /></div>

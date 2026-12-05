@@ -8,6 +8,7 @@ import ExtLink from '../components/ExtLink.astro';
 import VideoCard from '../components/VideoCard.astro';
 import Icon from '../components/Icon.astro';
 import ContactBand from '../components/ContactBand.astro';
+import GameStage from '../components/GameStage.astro';
 import { useI18n } from '../i18n';
 import { site } from '../config/site';
 import { worksFor, videosFor, img, isLatin } from '../data/works';
@@ -23,10 +24,12 @@ const videos = videosFor(lang);
 const d = t.workDetail;
 const g = t.gameDetail;
 const v = t.videoDetail;
+const vd = t.vrchatDetail;
 const w = work.t;
 const isWeb = work.kind === 'web';
 const isGame = work.kind === 'game';
 const isVideo = work.kind === 'video';
+const isVr = work.kind === 'vrchat';
 const nameIsLatin = isLatin(w.name);
 const max = lang === 'en' ? 200 : 110;
 const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…` : w.summary;
@@ -71,6 +74,9 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
           )}
         </div>
         {isGame && work.apk && <p class="domain-note">{g.apkNote}</p>}
+        {work.press && (
+          <p class="press"><strong>{g.pressLabel}</strong><span>{work.press.text}</span><ExtLink href={work.press.url}>{work.press.link}</ExtLink></p>
+        )}
         {work.sharedDomain && <p class="domain-note">{d.sharedDomainNote}</p>}
       </div>
     </div>
@@ -90,9 +96,25 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
       </div>
     )}
 
-    {isGame && (
+    {isGame && work.phones && (
+      <div class="detail-stage">
+        <GameStage work={work} eager />
+      </div>
+    )}
+
+    {isGame && !work.phones && (
       <div class="detail-stage">
         <Browser shot={work.cover} title={w.name} ratio={`${work.cover.src.width} / ${work.cover.src.height}`} eager sizes="(min-width: 1320px) 1320px, 94vw" widths={[640, 960, Math.min(1280, work.cover.src.width)]} />
+      </div>
+    )}
+
+    {isVr && (
+      <div class="detail-stage">
+        <div class="exhibit__stage vstage" style={`--tint:${work.tint};--glow:${work.glow}`}>
+          <div class="vstage__img">
+            <Image src={work.cover.src} alt={work.cover.alt} widths={[640, 960, work.cover.src.width]} sizes="(min-width: 1320px) 1080px, 86vw" loading="eager" fetchpriority="high" />
+          </div>
+        </div>
       </div>
     )}
 
@@ -145,10 +167,10 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
     </section>
   )}
 
-  {isGame && work.gallery && (
+  {(isGame || isVr) && work.gallery && work.gallery.pc.length > 0 && (
     <section class="section section--tight" aria-labelledby="shots-title">
       <div class="wrap">
-        <h2 class="sub-h" id="shots-title">{g.screens}</h2>
+        <h2 class="sub-h" id="shots-title">{isVr ? vd.screens : g.screens}</h2>
         <div class="shotgrid">
           {work.gallery.pc.map((s) => (
             <figure>
@@ -163,12 +185,12 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
 
   <section class="section section--tight" aria-labelledby="features-title">
     <div class="wrap">
-      <h2 class="sub-h" id="features-title">{isWeb ? d.featuresLabel : isGame ? g.gameplay : v.skills}</h2>
+      <h2 class="sub-h" id="features-title">{isWeb ? d.featuresLabel : isGame ? g.gameplay : isVr ? vd.features : v.skills}</h2>
       <ul class="featurelist">
         {w.features.map((f) => <li>{f}</li>)}
       </ul>
       <div class="detail-cta">
-        <p>{isWeb ? d.ctaTitle : isGame ? d.ctaGame : d.ctaVideo}</p>
+        <p>{isWeb ? d.ctaTitle : isGame ? d.ctaGame : isVr ? d.ctaVrchat : d.ctaVideo}</p>
         <div class="actions">
           <a class="btn" href={u('contact/')}>{d.ctaContact}</a>
           <a class="btn btn--ghost" href={u('pricing/')}>{d.ctaServices}</a>
@@ -195,6 +217,19 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
         <div>
           <ul class="featurelist featurelist--1">
             {g.ideas.map((x) => <li>{x}</li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {isVr && (
+    <section class="section band" aria-labelledby="vr-ideas-title">
+      <div class="wrap split">
+        <h2 class="sh__title" id="vr-ideas-title">{vd.yourTitle}</h2>
+        <div>
+          <ul class="featurelist featurelist--1">
+            {vd.ideas.map((x) => <li>{x}</li>)}
           </ul>
         </div>
       </div>
