@@ -35,7 +35,7 @@
 
 .game-shelf {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
   border: 1px solid var(--feature-rule);
   background: var(--feature-rule);
@@ -254,6 +254,12 @@
   margin: 0 0 1em;
   color: var(--feature-caption);
   font: 400 14px/1.9 var(--font-body);
+}
+
+@media (max-width: 920px) {
+  .game-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 760px) {
