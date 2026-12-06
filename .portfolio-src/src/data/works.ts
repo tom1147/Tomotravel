@@ -464,6 +464,100 @@ const works: RawWork[] = [
     },
   },
   {
+    slug: 'nyanko-rush',
+    kind: 'game',
+    ...site.games['nyanko-rush'],
+    tint: '#2B1033',
+    glow: '#FF6B9D',
+    cover: {
+      src: img('works/nyanko-rush/cover.webp'),
+      alt: l(
+        'Nyanko Rush! key art: a Russian Blue leader cat and a crowd of cats charging toward glowing paw-print gates',
+        '「にゃんこラッシュ！」のキービジュアル。赤い首輪のロシアンブルーを先頭に、ネコの群れが肉球マークの光るゲートへ駆けていく',
+        '《Nyanko Rush!》主视觉：戴红项圈的俄罗斯蓝猫带领猫群，冲向发光的肉球门',
+      ),
+    },
+    phones: [
+      {
+        src: img('works/nyanko-rush/title.webp'),
+        alt: l(
+          'Title screen with stage select, the daily challenge, treasure chests and menus for upgrades, gacha, missions and the collection',
+          'タイトル画面。ステージ選択、今日のお題、宝箱、強化・ガチャ・ミッション・図鑑のメニューが並ぶ',
+          '标题画面：关卡选择、每日挑战、宝箱，以及强化、扭蛋、任务和图鉴菜单',
+        ),
+      },
+      {
+        src: img('works/nyanko-rush/play.webp'),
+        alt: l(
+          'Gameplay: after the +33 and +11 gates, a swarm of 420 cats fires “Meow!” bullets at the crowd',
+          'プレイ画面。「+33」「+11」のゲートで420匹に増えたネコたちが「ニャー！」弾幕を放つ',
+          '游戏画面：穿过“+33”“+11”门后增至420只的猫群发射“喵！”弹幕',
+        ),
+      },
+      {
+        src: img('works/nyanko-rush/boss.webp'),
+        alt: l(
+          'Boss cut-in: “WARNING!!” flashes as the stage boss, the Super Cat Maniac, appears',
+          'ボス登場のカットイン。「WARNING!!」の文字とともにステージボス「超・猫マニア」が現れる',
+          'Boss登场过场：伴随“WARNING!!”字样，关卡Boss“超・猫狂人”现身',
+        ),
+      },
+    ],
+    text: {
+      en: {
+        name: 'Nyanko Rush!',
+        short: 'Pass through number gates to grow an army of cats, then hold back a horde of cat lovers with “Meow!” bullets.',
+        genre: 'Shooting runner (browser / Android)',
+        headline: 'Multiply your cats at the gates. Push the crowd back with “Meow!”',
+        summary:
+          'A portrait-mode shooting runner. Steer your cats through “+10” and “×2” gates to grow the swarm, then hold back an oncoming crowd of cat lovers with a barrage of “Meow!” bullets. It includes 24 stages, an endless mode, a daily challenge, a lucky-cat gacha that runs on in-game coins only and eight different endings. Menus switch between Japanese and English.',
+        role: 'Game design and development, balance tuning, browser and Android versions',
+        features: [
+          '24 stages across two worlds, each with its own boss',
+          'Endless mode and a daily challenge where every player gets the same stage and rules',
+          'Eight endings that change with your results, plus an ending gallery',
+          'Lucky-cat gacha and upgrades that use in-game coins only (no real money)',
+          'One-tap switching between Japanese and English',
+          'Play in the browser (it can be added to the home screen) or as an Android app',
+        ],
+      },
+      ja: {
+        name: 'にゃんこラッシュ！',
+        short: 'ゲートをくぐって仲間ネコを増やし、「ニャー！」弾幕で猫好き人間の大群を撃退する縦画面アクションです。',
+        genre: '弾幕シューティング・ランナー（ブラウザ / Android）',
+        headline: 'ゲートで仲間を増やして、「ニャー！」で押し返す。',
+        summary:
+          '「+10」「×2」の猫耳ネオンゲートをくぐって仲間ネコを増やし、迫りくる猫好き人間の大群を「ニャー！」弾幕で撃退する縦画面のシューティング・ランナーです。全24ステージとエンドレスモード、今日のお題、ゲーム内コインで回す招き猫ガチャ、全8種のエンディングを収録。日本語と英語の切り替えにも対応しています。',
+        role: 'ゲームの企画・開発、バランス調整、ブラウザ版・Android版の制作',
+        features: [
+          '2つのワールドに全24ステージ。ステージごとに固有のボスが登場',
+          'エンドレスモードと、全員が同じ条件で挑む「今日のお題」',
+          'プレイ結果で分岐する全8種のエンディングと、エンディング図鑑',
+          'ゲーム内コインだけで回せる招き猫ガチャと強化（課金なし）',
+          '日本語・英語をワンタップで切り替え',
+          'ブラウザ（ホーム画面に追加して全画面でも遊べる）とAndroidアプリに対応',
+        ],
+      },
+      zh: {
+        name: 'Nyanko Rush!',
+        short: '穿过数字门让猫咪伙伴越变越多，再用“喵！”弹幕击退蜂拥而来的爱猫人群。',
+        genre: '弹幕射击跑酷（浏览器 / 安卓）',
+        headline: '穿过数字门壮大猫群，\u200b用“喵！”把人群推回去。',
+        summary:
+          '一款竖屏射击跑酷游戏。带领猫咪穿过“+10”“×2”的猫耳霓虹门，让伙伴越来越多，再用“喵！”弹幕击退蜂拥而来的爱猫人群。收录24个关卡、无尽模式、每日挑战、只用游戏内金币抽取的招财猫扭蛋和8种结局，并支持日语与英语切换。',
+        role: '游戏策划与开发、数值平衡调整、浏览器版与安卓版制作',
+        features: [
+          '两个世界共24个关卡，每关都有专属Boss',
+          '无尽模式，以及所有玩家条件相同的“每日挑战”',
+          '根据游戏结果分支的8种结局与结局图鉴',
+          '只用游戏内金币即可抽取的招财猫扭蛋与强化（无需付费）',
+          '一键切换日语和英语',
+          '支持浏览器（可添加到主屏幕全屏游玩）和安卓应用',
+        ],
+      },
+    },
+  },
+  {
     slug: 'tomo-travel-music',
     kind: 'game',
     ...site.games['tomo-travel-music'],
@@ -625,141 +719,6 @@ const works: RawWork[] = [
           '关卡挑战与剧情',
           '无尽模式',
         ],
-      },
-    },
-  },
-  {
-    slug: 'nyanko-rush',
-    kind: 'game',
-    ...site.games['nyanko-rush'],
-    tint: '#2B1033',
-    glow: '#FF6B9D',
-    cover: {
-      src: img('works/nyanko-rush/cover.webp'),
-      alt: l(
-        'Nyanko Rush! key art: a Russian Blue leader cat and a crowd of cats charging toward glowing paw-print gates',
-        '「にゃんこラッシュ！」のキービジュアル。赤い首輪のロシアンブルーを先頭に、ネコの群れが肉球マークの光るゲートへ駆けていく',
-        '《Nyanko Rush!》主视觉：戴红项圈的俄罗斯蓝猫带领猫群，冲向发光的肉球门',
-      ),
-    },
-    phones: [
-      {
-        src: img('works/nyanko-rush/title.webp'),
-        alt: l(
-          'Title screen with stage select, the daily challenge, treasure chests and menus for upgrades, gacha, missions and the collection',
-          'タイトル画面。ステージ選択、今日のお題、宝箱、強化・ガチャ・ミッション・図鑑のメニューが並ぶ',
-          '标题画面：关卡选择、每日挑战、宝箱，以及强化、扭蛋、任务和图鉴菜单',
-        ),
-      },
-      {
-        src: img('works/nyanko-rush/play.webp'),
-        alt: l(
-          'Gameplay: after the +33 and +11 gates, a swarm of 420 cats fires “Meow!” bullets at the crowd',
-          'プレイ画面。「+33」「+11」のゲートで420匹に増えたネコたちが「ニャー！」弾幕を放つ',
-          '游戏画面：穿过“+33”“+11”门后增至420只的猫群发射“喵！”弹幕',
-        ),
-      },
-      {
-        src: img('works/nyanko-rush/boss.webp'),
-        alt: l(
-          'Boss cut-in: “WARNING!!” flashes as the stage boss, the Super Cat Maniac, appears',
-          'ボス登場のカットイン。「WARNING!!」の文字とともにステージボス「超・猫マニア」が現れる',
-          'Boss登场过场：伴随“WARNING!!”字样，关卡Boss“超・猫狂人”现身',
-        ),
-      },
-    ],
-    text: {
-      en: {
-        name: 'Nyanko Rush!',
-        short: 'Pass through number gates to grow an army of cats, then hold back a horde of cat lovers with “Meow!” bullets.',
-        genre: 'Shooting runner (browser / Android)',
-        headline: 'Multiply your cats at the gates. Push the crowd back with “Meow!”',
-        summary:
-          'A portrait-mode shooting runner. Steer your cats through “+10” and “×2” gates to grow the swarm, then hold back an oncoming crowd of cat lovers with a barrage of “Meow!” bullets. It includes 24 stages, an endless mode, a daily challenge, a lucky-cat gacha that runs on in-game coins only and eight different endings. Menus switch between Japanese and English.',
-        role: 'Game design and development, balance tuning, browser and Android versions',
-        features: [
-          '24 stages across two worlds, each with its own boss',
-          'Endless mode and a daily challenge where every player gets the same stage and rules',
-          'Eight endings that change with your results, plus an ending gallery',
-          'Lucky-cat gacha and upgrades that use in-game coins only (no real money)',
-          'One-tap switching between Japanese and English',
-          'Play in the browser (it can be added to the home screen) or as an Android app',
-        ],
-      },
-      ja: {
-        name: 'にゃんこラッシュ！',
-        short: 'ゲートをくぐって仲間ネコを増やし、「ニャー！」弾幕で猫好き人間の大群を撃退する縦画面アクションです。',
-        genre: '弾幕シューティング・ランナー（ブラウザ / Android）',
-        headline: 'ゲートで仲間を増やして、「ニャー！」で押し返す。',
-        summary:
-          '「+10」「×2」の猫耳ネオンゲートをくぐって仲間ネコを増やし、迫りくる猫好き人間の大群を「ニャー！」弾幕で撃退する縦画面のシューティング・ランナーです。全24ステージとエンドレスモード、今日のお題、ゲーム内コインで回す招き猫ガチャ、全8種のエンディングを収録。日本語と英語の切り替えにも対応しています。',
-        role: 'ゲームの企画・開発、バランス調整、ブラウザ版・Android版の制作',
-        features: [
-          '2つのワールドに全24ステージ。ステージごとに固有のボスが登場',
-          'エンドレスモードと、全員が同じ条件で挑む「今日のお題」',
-          'プレイ結果で分岐する全8種のエンディングと、エンディング図鑑',
-          'ゲーム内コインだけで回せる招き猫ガチャと強化（課金なし）',
-          '日本語・英語をワンタップで切り替え',
-          'ブラウザ（ホーム画面に追加して全画面でも遊べる）とAndroidアプリに対応',
-        ],
-      },
-      zh: {
-        name: 'Nyanko Rush!',
-        short: '穿过数字门让猫咪伙伴越变越多，再用“喵！”弹幕击退蜂拥而来的爱猫人群。',
-        genre: '弹幕射击跑酷（浏览器 / 安卓）',
-        headline: '穿过数字门壮大猫群，\u200b用“喵！”把人群推回去。',
-        summary:
-          '一款竖屏射击跑酷游戏。带领猫咪穿过“+10”“×2”的猫耳霓虹门，让伙伴越来越多，再用“喵！”弹幕击退蜂拥而来的爱猫人群。收录24个关卡、无尽模式、每日挑战、只用游戏内金币抽取的招财猫扭蛋和8种结局，并支持日语与英语切换。',
-        role: '游戏策划与开发、数值平衡调整、浏览器版与安卓版制作',
-        features: [
-          '两个世界共24个关卡，每关都有专属Boss',
-          '无尽模式，以及所有玩家条件相同的“每日挑战”',
-          '根据游戏结果分支的8种结局与结局图鉴',
-          '只用游戏内金币即可抽取的招财猫扭蛋与强化（无需付费）',
-          '一键切换日语和英语',
-          '支持浏览器（可添加到主屏幕全屏游玩）和安卓应用',
-        ],
-      },
-    },
-  },
-  {
-    slug: 'tomo-travel-channel',
-    kind: 'video',
-    url: 'https://www.youtube.com/@TomoTravel-PM',
-    urlLabel: 'youtube.com/@TomoTravel-PM',
-    tint: '#1A0F14',
-    glow: '#FF5A4F',
-    cover: {
-      src: img('video/T8fWpREZLpY.webp'),
-      alt: l('A thumbnail from Tomo Travel Channel: an episode introducing the new facilities at Takanawa Gateway', '「とも旅ちゃんねる」の動画サムネイル。高輪ゲートウェイの施設を紹介する回', '“Tomo Travel Channel”的视频缩略图：介绍高轮Gateway新设施的一期'),
-    },
-    text: {
-      en: {
-        name: 'Tomo Travel Channel',
-        short: 'My travel YouTube channel — planned, filmed and edited by me.',
-        genre: 'Travel YouTube channel',
-        summary:
-          'My own YouTube channel sharing the reality of solo travel, mainly in Southeast Asia. I handle everything myself: planning, filming, editing, captions and thumbnails. I also make videos introducing the shops and venues I visit.',
-        role: 'Planning, filming, editing and thumbnails',
-        features: ['Video planning', 'Filming', 'Editing', 'Captions and subtitles', 'Thumbnail design', 'Travel vlogs', 'Venue promotion', '360° / VR video'],
-      },
-      ja: {
-        name: 'とも旅ちゃんねる',
-        short: '企画から撮影・編集まで自分で手がける旅行YouTube。',
-        genre: '旅行YouTubeチャンネル',
-        summary:
-          '東南アジアを中心に、一人旅のリアルを発信している自分のYouTubeチャンネルです。企画、撮影、編集、テロップ、サムネイル制作まで、すべて自分で手がけています。旅先の店舗を紹介する動画も制作しています。',
-        role: '企画・撮影・編集・サムネイル制作',
-        features: ['動画企画', '撮影', '編集', 'テロップ・字幕', 'サムネイル制作', '旅行Vlog', '店舗プロモーション', '360度・VR動画'],
-      },
-      zh: {
-        name: 'Tomo Travel Channel',
-        short: '从策划、拍摄到剪辑全部亲手完成的旅行YouTube频道。',
-        genre: '旅行YouTube频道',
-        summary:
-          '以东南亚为中心，分享独自旅行真实体验的个人YouTube频道。策划、拍摄、剪辑、字幕和缩略图全部亲手完成，也制作介绍旅途中店铺的视频。',
-        role: '策划・拍摄・剪辑・缩略图制作',
-        features: ['视频策划', '拍摄', '剪辑', '字幕', '缩略图制作', '旅行Vlog', '店铺宣传', '360度・VR视频'],
       },
     },
   },
@@ -1059,6 +1018,47 @@ const works: RawWork[] = [
           '针对VR站姿与手臂角度验证校准的人形骨骼与视角设置',
           '采用移动端卡通着色器与贴图图集，保证流畅轻量运行',
         ],
+      },
+    },
+  },
+  {
+    slug: 'tomo-travel-channel',
+    kind: 'video',
+    url: 'https://www.youtube.com/@TomoTravel-PM',
+    urlLabel: 'youtube.com/@TomoTravel-PM',
+    tint: '#1A0F14',
+    glow: '#FF5A4F',
+    cover: {
+      src: img('video/T8fWpREZLpY.webp'),
+      alt: l('A thumbnail from Tomo Travel Channel: an episode introducing the new facilities at Takanawa Gateway', '「とも旅ちゃんねる」の動画サムネイル。高輪ゲートウェイの施設を紹介する回', '“Tomo Travel Channel”的视频缩略图：介绍高轮Gateway新设施的一期'),
+    },
+    text: {
+      en: {
+        name: 'Tomo Travel Channel',
+        short: 'My travel YouTube channel — planned, filmed and edited by me.',
+        genre: 'Travel YouTube channel',
+        summary:
+          'My own YouTube channel sharing the reality of solo travel, mainly in Southeast Asia. I handle everything myself: planning, filming, editing, captions and thumbnails. I also make videos introducing the shops and venues I visit.',
+        role: 'Planning, filming, editing and thumbnails',
+        features: ['Video planning', 'Filming', 'Editing', 'Captions and subtitles', 'Thumbnail design', 'Travel vlogs', 'Venue promotion', '360° / VR video'],
+      },
+      ja: {
+        name: 'とも旅ちゃんねる',
+        short: '企画から撮影・編集まで自分で手がける旅行YouTube。',
+        genre: '旅行YouTubeチャンネル',
+        summary:
+          '東南アジアを中心に、一人旅のリアルを発信している自分のYouTubeチャンネルです。企画、撮影、編集、テロップ、サムネイル制作まで、すべて自分で手がけています。旅先の店舗を紹介する動画も制作しています。',
+        role: '企画・撮影・編集・サムネイル制作',
+        features: ['動画企画', '撮影', '編集', 'テロップ・字幕', 'サムネイル制作', '旅行Vlog', '店舗プロモーション', '360度・VR動画'],
+      },
+      zh: {
+        name: 'Tomo Travel Channel',
+        short: '从策划、拍摄到剪辑全部亲手完成的旅行YouTube频道。',
+        genre: '旅行YouTube频道',
+        summary:
+          '以东南亚为中心，分享独自旅行真实体验的个人YouTube频道。策划、拍摄、剪辑、字幕和缩略图全部亲手完成，也制作介绍旅途中店铺的视频。',
+        role: '策划・拍摄・剪辑・缩略图制作',
+        features: ['视频策划', '拍摄', '剪辑', '字幕', '缩略图制作', '旅行Vlog', '店铺宣传', '360度・VR视频'],
       },
     },
   },

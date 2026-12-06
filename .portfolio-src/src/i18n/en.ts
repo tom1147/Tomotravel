@@ -502,6 +502,7 @@ const en: Dict = {
 
   lang: {
     label: 'Language',
+    footerLabel: 'Language (bottom of page)',
   },
 
   footer: {

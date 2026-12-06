@@ -5,6 +5,8 @@ Webサイト・LP制作を中心にした、個人クリエイター Tomo のポ
 
 公開先：**https://tomotravel-pm.com/portfolio/**（Tomo Travel と同じ Netlify で公開）
 
+> 作業の経緯・決定事項・ルールは **`HANDOFF.md`**、AI（Codex など）向けの約束ごとは **`AGENTS.md`** にまとめています。
+
 ## フォルダの構成（Tomo Travel のリポジトリの中）
 
 | フォルダ | 中身 |
@@ -70,7 +72,7 @@ Node.js 20.3 以上が必要です。
 | 「Small projects welcome」の表示 | `src/config/site.ts` の `available`（false で非表示） |
 | トップの流れる実績の壁の画像 | `src/components/HeroWall.astro` |
 | 実績の画像 | `src/assets/works/<実績名>/`（ビルド時に自動で軽量化・サイズ違いを生成） |
-| SNSシェア画像（OGP） | `public/og/en/` `public/og/ja/` `public/og/zh/`（言語ごと、1200×630） |
+| SNSシェア画像（OGP） | `public/og/en/` `public/og/ja/` `public/og/zh/`（言語ごと、1200×630）。作り直しは `tools/og/`（手順は `tools/og/README.md`） |
 | ページの組み立て | `src/views/*.astro`（英語・日本語・中国語で共通）。`src/pages/` はURLを作るだけのファイル |
 
 存在しない画像を `works.ts` で指定するとビルドが止まるので、画像切れのまま公開されることはありません。

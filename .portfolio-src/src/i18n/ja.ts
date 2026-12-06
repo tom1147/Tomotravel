@@ -503,6 +503,7 @@ const ja = {
 
   lang: {
     label: '言語',
+    footerLabel: '言語（ページ下部）',
   },
 
   footer: {

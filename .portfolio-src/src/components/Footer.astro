@@ -28,7 +28,7 @@ const { t, u } = useI18n(Astro.url);
     </div>
     <div class="site-footer__bottom">
       <small>{t.footer.copyright}</small>
-      <LangSwitch id="lang-footer" />
+      <LangSwitch id="lang-footer" label={t.lang.footerLabel} />
     </div>
   </div>
 </footer>

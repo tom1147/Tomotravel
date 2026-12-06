@@ -16,7 +16,8 @@ import { worksFor, videosFor, img, isLatin } from '../data/works';
 interface Props { slug: string }
 const { slug } = Astro.props;
 const { t, u, lang, paren } = useI18n(Astro.url);
-const all = worksFor(lang);
+const kindOrder = ['web', 'game', 'vrchat', 'video'];
+const all = worksFor(lang).sort((a, b) => kindOrder.indexOf(a.kind) - kindOrder.indexOf(b.kind));
 const index = all.findIndex((w) => w.slug === slug);
 const work = all[index];
 const next = all[(index + 1) % all.length];
@@ -31,10 +32,25 @@ const isGame = work.kind === 'game';
 const isVideo = work.kind === 'video';
 const isVr = work.kind === 'vrchat';
 const nameIsLatin = isLatin(w.name);
-const max = lang === 'en' ? 200 : 110;
-const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…` : w.summary;
+// 検索結果に出る説明文：文の切れ目で、英語は約155文字・日本語と中国語は約110文字までにまとめる
+const max = lang === 'en' ? 158 : 110;
+const sentences = lang === 'en' ? w.summary.split(/(?<=[.!?])\s+/) : w.summary.split(/(?<=[。！？])/);
+const joiner = lang === 'en' ? ' ' : '';
+let description = '';
+for (const s of sentences) {
+  const nextText = description ? description + joiner + s : s;
+  if (nextText.length > max) break;
+  description = nextText;
+}
+// 1文目だけで短すぎるときは、文字数で区切る（英語は単語の切れ目で）
+if (description.length < max * 0.5) {
+  const cut = w.summary.slice(0, max - 1);
+  description = `${lang === 'en' ? cut.slice(0, cut.lastIndexOf(' ')) : cut}…`;
+}
+// ページのタイトル：種類の後ろの（ブラウザ / Android）などは省いて、かっこが二重にならないように
+const genreShort = w.genre.replace(/\s*[（(][^（()）]*[)）]\s*$/, '');
 ---
-<Base title={`${w.name}${paren(w.genre)}`} description={description} og={`${work.slug}.jpg`} type="article" glow={work.glow}>
+<Base title={`${w.name}${paren(genreShort)}`} description={description} og={`${work.slug}.jpg`} type="article" glow={work.glow}>
   <div class="wrap page-head" style={`--glow:${work.glow}`}>
     <nav aria-label={t.a11y.breadcrumb}>
       <ol class="crumbs">
@@ -104,7 +120,9 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
 
     {isGame && !work.phones && (
       <div class="detail-stage">
-        <Browser shot={work.cover} title={w.name} ratio={`${work.cover.src.width} / ${work.cover.src.height}`} eager sizes="(min-width: 1320px) 1320px, 94vw" widths={[640, 960, Math.min(1280, work.cover.src.width)]} />
+        <div class="detail-cover" style={`max-width:${work.cover.src.width}px`}>
+          <Browser shot={work.cover} title={w.name} ratio={`${work.cover.src.width} / ${work.cover.src.height}`} eager sizes={`(min-width: ${work.cover.src.width + 120}px) ${work.cover.src.width}px, 94vw`} widths={[640, 960, Math.min(1280, work.cover.src.width)]} />
+        </div>
       </div>
     )}
 
@@ -154,7 +172,7 @@ const description = w.summary.length > max ? `${w.summary.slice(0, max - 2)}…`
 
         <h2 class="sub-h mt-l">{d.spLabel}</h2>
         <div class="gallery-panel" style={`--tint:${work.tint};--glow:${work.glow}`}>
-          <div class="gallery-sp" style="margin-inline:auto">
+          <div class="gallery-sp" style="margin-inline:auto" role="region" aria-label={d.spLabel} tabindex="0">
             {work.gallery.sp.map((s) => (
               <figure>
                 <Phone shot={s} sizes="(min-width: 1000px) 280px, 60vw" />

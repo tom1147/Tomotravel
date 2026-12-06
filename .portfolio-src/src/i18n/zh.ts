@@ -502,6 +502,7 @@ const zh: Dict = {
 
   lang: {
     label: '语言',
+    footerLabel: '语言（页面底部）',
   },
 
   footer: {
