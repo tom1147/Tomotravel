@@ -1,0 +1,70 @@
+{
+ "text": {
+  "とも旅ちゃんねるVLOG": {
+   "h": "Tomo Travel Channel <span class=\"vlog-text\">VLOG</span>",
+   "t": "Tomo Travel Channel VLOG"
+  },
+  "とも旅ちゃんねるVLOG（以下、「当サイト」といいます）は、当サイトの運営を通じて取得する訪問者の個人情報及びプライバシー情報の保護に関し、以下のとおりプライバシーポリシー（以下、「本ポリシー」といいます）を定めます。": "Tomo Travel Channel VLOG (hereinafter \"this site\") establishes the following privacy policy (hereinafter \"this Policy\") regarding the protection of visitors' personal information and privacy information obtained through the operation of this site.",
+  "第1条（適用範囲）": "Article 1 (Scope)",
+  "本ポリシーは、訪問者が当サイトを利用する際に適用されます。当サイトからリンクされている外部のウェブサイトについては、それぞれのサイトのプライバシーポリシーが適用され、本ポリシーの適用範囲外となります。": "This Policy applies when visitors use this site. For external websites linked from this site, each site's own privacy policy applies, and they fall outside the scope of this Policy.",
+  "第2条（取得する情報）": "Article 2 (Information collected)",
+  "当サイトでは、以下の情報を取得することがあります。": "This site may collect the following information.",
+  "お問い合わせ情報: お問い合わせフォームを利用される際に、氏名（ニックネーム可）、メールアドレス等の情報をご提供いただく場合があります。": {
+   "h": "<strong>Inquiry information:</strong> When you use the contact form, you may provide information such as your name (a nickname is fine) and email address."
+  },
+  "アクセス情報: 訪問者のIPアドレス、使用しているブラウザの種類、アクセス日時、閲覧したページ等のアクセスログ情報を自動的に収集します。これらは通常、個人を特定できる情報とはなりませんが、他の情報と組み合わせることで個人を特定できる可能性があります。": {
+   "h": "<strong>Access information:</strong> We automatically collect access log information such as visitors' IP addresses, browser types, access dates and times, and pages viewed. This usually isn't information that identifies an individual, but combined with other information, it may be possible to identify an individual."
+  },
+  "Cookie情報: 当サイトでは、利便性の向上、広告配信、アクセス解析のためにCookieを使用しています。Cookieは訪問者のブラウザに保存される小さなテキストファイルであり、個人情報（氏名、メールアドレス等）は含まれません。": {
+   "h": "<strong>Cookie information:</strong> This site uses cookies to improve convenience, serve ads and analyze access. Cookies are small text files stored in visitors' browsers and do not contain personal information (name, email address, etc.)."
+  },
+  "第3条（情報の利用目的）": "Article 3 (Purposes of use)",
+  "当サイトが取得した情報は、以下の目的のために利用いたします。": "Information collected by this site is used for the following purposes.",
+  "お問い合わせへの対応及び連絡のため": "To respond to and communicate about inquiries",
+  "当サイトのサービス提供、維持、改善、及び新しいサービスの開発のため": "To provide, maintain and improve this site's services, and to develop new services",
+  "当サイトの利用状況の分析、及び統計データの作成のため": "To analyze how this site is used and to create statistical data",
+  "訪問者の興味関心に合わせた広告配信のため": "To serve ads matched to visitors' interests",
+  "不正行為の防止及び対応のため": "To prevent and respond to fraudulent activity",
+  "当サイト運営上必要な通知のため": "To send notices necessary for operating this site",
+  "上記の利用目的に付随する目的のため": "For purposes incidental to the above purposes of use",
+  "第4条（情報の第三者提供）": "Article 4 (Provision of information to third parties)",
+  "当サイトは、以下の場合を除き、訪問者の同意を得ずに取得した情報を第三者に提供することはありません。": "This site will not provide collected information to third parties without visitors' consent, except in the following cases.",
+  "法令に基づく場合": "When required by law",
+  "人の生命、身体又は財産の保護のために必要がある場合であって、本人の同意を得ることが困難であるとき": "When necessary to protect a person's life, body or property and it is difficult to obtain the person's consent",
+  "公衆衛生の向上又は児童の健全な育成の推進のために特に必要がある場合であって、本人の同意を得ることが困難であるとき": "When especially necessary to improve public health or promote the healthy development of children and it is difficult to obtain the person's consent",
+  "国の機関若しくは地方公共団体又はその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合であって、本人の同意を得ることにより当該事務の遂行に支障を及ぼすおそれがあるとき": "When it is necessary to cooperate with a national agency, local government or a party entrusted by them in carrying out affairs prescribed by law, and obtaining the person's consent may interfere with carrying out those affairs",
+  "利用目的の達成に必要な範囲内において、個人情報の取扱いの全部又は一部を委託する場合": "When all or part of the handling of personal information is outsourced within the scope necessary to achieve the purposes of use",
+  "第5条（情報の管理）": "Article 5 (Management of information)",
+  "当サイトは、取得した情報の漏洩、滅失又はき損の防止その他の情報の安全管理のために必要かつ適切な措置を講じます。": "This site takes necessary and appropriate measures to prevent the leakage, loss or damage of collected information and otherwise to keep information secure.",
+  "第6条（Cookie（クッキー）等の利用について）": "Article 6 (Use of cookies, etc.)",
+  "当サイトでは、訪問者の利便性向上、広告配信、アクセス解析を目的としてCookie及び類似技術を利用しています。訪問者はブラウザの設定を変更することにより、Cookieの受け入れを拒否することができますが、その場合、当サイトの一部の機能が利用できなくなることがあります。": "This site uses cookies and similar technologies to improve visitors' convenience, serve ads and analyze access. Visitors can refuse cookies by changing their browser settings, but in that case some features of this site may become unavailable.",
+  "当サイトで利用している主なサービスは以下の通りです。": "The main services used on this site are as follows.",
+  "アクセス解析: Google Analytics を利用しています。データ収集の仕組みについては第7条をご参照ください。": {
+   "h": "<strong>Access analysis:</strong> We use Google Analytics. For how data is collected, see Article 7."
+  },
+  "広告配信: Google AdSense 及び各種アフィリエイトプログラム（A8.net, afb, Amazonアソシエイト, Expedia アフィリエイトネットワーク, Trip.com Affiliate Program, 楽天アフィリエイトなど）を利用しています。詳細は第8条をご参照ください。": {
+   "h": "<strong>Ad serving:</strong> We use Google AdSense and various affiliate programs (A8.net, afb, Amazon Associates, Expedia Affiliate Network, Trip.com Affiliate Program, Rakuten Affiliate, etc.). For details, see Article 8."
+  },
+  "第7条（アクセス解析ツールについて）": "Article 7 (Access analysis tools)",
+  "当サイトでは、Google LLC（以下、「Google」といいます）が提供するアクセス解析ツール「Google Analytics」を利用しています。Google Analyticsは、Cookieを利用して訪問者のトラフィックデータを収集します。このトラフィックデータは匿名で収集されており、個人を特定するものではありません。訪問者は、お使いのブラウザの設定でCookieを無効にすることにより、データの収集を拒否することができます。Google Analyticsによるデータ収集・処理の仕組みについては、「Google のサービスを使用するサイトやアプリから収集した情報の Google による使用」及び「Google Analytics利用規約」をご確認ください。": {
+   "h": "This site uses \"Google Analytics,\" an access analysis tool provided by Google LLC (hereinafter \"Google\"). Google Analytics uses cookies to collect visitors' traffic data. This traffic data is collected anonymously and does not identify individuals. Visitors can refuse data collection by disabling cookies in their browser settings. For how Google Analytics collects and processes data, please see \"<a href=\"https://policies.google.com/technologies/partner-sites?hl=ja\" target=\"_blank\" rel=\"noopener noreferrer\">How Google uses information from sites or apps that use our services</a>\" and the \"<a href=\"https://marketingplatform.google.com/about/analytics/terms/jp/\" target=\"_blank\" rel=\"noopener noreferrer\">Google Analytics Terms of Service</a>.\""
+  },
+  "第8条（広告の配信について）": "Article 8 (Ad serving)",
+  "当サイトは、第三者配信の広告サービス「Google AdSense」を利用しています。Google等の広告配信事業者は、Cookieを使用して、訪問者が当サイトや他のウェブサイトに過去にアクセスした情報に基づいて広告を配信することがあります。訪問者は、Google広告設定でパーソナライズ広告を無効にすることができます。また、www.aboutads.info にアクセスすれば、パーソナライズ広告に使われる第三者配信事業者の Cookie を無効にできます。": {
+   "h": "This site uses \"Google AdSense,\" a third-party ad serving service. Ad providers such as Google may use cookies to serve ads based on visitors' past visits to this site and other websites. Visitors can disable personalized ads in <a href=\"https://adssettings.google.com/authenticated\" target=\"_blank\" rel=\"noopener noreferrer\">Google Ads Settings</a>. You can also disable third-party providers' cookies used for personalized advertising by visiting <a href=\"https://optout.aboutads.info/?c=2&amp;lang=EN\" target=\"_blank\" rel=\"noopener noreferrer\">www.aboutads.info</a>."
+  },
+  "当サイトは、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである「Amazonアソシエイト・プログラム」の参加者です。": "This site is a participant in the Amazon Associates Program, an affiliate advertising program designed to provide a means for sites to earn fees by advertising and linking to Amazon.co.jp.",
+  "当サイトは、「A8.net」、「afb」、「Expedia アフィリエイトネットワーク」、「Trip.com Affiliate Program」、「楽天アフィリエイト」などのアフィリエイトプログラムに参加しています。これらのプログラムは、商品やサービスを宣伝し、リンクを経由して購入や契約に至った場合に当サイトが紹介料を受け取る仕組みです。これらのプログラムにおいても、成果確認のためにCookie等の技術が利用されることがあります。各プログラムのプライバシーポリシーについては、各事業者のサイトをご確認ください。": "This site participates in affiliate programs such as \"A8.net,\" \"afb,\" \"Expedia Affiliate Network,\" \"Trip.com Affiliate Program\" and \"Rakuten Affiliate.\" Under these programs, this site promotes products and services and receives a referral fee when a purchase or contract results via a link. These programs may also use cookies and similar technologies to confirm results. For each program's privacy policy, please check each provider's site.",
+  "第9条（免責事項）": "Article 9 (Disclaimer)",
+  "当サイトに掲載されている情報の正確性には万全を期していますが、利用者が当サイトの情報を用いて行う一切の行為について、何ら責任を負うものではありません。情報が古くなっている場合もありますので、最終的な判断はご自身の責任で行ってください。": "We make every effort to ensure the accuracy of the information on this site, but we accept no responsibility whatsoever for any actions users take using this site's information. Information may be out of date, so please make final decisions at your own responsibility.",
+  "当サイトからリンクやバナーなどによって他のサイトに移動した場合、移動先サイトで提供される情報、サービス等について一切の責任を負いません。": "When you move from this site to another site via a link, banner or the like, we accept no responsibility whatsoever for the information, services, etc. provided on the destination site.",
+  "当サイトの保守、火災、停電、その他の自然災害、ウィルスや第三者の妨害等行為による不可抗力によって、当サイトによるサービスが停止したことに起因して利用者に生じた損害についても、何ら責任を負うものではありません。": "We also accept no responsibility whatsoever for any damage to users arising from the suspension of this site's services due to maintenance, fire, power outages, other natural disasters, viruses, interference by third parties or other force majeure.",
+  "第10条（プライバシーポリシーの変更）": "Article 10 (Changes to the privacy policy)",
+  "当サイトは、法令等の変更や運営上の必要に応じて、本ポリシーの内容を予告なく変更することがあります。変更後のプライバシーポリシーは、当サイトに掲載したときから効力を生じるものとします。重要な変更がある場合には、サイト上でお知らせします。": "This site may change the contents of this Policy without notice in response to changes in laws or operational needs. The revised privacy policy takes effect from when it is posted on this site. We will announce any important changes on the site.",
+  "第11条（お問い合わせ）": "Article 11 (Contact)",
+  "本ポリシーに関するお問い合わせは、以下のお問い合わせフォームよりお願いいたします。": "For inquiries about this Policy, please use the contact form below.",
+  "お問い合わせフォーム": "Contact form",
+  "（メールアドレス: tomotravel.pm@gmail.com）": "(Email: tomotravel.pm@gmail.com)",
+  "制定日: 2025年4月8日": "Established: April 8, 2025"
+ }
+}

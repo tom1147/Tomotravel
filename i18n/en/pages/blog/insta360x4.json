@@ -1,0 +1,466 @@
+{
+ "text": {
+  "Insta360 X4 完全ガイド：[第1部] 実使用レビュー＆[第2部] 詳細解説": "The complete Insta360 X4 guide: [Part 1] Real-world review & [Part 2] In-depth explanation",
+  "とも旅ちゃんねるVLOG": {
+   "h": "Tomo Travel Channel <span class=\"vlog-text\">VLOG</span>",
+   "t": "Tomo Travel Channel VLOG"
+  },
+  "Insta360 X4 完全ガイド：[使い方レビュー＆詳細解説] 8K・注意点まで徹底網羅": "The complete Insta360 X4 guide: [How-to review & in-depth explanation] Covering everything from 8K to what to watch out for",
+  "投稿者: Tomo | 2025年4月9日 | Insta360 X4, 360度カメラ, アクションカメラ, レビュー, 使い方, 8K [PR] この記事にはプロモーションリンクが含まれます。": {
+   "h": "<span><i class=\"fas fa-user\"></i> Posted by: Tomo</span> | <span><i class=\"fas fa-calendar-alt\"></i> April 9, 2025</span> | <span><i class=\"fas fa-tag\"></i> Insta360 X4, 360-degree camera, action camera, review, how to use, 8K</span> <span class=\"pr-notice-inline\">[PR] This article contains promotional links.</span>"
+  },
+  "第1部：Insta360 X4 リアル使用感レビュー 〜旅の体験を360度で記録する〜": "Part 1: Insta360 X4 real-world review: recording travel experiences in 360 degrees",
+  "こんにちは、皆さん！旅人ともです。": "Hello, everyone! It's Tomo, the traveler.",
+  "今回は私が YouTube の撮影で愛用している Insta360 X4 についてご紹介します。このカメラ、本当に旅の記録方法を変えてくれました！": {
+   "h": "This time I'll introduce the <strong><a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a></strong>, which I love using for filming my YouTube videos. This camera has truly changed how I record my travels!"
+  },
+  "このブログは2部構成になっていて、この第1部では私のリアルな使用感、そして第2部ではより詳しいスペックや機能について解説していきます。": {
+   "h": "This blog is in two parts: <strong>Part 1 covers my real-world impressions</strong>, and Part 2 explains the specs and features in more detail."
+  },
+  "insta360x4 - 旅の体験を360度で記録": "Insta360 X4 - recording travel experiences in 360 degrees",
+  "最大の特徴：8K 360度撮影という「体験の記録」": "Its biggest feature: 8K 360-degree filming as a \"record of the experience\"",
+  "このカメラの最大の魅力は、なんといっても8K解像度で360度全方向を撮影できる点です！": {
+   "h": "This camera's biggest appeal, without a doubt, is that it can <strong>film all 360 degrees at 8K resolution</strong>!"
+  },
+  "私が旅動画を始めようと思ったきっかけの一つに「自宅で旅の体験を再現したい」という強い思いがありました。旅先での感動や発見、その場の空気感... それを後から何度でも追体験できたら、そして将来ふと思い立った時に、まるでその場にいるかのように思い出せたら...素晴らしいと思いませんか？": "One of the reasons I started making travel videos was a strong wish to \"recreate the experience of travel at home.\" The excitement and discoveries on a trip, the feel of the air in that place... Wouldn't it be wonderful if you could relive it as many times as you like afterward, and someday, on a whim, remember it as if you were right there?",
+  "Insta360 X4は、通常の2D動画では不可能な「体験を撮影できる」カメラなんです。これが普通のカメラにはない、本当に魅力的な機能だと感じて、購入を決めました。": {
+   "h": "The <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> is a camera that lets you <strong>\"film the experience\"</strong>, which is impossible with ordinary 2D video. I felt this was a truly attractive feature that ordinary cameras don't have, and decided to buy it."
+  },
+  "Insta360 X4 (楽天) で「体験」を記録": "Record \"experiences\" with the Insta360 X4 (Rakuten)",
+  "私の撮影スタイル：こだわりは「8K 360度 30fps」": "My filming style: sticking to \"8K 360-degree 30fps\"",
+  "私は撮影時、ほぼ常に「8K 360度 30fps」の設定で撮影しています。なぜこの設定にこだわるか？ それは、先ほどお話しした「360度の体験をそのまま記録したい」からです。": {
+   "h": "When filming, I <strong>almost always use the \"8K 360-degree 30fps\"</strong> setting. Why do I stick to this setting? Because, as I said earlier, I want to \"record the 360-degree experience just as it is.\""
+  },
+  "正直なところ、4K解像度の360度動画だと、VRヘッドセットで見たときに画質の粗さが気になってしまうんです。考えてみれば当然で、4K 360度というのは「球体全体」で4K。そこからVRで見える範囲（視界）を切り出すと、解像度はかなり低くなってしまいます。": "Honestly, with 360-degree video at 4K resolution, the coarse image quality bothers me when watching on a VR headset. When you think about it, that's natural: 4K 360 degrees means 4K for the \"whole sphere.\" Crop out the area you see in VR (your field of view), and the resolution drops quite a lot.",
+  "なので、没入感のあるVR体験を目指すなら、現時点では高解像度の8Kが必須だと私は考えています。（もちろん、VR視聴をメインに考えない場合は、動きの滑らかな5.7K 60fpsなども非常に有効な選択肢です！）": {
+   "h": "So if you're aiming for an immersive VR experience, I think <strong>high-resolution 8K is essential</strong> at this point. (Of course, if VR viewing isn't your main goal, 5.7K 60fps with its smooth motion is also a very effective choice!)"
+  },
+  "ただし、現状では8K VR体験をフルに楽しむには高性能なPCや高スペックなVRデバイスが必要になるので、私にとっては「将来への投資」という意味合いも強いですね（笑）。": "However, fully enjoying an 8K VR experience currently requires a high-performance PC and high-spec VR devices, so for me it's very much an \"investment in the future\" (lol).",
+  "使って感じたメリット": "Advantages I felt from using it",
+  "撮影ミスがほぼなくなる！": "Filming mistakes almost disappear!",
+  "これが一番大きなメリットかもしれません。自撮り棒につけて、ある程度適当に持って歩いているだけでも、全方向が確実に撮影できています。後から編集で好きなアングルを選べるので、「あっちを撮っておけばよかった！」という後悔がなくなりました。手ブレ補正も驚くほど強力なので、歩きながらの撮影でもジンバルを使っているかのように滑らかです。「どうやって撮ってるの？」と聞かれることもありますね。": {
+   "h": "This may be the biggest advantage. Even just mounting it on a selfie stick and walking around holding it somewhat casually, <strong>every direction is reliably captured.</strong> You can choose any angle you like when editing later, so I no longer regret not having filmed over there. The stabilization is also surprisingly strong, so even filming while walking is as smooth as if using a gimbal. People sometimes ask me, \"How are you filming that?\""
+  },
+  "使いやすい編集ソフト（アプリ）": "Easy-to-use editing software (apps)",
+  "Insta360の編集ソフト（PC版 Studio / スマホアプリ）は非常に直感的で、初心者でも比較的簡単にリフレーム（画角の切り出し）や書き出しができます。特にスマホアプリは手軽で、移動中などでもサッと編集できるのが便利です。（ただし、後述しますが8K編集はPC推奨です）": "Insta360's editing software (Studio for PC / smartphone app) is very intuitive, and even beginners can reframe (crop the angle of view) and export relatively easily. The smartphone app is especially handy, and it's convenient that you can quickly edit on the go. (However, as I'll mention later, a PC is recommended for 8K editing.)",
+  "多機能性": "Versatility",
+  "シングルレンズモードを使えば、普通のアクションカメラとしても十分使えます。広角で綺麗な映像が撮れるので、一台で何役もこなせるのは嬉しいポイントです。（私の場合はほとんど8K 360度しか使っていませんが…笑）": "Using single-lens mode, it works perfectly well as a regular action camera too. It shoots beautiful wide-angle footage, so it's great that one device can play many roles. (In my case, I almost only use 8K 360 degrees, though... lol)",
+  "Insta360 X4 (楽天) で一台何役もこなす": "Let one Insta360 X4 (Rakuten) play many roles",
+  "知っておくべきデメリットと注意点": "Disadvantages and cautions you should know",
+  "膨大なデータ量": "Huge amounts of data",
+  "8K 360度撮影は、データ量が本当に膨大です。私の環境では、1分の撮影で約1GBのストレージを消費します。512GBのmicroSDカードを使っていても、計算上は約8.5時間分しか記録できません（※実際はファイルシステムのオーバーヘッド等でもう少し短くなります）。旅行中は複数枚のカードやデータ退避用のストレージが必須になりますね。": {
+   "h": "8K 360-degree filming generates truly huge amounts of data. In my setup, <strong>one minute of filming uses about 1GB</strong> of storage. Even with a 512GB microSD card, on paper you can record only about 8.5 hours (*in reality a bit less due to file system overhead and so on). While traveling, multiple cards or storage for offloading data are a must."
+  },
+  "熱問題（特に8K撮影時）": "Heat issues (especially when filming in 8K)",
+  "これはX4に限らず高画質アクションカメラの宿命かもしれませんが、長時間撮影、特に8Kで撮影していると本体がかなり熱くなります。私の経験では、気温が高い日だと45分程度の連続撮影で熱による録画停止が発生することがありました。一度停止すると、しばらく冷ます必要があるので、こまめに撮影をON/OFFしたり、休憩を入れたりする工夫が必要です。当然、バッテリーの消耗も早くなります。カタログスペックの連続撮影時間は、あくまで理想的な環境での参考値と考えた方が良いでしょう。": {
+   "h": "This may be the fate of high-quality action cameras in general, not just the X4, but filming for a long time, especially in 8K, makes the body get quite hot. In my experience, <strong>on hot days, recording sometimes stopped from heat after about 45 minutes of continuous filming</strong>. Once it stops, you need to let it cool for a while, so you have to get creative, like switching filming on and off frequently or taking breaks. Naturally, the battery drains faster too. It's best to think of the catalog's continuous recording time as just a reference value under ideal conditions."
+  },
+  "編集の手間（リフレーム作業）": "Editing effort (reframing)",
+  "編集ソフト自体は使いやすいのですが、360度動画特有の「どの画角を切り出すか（リフレーム）」という作業が追加で必要になります。これが結構時間がかかります。通常の2D動画なら撮った素材をそのままカット編集できますが、360度動画の場合はまず「見せたい部分」を決める作業から始まるので、編集全体の時間は通常の1.5倍以上かかると覚悟しておいた方が良いかもしれません。ただ、その手間を補って余りある「撮れ高」があるのも事実です。": {
+   "h": "The editing software itself is easy to use, but there's an additional step unique to 360-degree video: <strong>deciding which angle to crop (reframing)</strong>. This takes quite a while. With ordinary 2D video, you can cut-edit the footage as shot, but with 360-degree video you start by deciding \"what you want to show,\" so you may want to be prepared for editing as a whole to take <strong>1.5 times longer or more than usual</strong>. That said, it's also true that the footage you get more than makes up for the effort."
+  },
+  "暗所での画質": "Image quality in the dark",
+  "センサーサイズの限界もあり、暗い場所での撮影は正直得意ではありません。夜景などはノイズが目立ちやすくなります。8Kだと特にその傾向が強いと感じます（5.7Kの方が暗所に強いという話も聞きますが、私は未検証です）。日中の明るい場所では素晴らしい画質ですが、夜間の撮影がメインの方には少し物足りないかもしれません。": {
+   "h": "Partly due to the limits of sensor size, <strong>honestly, it's not great at filming in dark places.</strong> Night scenes and the like tend to show noticeable noise. I feel this tendency is especially strong in 8K (I've heard 5.7K is better in the dark, but I haven't tested it). In bright daytime places the image quality is excellent, but if you mainly film at night, it might feel a little lacking."
+  },
+  "2D切り出し画質の限界": "Limits of 2D crop quality",
+  "昼間の8K 360度撮影から2D動画を切り出した場合でも、DJI Osmo Action/Pocketシリーズや最新のフラッグシップスマートフォン（iPhone Proシリーズなど）のネイティブな4K動画と比べると、ディテールや鮮明さでは一歩譲る印象です。360度撮影の利便性とトレードオフの部分ですね。": "Even when cropping 2D video from daytime 8K 360-degree footage, compared with native 4K video from the DJI Osmo Action/Pocket series or the latest flagship smartphones (such as the iPhone Pro series), my impression is that it falls a step behind in detail and sharpness. It's the trade-off for the convenience of 360-degree filming.",
+  "これは必須！おすすめアクセサリー": "Must-haves! Recommended accessories",
+  "Insta360 X4を快適に使うための「必需品」です。": {
+   "h": "These are the \"essentials\" for using the <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> comfortably."
+  },
+  "絶対に必要：レンズガード これはマストバイです！360度カメラはレンズが剥き出しで、しかも両面にあるので、ちょっとした不注意で傷がつきやすいです。レンズに傷がつくと映像に影響が出てしまい、修理も高額。絶対に購入し、装着してください。 予備も持っておくことを強く推奨します。純正品は少し高価ですが、保護性能は高いです。AliExpressなどで安価な互換品もありますが、画質への影響や保護性能は物によります。傷がついてからでは遅いので、カメラ購入と同時に用意しましょう！": {
+   "h": "<strong>Absolutely necessary: lens guards</strong><br> This is a <strong>must-buy</strong>! A 360-degree camera's lenses are exposed, and on both sides, so they scratch easily with the slightest carelessness. A scratched lens affects your footage, and repairs are expensive. <strong>Be sure to buy and attach them.</strong> I strongly recommend keeping spares too. Official ones are a bit pricey, but their protection is good. There are cheap compatible ones on AliExpress and elsewhere, but the effect on image quality and level of protection depend on the product. Once it's scratched it's too late, so get them at the same time as the camera!"
+  },
+  "ほぼ必須：見えない自撮り棒（三脚付き推奨） Insta360といえば「見えない自撮り棒」。これを使うと、まるでドローンで撮影したかのような映像が簡単に撮れます。純正品でなくてもスティック部分が消えるものは多いですが、手持ち部分（グリップ）のデザインによっては不自然に映り込むことも。私が使っているのは三脚機能付きの自撮り棒です。旅先での食事シーンや定点撮影など、カメラを「置きたい」場面は意外と多いので、三脚機能は本当に便利。強くおすすめします！": {
+   "h": "<strong>Almost essential: an invisible selfie stick (one with a tripod recommended)</strong><br> Insta360 means the \"invisible selfie stick.\" With it, you can easily get footage that looks like it was filmed by a drone. Many non-official sticks disappear from the shot too, but depending on the grip's design, it may show up unnaturally. What I use is a <strong>selfie stick with a built-in tripod</strong>. There are surprisingly many moments on a trip when you want to set the camera down, like meal scenes or fixed shots, so the tripod function is really handy. Highly recommended!"
+  },
+  "総評：デメリットを理解した上で、最高の旅カメラ！": "Overall: understanding its disadvantages, it's the best travel camera!",
+  "いくつかデメリットも挙げましたが、それでも私はInsta360 X4が大好きです！360度撮影の「撮り逃しのなさ」「後から編集できる自由度」は、一度体験すると普通のカメラには戻れないほどの魅力があります。ロマンと将来性を感じさせてくれるカメラですね。": {
+   "h": "I've listed some disadvantages, but I still love the <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a>! <strong>The \"never missing a shot\" and \"freedom to edit later\" of 360-degree filming</strong> are so appealing that once you experience them, you can't go back to ordinary cameras. It's a camera full of romance and future potential."
+  },
+  "撮影ミスがほとんどなくなるというのは、特にワンオペで撮影している私にとっては本当に大きなアドバンテージです。": "Filming mistakes almost disappearing is a really big advantage, especially for me, filming as a one-person crew.",
+  "価格は決して安くありませんが（楽天などで6万円台後半～）、旅の「体験」そのものを、一生の思い出として高画質で残せる投資だと考えれば、十分に価値はあると思います。": "The price is by no means cheap (from the high 60,000-yen range on Rakuten and elsewhere), but if you think of it as an investment that lets you preserve the \"experience\" of travel itself in high quality as lifelong memories, I think it's well worth it.",
+  "旅の感動をまるごと記録！Insta360 X4で最高の思い出作りをしませんか？": "Record all the excitement of your travels! Why not make great memories with the Insta360 X4?",
+  "Insta360 X4 を楽天で見てみる": "See the Insta360 X4 on Rakuten",
+  "次の第2部では、このカメラのさらに詳しいスペックや機能について掘り下げていきます！": "In Part 2, I'll dig into this camera's specs and features in more detail!",
+  "第2部：Insta360 X4 詳細スペック＆徹底解説": "Part 2: Insta360 X4 detailed specs and thorough explanation",
+  "第1部に引き続き、Insta360 X4の具体的な機能や性能について、深く掘り下げていきます。前モデルX3からの進化点や、実際の使用感、メリット・デメリット、購入前に知っておきたい注意点まで、詳しく見ていきましょう。": {
+   "h": "Following Part 1, I'll dig deep into the specific features and performance of the <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a>. Let's take a detailed look at its improvements over the previous X3 model, real-world use, pros and cons, and cautions to know before buying."
+  },
+  "1. Insta360 X4とは？": "1. What is the Insta360 X4?",
+  "Insta360 X4は、革新的なカメラ製品を開発するArashi Vision社がInsta360ブランドで展開する360度アクションカメラです。2024年4月16日に発売され、前モデルInsta360 X3から約1年半を経て登場しました。最大の特徴は、コンシューマー向け360度カメラとして業界最高クラスの8K/30fps動画撮影に対応した点です。これにより、従来モデルを大きく凌駕する精細な映像記録が可能になりました。高画質化だけでなく、バッテリー性能の向上、操作性の改善、AI機能の強化など、多岐にわたる進化を遂げています。": {
+   "h": "The <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> is a 360-degree action camera sold under the Insta360 brand by Arashi Vision, a company that develops innovative camera products. It was released on April 16, 2024, about a year and a half after the previous model, the Insta360 X3. Its biggest feature is support for <strong>8K/30fps video recording</strong>, among the best in the industry for consumer 360-degree cameras. This makes it possible to record far more detailed footage than previous models. Beyond higher image quality, it has evolved in many ways, including better battery performance, improved usability and stronger AI features."
+  },
+  "2. Insta360 X4の主な特徴": "2. Main features of the Insta360 X4",
+  "Insta360 X4は、多くの魅力的な機能を備えています。": {
+   "h": "The <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> has many attractive features."
+  },
+  "✅ 圧倒的な高画質 (8K/30fps): 360度動画で8K (7680x3840) 解像度を実現。細部まで鮮明な、臨場感あふれる映像を記録できます。": {
+   "h": "✅ <strong>Outstanding image quality (8K/30fps):</strong> Achieves 8K (7680x3840) resolution in 360-degree video. Records vivid, immersive footage, sharp down to the details."
+  },
+  "✅ 滑らかな動き (5.7K/60fps): アクションシーンなど動きの速い被写体も、5.7K解像度で秒間60フレームの滑らかな映像で捉えます。さらに4Kでは100fpsのスローモーション撮影も可能です。": {
+   "h": "✅ <strong>Smooth motion (5.7K/60fps):</strong> Captures fast-moving subjects, like action scenes, in smooth 60-frames-per-second footage at 5.7K resolution. It can also shoot 100fps slow motion in 4K."
+  },
+  "✅ 長時間撮影可能な大容量バッテリー (2290mAh): 前モデルから約27%増量した2290mAhバッテリーを搭載。公式テストでは5.7K/30fpsで最大135分、8K/30fpsでも最大75分の連続撮影が可能とされています。（※実使用時間は後述の注意点を参照）": {
+   "h": "✅ <strong>A large battery for long recording (2290mAh):</strong> Equipped with a 2290mAh battery, about 27% larger than the previous model. Official tests say it can record continuously for up to 135 minutes at 5.7K/30fps, and up to 75 minutes even at 8K/30fps. (*For actual usage time, see the cautions below.)"
+  },
+  "✅ タフな防水性能: カメラ本体のみでIPX8等級、水深10mまでの防水に対応。シュノーケリング程度ならケースなしで使用可能です。専用の「見えない潜水ケース」を使えば、水深50mまでの本格的な水中撮影にも対応します。": {
+   "h": "✅ <strong>Tough waterproofing:</strong> The camera body alone is rated IPX8, waterproof to 10 m. You can use it without a case for snorkeling and the like. With the dedicated \"Invisible Dive Case,\" it also handles serious underwater filming down to 50 m."
+  },
+  "✅ 強力な手ブレ補正 (FlowState): Insta360独自のFlowState手ブレ補正技術と360度水平維持機能により、激しい動きの中でもジンバルを使ったかのような安定した映像が得られます。": {
+   "h": "✅ <strong>Powerful stabilization (FlowState):</strong> Insta360's own FlowState stabilization technology and 360-degree horizon lock give stable footage, as if using a gimbal, even amid intense movement."
+  },
+  "✅ 進化したAI編集機能: スマートフォンアプリやPCソフトウェアで、AIが自動で見どころを抽出・編集する機能や、被写体を自動追跡する機能などが充実。初心者でも簡単にプロ並みの動画を作成できます。": {
+   "h": "✅ <strong>Evolved AI editing features:</strong> The smartphone app and PC software are packed with features like AI automatically picking out and editing highlights and automatically tracking subjects. Even beginners can easily create professional-looking videos."
+  },
+  "✅ 交換可能なレンズガード: レンズを傷から守るレンズガードが標準で付属し、ユーザー自身で簡単に取り外し・交換が可能になりました。万が一傷がついても安心です。": {
+   "h": "✅ <strong>Replaceable lens guards:</strong> Lens guards that protect the lenses from scratches come as standard, and users can now easily remove and replace them themselves. Peace of mind even if they get scratched."
+  },
+  "3. 詳細スペック": "3. Detailed specs",
+  "3.1 本体仕様": "3.1 Body specifications",
+  "項目": "Item",
+  "仕様": "Specification",
+  "備考": "Notes",
+  "本体サイズ": "Body size",
+  "X3より若干大型化": "Slightly larger than the X3",
+  "重量": "Weight",
+  "X3 (180g) より約23g増加": "About 23g heavier than the X3 (180g)",
+  "センサーサイズ": "Sensor size",
+  "1/2インチ × 2": "1/2-inch × 2",
+  "X3と同等": "Same as the X3",
+  "レンズ絞り値": "Lens aperture",
+  "焦点距離 (35mm換算)": "Focal length (35mm equivalent)",
+  "タッチスクリーン": "Touchscreen",
+  "2.5インチ 高輝度LCD": "2.5-inch high-brightness LCD",
+  "X3 (2.29インチ) から大型化・高輝度化": "Larger and brighter than the X3 (2.29-inch)",
+  "バッテリー容量": "Battery capacity",
+  "2290mAh (着脱式)": "2290mAh (removable)",
+  "X3 (1800mAh) から増量": "Increased from the X3 (1800mAh)",
+  "ストレージ": "Storage",
+  "microSDカード (UHS-I V30以上、最大1TB対応)": "microSD card (UHS-I V30 or higher, up to 1TB supported)",
+  "カードは別売": "Card sold separately",
+  "接続": "Connectivity",
+  "防水性能": "Waterproofing",
+  "IPX8等級 (本体のみで10m防水)": "IPX8 rating (body alone waterproof to 10 m)",
+  "専用ケース使用で50m防水": "Waterproof to 50 m with the dedicated case",
+  "マイク": "Microphones",
+  "4マイク内蔵 (風切り音低減機能付き)": "4 built-in mics (with wind noise reduction)",
+  "AIチップ": "AI chip",
+  "5nmプロセス AIチップ": "5nm-process AI chip",
+  "処理能力が大幅に向上": "Greatly improved processing power",
+  "3.2 撮影性能": "3.2 Shooting performance",
+  "動画撮影": "Video recording",
+  "撮影モード": "Shooting mode",
+  "解像度 / フレームレート": "Resolution / frame rate",
+  "360度動画": "360-degree video",
+  "8K (7680×3840) / 30, 25, 24fps 5.7K+ (5760×2880) / 30, 25, 24fps (高画質モード) 5.7K (5760×2880) / 60, 50, 30, 25, 24fps 4K (3840×1920) / 100, 60, 50, 30, 25, 24fps (スローモーション)": {
+   "h": "<strong>8K (7680×3840) / 30, 25, 24fps</strong><br> 5.7K+ (5760×2880) / 30, 25, 24fps (high-quality mode)<br> 5.7K (5760×2880) / 60, 50, 30, 25, 24fps<br> 4K (3840×1920) / 100, 60, 50, 30, 25, 24fps (slow motion)"
+  },
+  "シングルレンズ動画(片側レンズ使用)": {
+   "h": "Single-lens video<br>(using one lens)"
+  },
+  "ミーモード (自動追跡)": "Me Mode (auto tracking)",
+  "タイムラプス": "Timelapse",
+  "11K (タイムシフト), 8K (インターバル指定)": "11K (TimeShift), 8K (interval)",
+  "バレットタイム": "Bullet Time",
+  "静止画撮影": "Photo",
+  "解像度": "Resolution",
+  "特徴": "Features",
+  "360度写真 (標準)": "360-degree photo (standard)",
+  "高解像度": "High resolution",
+  "360度写真 (HDR)": "360-degree photo (HDR)",
+  "明暗差のあるシーンで有効": "Effective for high-contrast scenes",
+  "インターバル撮影": "Interval shooting",
+  "一定間隔で自動撮影": "Shoots automatically at set intervals",
+  "バーストモード": "Burst mode",
+  "高速連写": "High-speed continuous shooting",
+  "内部処理で適用済み": "Applied by internal processing",
+  "低照度ノイズ低減、ダイナミックレンジ向上": "Low-light noise reduction, improved dynamic range",
+  "3.3 バッテリー性能（公式値と注意点）": "3.3 Battery performance (official figures and cautions)",
+  "撮影設定": "Shooting setting",
+  "公式連続撮影時間": "Official continuous recording time",
+  "実使用上の注意点 (第1部のレビューも参照)": "Cautions in real use (see also the Part 1 review)",
+  "約75分": "About 75 min",
+  "これは理想的な実験環境下（25℃）での数値です。実際の使用、特に気温が高い環境や連続撮影では、本体の発熱によりこれより短くなる可能性が高いです。第1部のレビューにもある通り、実質40分～50分程度で熱停止するケースも報告されています。": {
+   "h": "This is a figure under ideal test conditions (25°C). <strong>In real use, especially in hot environments or continuous filming, it is highly likely to be shorter due to the body heating up</strong>. As in the Part 1 review, there are reported cases of heat shutdown after effectively about 40-50 minutes."
+  },
+  "約95分": "About 95 min",
+  "8Kほどではありませんが、高フレームレートのため発熱しやすいモードです。": "Not as much as 8K, but the high frame rate makes this a mode that heats up easily.",
+  "約135分": "About 135 min",
+  "最もバッテリー効率が良いモードの一つですが、これも使用環境により変動します。長時間の安定した撮影には、このモードが最も適しています。": "One of the most battery-efficient modes, but this too varies with conditions. For long, stable filming, this mode is the best fit.",
+  "補足:": "Notes:",
+  "充電しながらの撮影も可能ですが、発熱を助長する可能性があるため注意が必要です。外部電源使用時はバッテリーを取り外して運用する方が熱対策には有効な場合があります。": "You can film while charging, but be careful, as it may increase heat. When using external power, running it with the battery removed can sometimes be more effective against heat.",
+  "低温環境下ではバッテリー性能が低下します。": "Battery performance drops in cold environments.",
+  "4. Insta360 X3からの進化点": "4. Improvements over the Insta360 X3",
+  "X4はX3から多くの点で進化しています。": "The X4 improves on the X3 in many ways.",
+  "機能": "Feature",
+  "進化のポイント": "Key improvement",
+  "最大動画解像度": "Max video resolution",
+  "より高精細な映像記録が可能に": "Enables more detailed footage",
+  "高フレームレート": "High frame rate",
+  "より滑らかな映像、スローモーション表現の向上": "Smoother footage, better slow motion",
+  "撮影時間 約67%向上 (5.7K/30fps時・公式値)": "About 67% more recording time (at 5.7K/30fps, official figure)",
+  "連続撮影時間(5.7K/30)": "Continuous recording time (5.7K/30)",
+  "約81分": "About 81 min",
+  "長時間撮影への対応力強化 (公式値)": "Better suited to long recording (official figures)",
+  "シングルレンズモード": "Single-lens mode",
+  "アクションカメラとしての性能も向上": "Better performance as an action camera too",
+  "2.5インチ (高輝度)": "2.5-inch (high brightness)",
+  "2.29インチ": "2.29-inch",
+  "視認性、操作性の向上": "Better visibility and usability",
+  "レンズガード": "Lens guards",
+  "取り外し・交換可能": "Removable and replaceable",
+  "固定式 (交換不可)": "Fixed (not replaceable)",
+  "メンテナンス性と保護性能の向上 (第1部参照)": "Easier maintenance and better protection (see Part 1)",
+  "5nmプロセス": "5nm process",
+  "旧世代": "Previous generation",
+  "高度な処理能力、AI機能の強化": "Advanced processing power, stronger AI features",
+  "本体重量": "Body weight",
+  "機能向上の代償としてやや重くなった": "Slightly heavier as the price of improved features",
+  "静止画 (PureShot)": "Photos (PureShot)",
+  "別途生成が必要": "Requires separate generation",
+  "ワークフローの簡略化": "Simpler workflow",
+  "操作性": "Controls",
+  "ジェスチャー/音声コントロール強化": {
+   "h": "Gesture/voice control <strong>enhanced</strong>"
+  },
+  "ジェスチャー/音声コントロール対応": "Gesture/voice control supported",
+  "ハンズフリー操作の利便性向上": "More convenient hands-free operation",
+  "音声": "Audio",
+  "風切り音低減 強化": {
+   "h": "Wind noise reduction <strong>enhanced</strong>"
+  },
+  "風切り音低減 対応": "Wind noise reduction supported",
+  "よりクリアな音声記録": "Clearer audio recording",
+  "ハードウェア面の進化: 高速な5nm AIチップと大容量バッテリーの搭載が性能向上の核となっています。画面サイズ拡大や着脱式レンズガード採用により、使い勝手も改善されました。": {
+   "h": "<strong>Hardware improvements:</strong> A fast 5nm AI chip and a larger battery are at the core of the performance gains. A bigger screen and removable lens guards also improve usability."
+  },
+  "ソフトウェア面の進化: AIによる編集支援機能が大幅に強化され、初心者でも容易に高品質な映像を作成できます。音声認識やジェスチャー操作の精度向上、風切り音低減の強化も、撮影体験を向上させています。": {
+   "h": "<strong>Software improvements:</strong> AI editing assistance has been greatly enhanced, so even beginners can easily create high-quality footage. Better voice recognition and gesture accuracy, plus stronger wind noise reduction, also improve the filming experience."
+  },
+  "5. 使用シーン別性能評価": "5. Performance by use case",
+  "Insta360 X4は多様なシーンで活躍します。": {
+   "h": "The <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> shines in a wide range of situations."
+  },
+  "✅ アウトドア・アクティビティ: 強力な手ブレ補正と8K/5.7Kの高画質・高フレームレート撮影により、登山、サイクリング、スキー、バイクツーリングなどで迫力ある映像を滑らかに記録できます。「見えない自撮り棒」を使えば、ドローンで撮影したかのような映像も手軽に実現可能です。": {
+   "h": "✅ <strong>Outdoor activities:</strong> With powerful stabilization and high-quality, high-frame-rate 8K/5.7K filming, you can smoothly record dynamic footage of hiking, cycling, skiing, motorcycle touring and more. With the \"invisible selfie stick,\" drone-like footage is easy to achieve."
+  },
+  "水中撮影:": "Underwater filming:",
+  "本体のみで10m防水なので、シュノーケリングやプールでの撮影にそのまま使えます。ダイビングなど本格的な水中撮影には、50m防水の「見えない潜水ケース」が推奨されます。": "The body alone is waterproof to 10 m, so you can use it as is for snorkeling or filming in a pool. For serious underwater filming such as diving, the \"Invisible Dive Case,\" waterproof to 50 m, is recommended.",
+  "【水中撮影の注意点】 水中では光の屈折によりスティッチングライン（映像のつなぎ目）が目立つことがあります。また、レンズガード装着時は曇りやすいため、潜水ケース使用、レンズガードを外す（自己責任）、曇り止め対策のいずれかが必要です。海水使用後は必ず真水で洗浄しましょう（本体のみでの海水利用は非推奨）。": {
+   "h": "<strong>[Cautions for underwater filming]</strong><br> Underwater, light refraction can make stitching lines (the seams in the footage) noticeable. Also, the lenses fog up easily with lens guards attached, so you need either a dive case, removing the lens guards (at your own risk), or anti-fog measures. Always rinse with fresh water after use in seawater (using the body alone in seawater isn't recommended)."
+  },
+  "✅ 旅行・日常 (第1部のレビューも参照): 360度撮影なら、構図を気にせず周囲の風景や出来事をまるごと記録できます。後から好きなアングルを選んで編集できる「リフレーム」機能が便利。家族イベントなどでは、撮影者も含めて全員が自然な形で映像に残せます。11Kタイムラプス機能で、旅の移動風景や日の出・日の入りを印象的に記録するのもおすすめです。": {
+   "h": "✅ <strong>Travel and everyday life (see also the Part 1 review):</strong> With 360-degree filming, you can record the surrounding scenery and events in full without worrying about composition. The \"reframe\" feature, which lets you pick any angle when editing later, is convenient. At family events, everyone, including the person filming, can be captured naturally. Recording travel scenery or sunrises and sunsets impressively with the 11K timelapse feature is also recommended."
+  },
+  "✅ ストリーミング・Vlog制作: シングルレンズモード（最大4K/60fps）を使えば通常のアクションカメラとしても高画質で利用できます。「ミーモード」を使えば、カメラが自動で自分を追尾しフレーミングしてくれるので、自撮りVlog撮影が簡単です。強化された風切り音低減機能により、移動中の音声もクリアに録音できます。": {
+   "h": "✅ <strong>Streaming and vlog production:</strong> Using single-lens mode (up to 4K/60fps), it also works as a regular action camera with high image quality. With \"Me Mode,\" the camera automatically tracks and frames you, making selfie vlogging easy. The enhanced wind noise reduction also records clear audio while moving."
+  },
+  "6. メリット (第1部のレビューも参照)": "6. Advantages (see also the Part 1 review)",
+  "Insta360 X4の主な利点です。": {
+   "h": "The main advantages of the <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a>."
+  },
+  "✅ クラス最高の画質 (特に日中): 8K解像度は圧倒的。非常に精細で美しい。": {
+   "h": "✅ <strong>Best-in-class image quality (especially in daylight):</strong> 8K resolution is overwhelming. Extremely detailed and beautiful."
+  },
+  "✅ 優れたバッテリー持続時間（公式値）: 5.7K/30fpsで135分は安心感がある。": {
+   "h": "✅ <strong>Excellent battery life (official figures):</strong> 135 minutes at 5.7K/30fps is reassuring."
+  },
+  "✅ 強力な手ブレ補正: ジンバル不要で滑らかな映像。「撮り逃し」が減る。": {
+   "h": "✅ <strong>Powerful stabilization:</strong> Smooth footage without a gimbal. Fewer missed shots."
+  },
+  "✅ 直感的で使いやすい操作性: 大型タッチスクリーンと洗練されたUI。": {
+   "h": "✅ <strong>Intuitive, easy controls:</strong> A large touchscreen and a refined UI."
+  },
+  "✅ 多機能性: 360度、アクションカム、多彩なモードを一台で。": {
+   "h": "✅ <strong>Versatility:</strong> 360-degree, action cam and many modes in one device."
+  },
+  "✅ 高い防水・耐久性能: 10m防水と交換可能レンズガード。": {
+   "h": "✅ <strong>Strong waterproofing and durability:</strong> Waterproof to 10 m with replaceable lens guards."
+  },
+  "✅ 強力なAI編集機能: スマホアプリで初心者でも簡単編集。": {
+   "h": "✅ <strong>Powerful AI editing:</strong> Easy editing in the smartphone app, even for beginners."
+  },
+  "7. デメリットと注意点 (第1部のレビューも参照)": "7. Disadvantages and cautions (see also the Part 1 review)",
+  "一方で、以下の点は考慮が必要です。": "On the other hand, the following points need consideration.",
+  "⚠️ サイズと重量の増加: X3より大きく重く（203g）なり、携帯性や装着感に影響あり。": {
+   "h": "⚠️ <strong>Larger size and weight:</strong> Bigger and heavier (203g) than the X3, affecting portability and how it feels when mounted."
+  },
+  "⚠️ 学習曲線: 360度特有の撮影・編集（特にリフレーム）には慣れが必要。編集時間が長くなる傾向。": {
+   "h": "⚠️ <strong>Learning curve:</strong> 360-degree filming and editing (especially reframing) take getting used to. Editing tends to take longer."
+  },
+  "⚠️ 低照度性能の限界: センサーサイズ据え置きで、暗所画質はノイズが多くなりがち。": {
+   "h": "⚠️ <strong>Limited low-light performance:</strong> With the same sensor size, image quality in the dark tends to be noisy."
+  },
+  "熱問題:": "Heat issues:",
+  "特に8K撮影時は": "Especially when filming in 8K, it gets ",
+  "かなり発熱": "quite hot",
+  "。高温環境での長回しは熱停止リスクあり。": ". Long takes in hot environments risk heat shutdown.",
+  "対策: 解像度/FPSを下げる、こまめな停止、日陰利用、外部電源時はバッテリー除去検討、ファームウェア更新。": {
+   "h": "<strong>Countermeasures:</strong> Lower the resolution/FPS, stop frequently, use shade, consider removing the battery when on external power, and update the firmware."
+  },
+  "⚠️ 処理・編集の負荷: 8Kデータはファイルサイズ大。高性能PC/スマホ推奨。データ管理も大変。": {
+   "h": "⚠️ <strong>Processing and editing load:</strong> 8K files are large. A high-performance PC/smartphone is recommended. Data management is also a chore."
+  },
+  "⚠️ 価格: 約7～8万円と高価。アクセサリーで更にコスト増。": {
+   "h": "⚠️ <strong>Price:</strong> Expensive at about 70,000-80,000 yen. Accessories add further cost."
+  },
+  "8. 撮影テクニックとコツ": "8. Filming techniques and tips",
+  "✅ 解像度/FPS選択: 日常・長回しは5.7K/30fps、最高画質は8K/30fps、アクションは5.7K/60fpsが目安。VR視聴目的なら8K推奨。": {
+   "h": "✅ <strong>Choosing resolution/FPS:</strong> As a guide: 5.7K/30fps for everyday use and long takes, 8K/30fps for the best image quality, and 5.7K/60fps for action. 8K recommended for VR viewing."
+  },
+  "✅ 手ブレ補正: FlowStateは基本的に常時ON推奨。": {
+   "h": "✅ <strong>Stabilization:</strong> Keeping FlowState on at all times is generally recommended."
+  },
+  "✅ 設置高さ: 人の目線（150-180cm）が自然。低すぎたり高すぎたりすると不自然な映像になりやすい。": {
+   "h": "✅ <strong>Mounting height:</strong> Eye level (150-180 cm) looks natural. Too low or too high tends to look unnatural."
+  },
+  "✅ 見えない自撮り棒: 純正品または互換品をカメラと一直線に持つ。曲げると映り込む可能性あり。": {
+   "h": "✅ <strong>Invisible selfie stick:</strong> Hold an official or compatible one in a straight line with the camera. If it bends, it may show up in the shot."
+  },
+  "✅ レンズ清掃: 撮影前に必ずマイクロファイバークロスで指紋や汚れを拭く。画質に直結します。": {
+   "h": "✅ <strong>Lens cleaning:</strong> Always wipe off fingerprints and dirt with a microfiber cloth before filming. It directly affects image quality."
+  },
+  "9. アクセサリー (第1部のレビューも参照)": "9. Accessories (see also the Part 1 review)",
+  "X4の性能を引き出すにはアクセサリーが重要です。": "Accessories are key to getting the most out of the X4.",
+  "必須級:": "Must-haves:",
+  "✅ レンズガード (標準 or プレミアム) (本当に必須！第1部参照)": {
+   "h": "✅ <strong>Lens guards (standard or premium)</strong> <strong style=\"color:red;\">(Truly essential! See Part 1)</strong>"
+  },
+  "✅ 見えない自撮り棒 (ほぼ必須！三脚付き推奨 第1部参照)": {
+   "h": "✅ Invisible selfie stick <strong style=\"color:red;\">(Almost essential! One with a tripod recommended; see Part 1)</strong>"
+  },
+  "✅ 高速・大容量microSDカード (V30, 128GB以上推奨、8Kメインなら256GB以上)": "✅ Fast, high-capacity microSD card (V30, 128GB or more recommended; 256GB or more if you mainly shoot 8K)",
+  "✅ 予備バッテリー (特に8K撮影や長時間の外出時)": "✅ Spare batteries (especially for 8K filming or long outings)",
+  "用途別おすすめ:": "Recommended by use:",
+  "水中: 見えない潜水ケース, フローティンググリップ": {
+   "h": "<strong>Underwater:</strong> Invisible Dive Case, floating grip"
+  },
+  "アクション: 各種マウント (ヘルメット、チェスト、ハンドルバー等), クイックリリースマウント": {
+   "h": "<strong>Action:</strong> Various mounts (helmet, chest, handlebar, etc.), quick-release mount"
+  },
+  "旅行: キャリングケース, 多機能三脚": {
+   "h": "<strong>Travel:</strong> Carrying case, multi-function tripod"
+  },
+  "本格撮影: バレットタイムハンドル/コード, 外部マイクアダプター, 急速充電ハブ": {
+   "h": "<strong>Serious filming:</strong> Bullet Time handle/cord, external mic adapter, fast-charging hub"
+  },
+  "サードパーティ製: マウント類はGoPro互換品が多く利用可能。レンズガードや自撮り棒も選択肢あり。": {
+   "h": "<strong>Third-party:</strong> Many GoPro-compatible mounts can be used. There are also options for lens guards and selfie sticks."
+  },
+  "10. ユーザー評価と長期使用レポート (第1部の内容含む)": "10. User reviews and long-term use report (including Part 1)",
+  "多くのユーザー（私Tomo含む）は、日中の画質、強力な手ブレ補正、アプリを含めた使いやすさを高く評価しています。特にX3からの画質向上は明らかで、鮮やかな色再現性も好評です。「撮り逃しがない」安心感は大きなメリットです。": "Many users (including me, Tomo) rate the daylight image quality, powerful stabilization and ease of use, including the app, highly. The image quality improvement over the X3 in particular is clear, and the vivid color reproduction is well received. The peace of mind of \"never missing a shot\" is a big advantage.",
+  "一方で、やはり熱問題と低照度性能は共通の課題として指摘されています。8K撮影時の実用的な連続撮影時間や、暗所でのノイズ感が期待を下回るという声も少なくありません。また、X3からの重量増による扱いにくさを気にする声や、8Kデータ管理の負担（ストレージ、編集PCスペック）も、高画質化に伴うトレードオフとして認識されています。": {
+   "h": "On the other hand, <strong>heat issues and low-light performance are commonly pointed out as challenges</strong>. Quite a few say that the practical continuous recording time in 8K and the noise in the dark fall short of expectations. Also, concerns about handling due to the added weight over the X3, and the burden of managing 8K data (storage, editing PC specs), are recognized as trade-offs that come with higher image quality."
+  },
+  "11. 価格と購入ガイド": "11. Price and buying guide",
+  "✅ 価格: 標準セットで6万円台後半～7万円台前半が目安（2025年4月時点・変動あり）。": {
+   "h": "✅ <strong>Price:</strong> The standard set runs from the high 60,000-yen range to the low 70,000-yen range (as of April 2025; subject to change)."
+  },
+  "✅ 購入場所: 公式サイト、正規代理店（Amazon、楽天の公式ストア等）、大手家電量販店。信頼できる販売店を選びましょう。（楽天での購入はこちら[PR]）": {
+   "h": "✅ <strong>Where to buy:</strong> The official site, authorized dealers (official stores on Amazon, Rakuten, etc.) and major electronics retailers. Choose a reliable seller. (<a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Buy on Rakuten here [PR]</a>)"
+  },
+  "✅ 必須追加購入: 高速microSDカード (UHS-I V30以上)。": {
+   "h": "✅ <strong>Essential extra purchase:</strong> A fast microSD card (UHS-I V30 or higher)."
+  },
+  "✅ アクセサリー検討: 自分の撮影スタイルに合わせて、レンズガードや自撮り棒などはカメラと同時に購入するのがおすすめです。": {
+   "h": "✅ <strong>Accessories to consider:</strong> Depending on your filming style, it's recommended to buy lens guards, a selfie stick and the like at the same time as the camera."
+  },
+  "12. 競合製品との比較": "12. Comparison with competing products",
+  "最大動画 (360)": "Max video (360)",
+  "最大動画 (シングル)": "Max video (single)",
+  "静止画 (360)": "Photo (360)",
+  "23MP (1インチ)": "23MP (1-inch)",
+  "防水 (本体)": "Waterproof (body)",
+  "非防水": "Not waterproof",
+  "バッテリー (5.7K/30)": "Battery (5.7K/30)",
+  "約85分 (5.6K/30)": "About 85 min (5.6K/30)",
+  "約60分 (4K/30)": "About 60 min (4K/30)",
+  "交換可能": "Replaceable",
+  "固定": "Fixed",
+  "価格帯 (目安)": "Price range (approx.)",
+  "7-8万円": "70,000-80,000 yen",
+  "5-6万円": "50,000-60,000 yen",
+  "11-12万円": "110,000-120,000 yen",
+  "強み": "Strengths",
+  "総合性能, 8K動画, 機能性": "Overall performance, 8K video, features",
+  "軽量, 価格, ブランド": "Lightweight, price, brand",
+  "静止画質 (特に暗所)": "Photo quality (especially in the dark)",
+  "コスパ, バランス": "Value for money, balance",
+  "✅ X4を選ぶべき人: 最高画質の360度動画、アクション撮影、多機能性を求める人。最新技術が好きで、熱問題やデータ管理の手間を許容できる人。": {
+   "h": "✅ <strong>Who should choose the X4:</strong> People who want the best 360-degree video quality, action filming and versatility. People who like the latest tech and can accept heat issues and the hassle of data management."
+  },
+  "✅ GoPro MAX: 軽量性、シンプルな操作性、GoProエコシステムを重視する人。動画画質はX4/X3に劣る。": {
+   "h": "✅ <strong>GoPro MAX:</strong> For people who value light weight, simple operation and the GoPro ecosystem. Video quality is inferior to the X4/X3."
+  },
+  "✅ Ricoh THETA Z1: 静止画の画質（特に不動産撮影など）や暗所性能を最優先する人。動画性能や耐久性は他に劣る。": {
+   "h": "✅ <strong>Ricoh THETA Z1:</strong> For people who put photo quality (especially for real estate shoots and the like) and low-light performance first. Video performance and durability are weaker than the others."
+  },
+  "✅ Insta360 X3: 予算を抑えたい、またはX4ほどの高スペックは不要な入門・中級者。現在でも十分高性能でバランスが良い。": {
+   "h": "✅ <strong>Insta360 X3:</strong> For beginners and intermediate users who want to keep costs down or don't need specs as high as the X4. Still sufficiently capable and well balanced."
+  },
+  "13. 活用事例": "13. Use cases",
+  "✅ 旅Vlog (Tomo実践中！): 臨場感あふれる旅の記録、街歩き、アクティビティ撮影。後から見返すのが楽しい。": {
+   "h": "✅ <strong>Travel vlogs (Tomo does this!):</strong> Immersive travel records, city walks and activity footage. Fun to look back on later."
+  },
+  "✅ SNS投稿: 印象的なリフレーム動画、タイニープラネット写真、バレットタイム映像など。": {
+   "h": "✅ <strong>Social media posts:</strong> Striking reframed videos, tiny planet photos, Bullet Time footage and more."
+  },
+  "✅ 不動産・施設紹介: 没入感のあるバーチャルツアー作成。": {
+   "h": "✅ <strong>Real estate and venue showcases:</strong> Creating immersive virtual tours."
+  },
+  "✅ スポーツ・アクティビティ: ライディング視点、フォームチェック、トレーニング記録、試合分析。": {
+   "h": "✅ <strong>Sports and activities:</strong> Rider's-eye views, form checks, training records and match analysis."
+  },
+  "✅ 教育・業務記録: バーチャル工場見学、建設現場の工程記録、災害状況記録、ドキュメンタリー制作。": {
+   "h": "✅ <strong>Education and work records:</strong> Virtual factory tours, construction site progress records, disaster documentation and documentary production."
+  },
+  "14. よくある質問とトラブルシューティング": "14. FAQ and troubleshooting",
+  "Q: 8K撮影におすすめのmicroSDカードは？": "Q: What microSD card do you recommend for 8K filming?",
+  "A: UHS-I V30、容量256GB以上の信頼できるブランド（SanDisk Extreme/Extreme Pro, Lexar Professional, Samsung EVO Plus/PRO Plusなど）を推奨します。書き込み速度が安定していることが重要です。": "A: I recommend UHS-I V30 cards of 256GB or more from reliable brands (SanDisk Extreme/Extreme Pro, Lexar Professional, Samsung EVO Plus/PRO Plus, etc.). Stable write speed is what matters.",
+  "Q: 水中撮影でレンズが曇る場合の対策は？": "Q: What can I do if the lenses fog up when filming underwater?",
+  "A: ①潜水ケースを使う（内部に乾燥剤を入れるとより効果的） ②レンズガードを外す（自己責任、傷のリスク大） ③カメラを水に入れる前に水温に慣らす ④市販のレンズ用曇り止めを塗布する（コーティングに影響ないか要確認）。": "A: (1) Use a dive case (adding desiccant inside makes it more effective). (2) Remove the lens guards (at your own risk; high risk of scratches). (3) Let the camera adjust to the water temperature before putting it in the water. (4) Apply a commercial anti-fog product for lenses (check that it doesn't affect the coating).",
+  "Q: 熱停止を防ぐには？ (第1部も参照)": "Q: How can I prevent heat shutdowns? (See also Part 1)",
+  "A: 最も効果的なのは解像度/フレームレートを下げること。8K→5.7Kにするだけでもかなり改善します。他には、こまめに撮影を停止する、直射日光を避ける、風通しの良い場所に設置する、外部ファンで冷却する、外部電源使用時はバッテリーを外す（自己責任）、ファームウェアを最新にする、などがあります。": {
+   "h": "A: The most effective step is to <strong>lower the resolution/frame rate</strong>. Just going from 8K to 5.7K helps a lot. Others include stopping recording frequently, avoiding direct sunlight, placing it somewhere well ventilated, cooling it with an external fan, removing the battery when using external power (at your own risk), and keeping the firmware up to date."
+  },
+  "Q: 編集におすすめのPCスペックは？": "Q: What PC specs do you recommend for editing?",
+  "A: 8K 360度編集は非常に高負荷です。最低でも CPU: Intel Core i7 (第10世代以降) / AMD Ryzen 7 (3000シリーズ以降), RAM: 16GB (32GB以上推奨), GPU: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6700 XT以上, ストレージ: 高速NVMe SSD (OS/アプリ用 + 作業用)。快適な編集にはより高性能なPCが必要です。": {
+   "h": "A: <strong>8K 360-degree editing is extremely demanding.</strong> At minimum: CPU: Intel Core i7 (10th gen or later) / AMD Ryzen 7 (3000 series or later), RAM: 16GB (<strong>32GB or more recommended</strong>), GPU: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6700 XT or better, storage: fast NVMe SSD (for OS/apps + working files). Comfortable editing requires a more powerful PC."
+  },
+  "Q: スマホだけで編集できる？ (第1部も参照)": "Q: Can I edit with just a smartphone? (See also Part 1)",
+  "A: はい、Insta360アプリで可能です。リフレームや簡単な編集、SNS投稿用動画作成なら十分こなせます。ただし、8K素材の編集や長時間のプロジェクトには高性能なスマートフォンが必要です（目安: iPhone 13 Pro以降、Snapdragon 8 Gen 1 / Dimensity 9000以降搭載のAndroid機）。それでもPC版に比べると動作が重くなったり、機能制限があったりします。": {
+   "h": "A: Yes, with the Insta360 app. It handles reframing, simple editing and making videos for social media just fine. However, <strong>editing 8K footage or long projects requires a high-performance smartphone</strong> (as a guide: iPhone 13 Pro or later, or Android devices with Snapdragon 8 Gen 1 / Dimensity 9000 or later). Even then, it can be slower or more limited in features than the PC version."
+  },
+  "15. 将来性とまとめ (第1部の総評も踏まえて)": "15. Future potential and summary (building on the Part 1 overview)",
+  "Insta360は定期的なファームウェアアップデートで機能改善やバグ修正、時には新機能追加を行うため、X4も今後さらに使いやすく、高性能になる可能性があります。新しいAI編集機能やアクセサリーの登場も期待できます。": "Insta360 regularly releases firmware updates with feature improvements, bug fixes and sometimes new features, so the X4 may become even easier to use and more capable going forward. New AI editing features and accessories can also be expected.",
+  "総合評価: Insta360 X4は、2024年現在、コンシューマー向け360度カメラとして間違いなく最高峰の性能と機能を持つ一台です。圧倒的な8K画質、強力かつ自然な手ブレ補正、大幅に改善されたバッテリー持続時間（特定条件下）、交換可能なレンズガード、そして強力なAI編集サポートは大きな魅力です。特にアウトドアやアクティビティの記録、旅行Vlog、クリエイティブな映像表現において、その真価を発揮します。": {
+   "h": "<strong>Overall rating:</strong><br> As of 2024, the <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> is <strong>without doubt the top-performing, most feature-rich</strong> consumer 360-degree camera. Its overwhelming 8K image quality, powerful yet natural stabilization, greatly improved battery life (under certain conditions), replaceable lens guards and strong AI editing support are big draws. It truly shines for recording outdoor activities, travel vlogs and creative video work."
+  },
+  "しかし、第1部のレビューでも触れた通り、高負荷時の熱問題、依然として課題の残る低照度性能、8Kデータ処理の負荷（ファイルサイズ、編集）、X3からの価格上昇とサイズ/重量増は無視できないデメリットです。これらの点を十分に理解し、自身の撮影スタイル、用途、予算、そして許容できる手間と照らし合わせる必要があります。": {
+   "h": "However, as mentioned in the Part 1 review, <strong>heat issues under heavy load, low-light performance that remains a challenge, the burden of handling 8K data (file size, editing), and the higher price and larger size/weight compared with the X3 are disadvantages that can't be ignored</strong>. You need to fully understand these points and weigh them against your own filming style, uses, budget and how much hassle you can accept."
+  },
+  "最終的な推薦: 最高の360度映像を追求したいクリエイター、アクティブな趣味を持ち「撮り逃しなく」記録したいユーザー、最新技術を体験したいガジェット好きには、Insta360 X4は強くおすすめできます。その多機能性と表現力は、価格に見合う、あるいはそれ以上の価値を提供してくれる可能性が高いです。": {
+   "h": "<strong>Final recommendation:</strong><br> For creators who want the best 360-degree footage, users with active hobbies who want to record without missing a shot, and gadget lovers who want to experience the latest tech, the <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> is <strong>highly recommended</strong>. Its versatility and expressive power are likely to offer value worth the price, or even more."
+  },
+  "一方で、初めて360度カメラを使う方、主な用途が夜間や室内の方、予算を最優先する方、編集の手間を極力減らしたい方は、依然としてInsta360 X3も非常に有力な選択肢です。あるいは、用途によってはGoPro MAXやTHETAなども検討の価値があります。": {
+   "h": "On the other hand, for first-time 360-degree camera users, people who mainly film at night or indoors, those who put budget first, and those who want to minimize editing effort, the <strong>Insta360 X3 is still a very strong option</strong>. Depending on your needs, the GoPro MAX or THETA may also be worth considering."
+  },
+  "Insta360 X4は、いくつかの注意点やトレードオフはあるものの、それを補って余りある「体験を記録し、共有する」ための強力なツールです。このカメラで、あなただけの特別な視点と物語を記録してみてはいかがでしょうか。": {
+   "h": "The <a href=\"https://rpx.a8.net/svt/ejp?a8mat=2NE1HP+9715R6+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00u6874.2bo11c89.g00u6874.2bo1285d%2Fa16021852584_2NE1HP_9715R6_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Finsta360-shop2%252Finsta360-x4%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Finsta360-shop2%252Fi%252F10000445%252F%26rafcid%3Dwsc_i_is_33f72da33714639c415e592c9633ecd7\" target=\"_blank\" class=\"affiliate-link\" rel=\"nofollow noopener sponsored\">Insta360 X4</a> has some cautions and trade-offs, but it's a powerful tool for <strong>\"recording and sharing experiences\"</strong> that more than makes up for them. Why not record your own special perspective and story with this camera?"
+  },
+  "Insta360 X4で、あなたの旅や日常をもっとクリエイティブに！お得なセットやアクセサリーもチェック！": {
+   "h": "Make your travels and everyday life more creative with the Insta360 X4!<br>Check out great-value bundles and accessories too!"
+  },
+  "Insta360 X4 を楽天でチェック": "Check out the Insta360 X4 on Rakuten",
+  "360度カメラ": "360-degree camera",
+  "アクションカメラ": "Action camera",
+  "レビュー": "Review",
+  "使い方": "How to use",
+  "アクセサリー": "Accessories",
+  "注意点": "Cautions",
+  "前の記事タイトル（仮）": "Previous article title (placeholder)",
+  "次の記事タイトル（仮）": "Next article title (placeholder)"
+ }
+}

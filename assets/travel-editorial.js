@@ -57,7 +57,7 @@
   let topic = 'all', legacy = false, limit = 12;
   function render() {
     const words = normalize(query.value).split(' ').filter(Boolean);
-    const matches = records.filter(row => (country.value === 'all' || country.value === row.country) && (topic === 'all' || row.topics.includes(topic)) && (!legacy || (row.series === 'legacy' && row.country === 'フィリピン')) && words.every(word => row.text.includes(word)));
+    const matches = records.filter(row => (country.value === 'all' || country.value === row.country) && (topic === 'all' || row.topics.includes(topic)) && (!legacy || (row.series === 'legacy' && row.country === 'フィリピン')) && words.every(word => row.text.includes(word) || normalize(row.element.textContent).includes(word)));
     const visible = new Set(matches.slice(0, limit).map(row => row.element));
     cards.forEach(card => { card.hidden = !visible.has(card); });
     topicButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filterTopic === topic)));

@@ -92,6 +92,7 @@ def shell(title, description, content, graph, image):
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JKY9ZSJK82"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-JKY9ZSJK82');</script>
 <script type="application/ld+json" id="site-structured-data">{payload}</script>
+<script src="/assets/i18n.js?v=20261211"></script>
 </head><body class="video-page">
 <a class="video-skip" href="#video-main">本文へ移動</a>
 <div id="site-header"></div>
