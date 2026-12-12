@@ -15,6 +15,17 @@
 - 画像サイズを実測してwidth/heightを設定。存在しないCSS参照・仮画像を除去。アフィリエイトリンクにsponsoredを設定。
 - 埋め込まれた23本のYouTube動画の公開日・再生時間・タイトルを公開ページで確認し、`scripts/video_metadata.json`に記録。
 
+## 2026-12-12の変更（ブログの再設計）
+
+- 初期21記事を共通の記事テンプレートへ移し、全87記事・14シリーズで構造化データ・パンくず・前後リンク・関連記事をそろえた。初期記事の公開日（2025年）は変えていない。
+- `BlogPosting` に `contentLocation`（旅先）、`keywords`、`timeRequired`（読了目安）を追加。書き手は全ページ共通の `Person`（`/#author`）として出力する。
+- ブログトップの「このブログについて」を `FAQPage` として出力（本文に見えるQ&Aと同じ内容）。シリーズ一覧には `about`（国）を追加。
+- 一覧カードの見出しは `h3`。`build_seo.py` と `verify_seo.py` は `h2`/`h3` の両方を `ItemList` と照合する。
+- `llms.txt` に書き手・記事の作り方・写真・広告の方針と、シリーズごとの回数・動画公開期間・動画の合計時間を追加。`llms-full.txt` は全87記事（要約と旅のメモを含む）。
+- `build_seo.py` は `portfolio/`（別サイト・別サイトマップ）、`.portfolio-src/` などの隠しフォルダ、`artifacts/`、`dist/` のHTMLを対象にしない。clone外や `artifacts/` 内のworktreeでも同じ判定になるよう、相対パスで判定する。
+- `audit_seo.resolve_file` が `data:` 画像（`ktv/lex.html`）を受けてもLinux上で止まらないように修正。
+- `build_video_discovery.py` は新テンプレートの記事に案内リンクを差し込まない。動画一覧（23本）の内容とリンク先 `#article-video` は従来どおり。
+
 ## ページを更新したとき
 
 Python 3とPillowを使います。Pillowは既存画像の寸法取得だけに使用し、画像は編集しません。

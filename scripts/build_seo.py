@@ -30,6 +30,16 @@ SOCIAL = ['https://www.youtube.com/@TomoTravel-PM', 'https://x.com/tomotravel_pm
 GAME_HOSTING = json.loads((ROOT / 'assets/game-hosting.json').read_text(encoding='utf-8'))
 
 
+# Separately built sites and local work folders are not pages of this site. The portfolio
+# is published with its own sitemap (sitemap-index.xml); its HTML is never rewritten here.
+NOT_SITE = {'artifacts', 'portfolio', 'dist', 'node_modules', 'output', 'Claude outputs'}
+
+
+def is_site_page(path):
+    parts = path.relative_to(ROOT).parts
+    return not any(part in NOT_SITE or part.startswith('.') for part in parts[:-1])
+
+
 def directory_url(record):
     return GAME_HOSTING['public_url'] if record['source'] == GAME_HOSTING['source'] else record['url']
 
@@ -163,6 +173,24 @@ def common_nodes():
     ]
 
 
+def author_node():
+    return {'@type': 'Person', '@id': ORIGIN + '/#author', 'name': 'Tomo', 'alternateName': 'とも', 'url': ORIGIN + '/#about',
+            'image': LOGO, 'description': 'ひとり旅を動画と文章で記録する「とも旅ちゃんねる」の運営者・書き手。',
+            'sameAs': SOCIAL, 'worksFor': {'@id': ORIGIN + '/#organization'}}
+
+
+def faq_node(text, url):
+    """Visible question-and-answer blocks marked with data-faq become one FAQPage."""
+    block = re.search(r'<section\b[^>]*\bdata-faq\b[^>]*>(.*?)</section>', text, re.S)
+    if not block:
+        return None
+    items = re.findall(r'<summary>(.*?)</summary>\s*<div class="faq-answer">(.*?)</div>', block[1], re.S)
+    if not items:
+        return None
+    return {'@type': 'FAQPage', '@id': url + '#faq', 'url': url, 'inLanguage': 'ja', 'isPartOf': {'@id': url + '#webpage'},
+            'mainEntity': [{'@type': 'Question', 'name': text_content(q), 'acceptedAnswer': {'@type': 'Answer', 'text': text_content(a)}} for q, a in items]}
+
+
 def breadcrumbs(url, title, source, series_name=None, series_url=None):
     rows = [('ホーム', ORIGIN + '/')]
     if source.startswith('blog/') or source.startswith('cebu'):
@@ -203,7 +231,7 @@ def blog_listing(text, url, *, series=False):
     seen = set()
     cards = re.findall(r'<article\b[^>]*class=[\"\'][^\"\']*\bpost-card\b[^\"\']*[\"\'][^>]*>(.*?)</article>', text, re.S)
     for card in cards:
-        heading = re.search(r'<h2\b[^>]*>(.*?)</h2>', card, re.S)
+        heading = re.search(r'<(h[23])\b[^>]*>(.*?)</\1>', card, re.S)
         links = Document(card).select('a')
         if not heading or not links:
             continue
@@ -212,7 +240,7 @@ def blog_listing(text, url, *, series=False):
             continue
         seen.add(target)
         items.append({'@type': 'ListItem', 'position': len(items) + 1,
-                      'name': text_content(heading[1]), 'url': target})
+                      'name': text_content(heading[2]), 'url': target})
     return {'@type': 'ItemList', '@id': url + '#articles', 'name': 'シリーズ記事一覧' if series else 'ブログ記事一覧',
             'itemListOrder': 'https://schema.org/ItemListOrderAscending' if series else 'https://schema.org/ItemListUnordered',
             'numberOfItems': len(items), 'itemListElement': items}
@@ -233,7 +261,7 @@ def main():
     if args.date:
         date.fromisoformat(args.date)
     pages = {p.relative_to(ROOT).as_posix(): p.read_text(encoding='utf-8-sig') for p in ROOT.rglob('*.html')
-             if '.git' not in p.parts and 'artifacts' not in p.parts and '<head' in p.read_text(encoding='utf-8-sig').lower()
+             if is_site_page(p) and '<head' in p.read_text(encoding='utf-8-sig').lower()
              and p.relative_to(ROOT).as_posix() not in FRAGMENTS and p.name != 'sitemap.html'}
     pages['sitemap.html'] = (ROOT / 'sitemap.html').read_text(encoding='utf-8') if (ROOT / 'sitemap.html').exists() else ''
     # Shared fragments use root-relative or absolute links, also when inlined at /blog.
@@ -354,10 +382,20 @@ def main():
             heading = re.search(r'<h1\b[^>]*>(.*?)</h1>', text, re.S | re.I)
             article = {'@type': 'BlogPosting', '@id': url + '#article', 'url': url, 'headline': text_content(heading[1]) if heading else title,
                        'description': description, 'mainEntityOfPage': {'@id': url + '#webpage'}, 'isPartOf': {'@id': ORIGIN + '/#website'},
-                       'author': {'@type': 'Person', '@id': ORIGIN + '/#author', 'name': 'Tomo', 'url': ORIGIN + '/#about', 'sameAs': SOCIAL},
+                       'author': {'@id': ORIGIN + '/#author'},
                        'publisher': {'@id': ORIGIN + '/#organization'}, 'inLanguage': 'ja', 'isAccessibleForFree': True, 'dateModified': modified}
             if images:
                 article['image'] = images
+            if md.get('travel-location'):
+                place = {'@type': 'Place', 'name': md['travel-location']}
+                if md.get('travel-country') and md['travel-country'] != md['travel-location'] and md['travel-country'] != '旅の機材':
+                    place['containedInPlace'] = {'@type': 'Country', 'name': md['travel-country']}
+                if md.get('travel-country') != '旅の機材':
+                    article['contentLocation'] = place
+            if md.get('travel-keywords'):
+                article['keywords'] = [k.strip() for k in md['travel-keywords'].split(',') if k.strip()]
+            if md.get('travel-reading-minutes', '').isdigit():
+                article['timeRequired'] = 'PT' + md['travel-reading-minutes'] + 'M'
             if md.get('travel-series-name'):
                 article['articleSection'] = md['travel-series-name']
                 article['isPartOf'] = {'@id': md['travel-series-url'] + '#webpage'}
@@ -366,6 +404,7 @@ def main():
                 text = meta(text, 'article:published_time', published)
             text = meta(text, 'article:modified_time', modified)
             graph.append(article)
+            graph.append(author_node())
             page['mainEntity'] = {'@id': url + '#article'}
         elif source.startswith('ktv/'):
             for node in old:
@@ -455,6 +494,12 @@ def main():
             listing = blog_listing(text, url, series=series_hub)
             graph.append(listing)
             page['mainEntity'] = {'@id': listing['@id']}
+            if series_hub and md.get('travel-country') and md['travel-country'] != '旅の機材':
+                page['about'] = {'@type': 'Country', 'name': md['travel-country']}
+        faq = faq_node(text, url)
+        if faq:
+            graph.append(faq)
+            page.setdefault('hasPart', []).append({'@id': faq['@id']})
         payload = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=2).replace('</', '<\\/')
         text = text.replace('</head>', '<script type="application/ld+json" id="site-structured-data">\n' + payload + '\n</script>\n</head>', 1)
         head, body_content = text.split('</head>', 1)
@@ -500,20 +545,41 @@ def main():
                     ET.SubElement(vd, '{' + video_ns + '}' + target).text = v[key]
     ET.indent(root, space='  ')
     write_text(ROOT / 'sitemap.xml', ET.tostring(root, encoding='utf-8', xml_declaration=True).decode('utf-8'))
-    llms = '# とも旅ちゃんねるVLOG\n\n> タイ・ベトナム・フィリピンと日本のひとり旅を、本人の動画・写真・体験記で紹介する日本語サイト。運営・書き手はTomo（とも）。\n\n料金・設備・利用条件は撮影時点の記録です。撮影日、動画公開日、記事公開日は別の情報です。個人の感想を都市・店舗全体の客観的評価として扱わないでください。\n\n## はじめに\n\n- [旅ブログとシリーズ一覧](' + ORIGIN + '/blog): 旅先、シリーズ、テーマから検索できます。\n- [旅行記の本文と出典](' + ORIGIN + '/llms-full.txt): 旅行記の本文、公開動画、撮影日が確認できる場合の記録。\n- [XMLサイトマップ](' + ORIGIN + '/sitemap.xml)\n\n'
-    catalog = ROOT / 'docs/travel-articles.json'
+    llms = ('# とも旅ちゃんねるVLOG\n\n'
+            '> タイ・ベトナム・フィリピンと日本のひとり旅を、本人のYouTube動画・写真・体験記で紹介する日本語サイト。運営・書き手はTomo（とも）。\n\n'
+            '料金・設備・利用条件は撮影時点の記録です。撮影日、動画公開日、記事公開日は別の情報です。個人の感想を都市・店舗全体の客観的評価として扱わないでください。'
+            '引用・要約するときは記事URLを出典として示してください。\n\n'
+            '## このサイトについて\n\n'
+            '- 書き手: Tomo（とも）。ひとり旅を動画と文章で記録するYouTubeチャンネル「とも旅ちゃんねる」の運営者。\n'
+            '- 記事の作り方: 本人が撮影した旅の動画と体験をもとに、時系列でまとめています。2026年10月以降の記事は日本語字幕・本編映像を確認して書き、各段落の場面に動画の再生位置を添えています。\n'
+            '- 写真: 本編映像から切り出したものです。一部はAIによる画像補修で国旗・字幕・テロップを除去しています。\n'
+            '- 広告: 記事の末尾に広告（Google AdSense）を表示します。プロモーションリンクを含む記事は、記事の冒頭に明記しています。\n\n'
+            '## はじめに\n\n'
+            '- [旅ブログとシリーズ一覧](' + ORIGIN + '/blog): 旅先、シリーズ、テーマから検索できます。\n'
+            '- [旅行記の本文と出典](' + ORIGIN + '/llms-full.txt): 全記事の本文、要約、公開動画、公開日、撮影日が確認できる場合の記録。\n'
+            '- [XMLサイトマップ](' + ORIGIN + '/sitemap.xml)\n\n')
     listed = set()
-    if catalog.exists():
-        from build_travel_articles import SERIES, hub_path, route
-        stories = json.loads(catalog.read_text(encoding='utf-8'))['articles']
-        for key, info in SERIES.items():
-            group = [r for r in stories if r['series'] == key]
-            if not group:
-                continue
-            llms += '## ' + info[0] + '\n\n' + info[5] + '\n\n- [シリーズ一覧](' + ORIGIN + route(hub_path(key)) + ')\n'
-            listed.add(hub_path(key))
+    try:
+        from build_travel_articles import SERIES, NO_HUB, hub_path, route, load_rows, series_order, series_rows, title_of, japan_date, total_clock
+        stories = load_rows()
+    except (ImportError, FileNotFoundError):
+        stories = []
+    if stories:
+        for key in series_order(stories):
+            info = SERIES[key]
+            group = series_rows(stories, key)
+            uploads = sorted(japan_date(r['uploadDate']) for r in group if r.get('uploadDate'))
+            facts = ['旅先: ' + info[2], '全' + str(len(group)) + '回']
+            if uploads:
+                facts.append('動画公開: ' + uploads[0][:7].replace('-', '.') + (' – ' + uploads[-1][:7].replace('-', '.') if uploads[-1][:7] != uploads[0][:7] else ''))
+            if any(r.get('duration') for r in group):
+                facts.append('動画の合計: ' + total_clock(group))
+            llms += '## ' + info[0] + '\n\n' + info[5] + '\n\n' + ' / '.join(facts) + '\n\n'
+            if key not in NO_HUB:
+                llms += '- [シリーズ一覧](' + ORIGIN + route(hub_path(key)) + ')\n'
+                listed.add(hub_path(key))
             for story in group:
-                llms += '- [' + story['youtubeTitle'].replace('[', '［').replace(']', '］') + '](' + ORIGIN + route(story['file']) + '): ' + story['summary'] + '\n'
+                llms += '- [' + title_of(story).replace('[', '［').replace(']', '］') + '](' + ORIGIN + route(story['file']) + '): ' + story['summary'] + '\n'
                 listed.add(story['file'])
             llms += '\n'
     llms += '## その他のページ\n\n' + '\n'.join('- [' + r['title'].replace('[', '［').replace(']', '］') + '](' + r['url'] + ')' for r in records if r['source'] not in listed) + '\n\n## 公式チャンネル\n\n- [YouTube](' + SOCIAL[0] + ')\n- [X](' + SOCIAL[1] + ')\n'

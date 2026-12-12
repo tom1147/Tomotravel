@@ -40,10 +40,16 @@ def resolve_file(url):
         path = '/VideoInstructionEditor.html'
     elif path == '/tomogame_v1.0' or path.startswith('/tomogame_v1.0/'):
         path = '/TomoGame_V1.0' + path[len('/tomogame_v1.0'):]
+    if urlsplit(url).scheme == 'data':
+        return None
     p = ROOT / path.lstrip('/')
     for candidate in [p, Path(str(p).rstrip('/') + '.html'), p / 'index.html']:
-        if candidate.is_file():
-            return candidate
+        try:
+            if candidate.is_file():
+                return candidate
+        except OSError:
+            # Inline data images and other over-long names are never site files.
+            return None
     return None
 
 

@@ -2,9 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://tomotravel-pm.com/blog</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/takanawa-01/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-07/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/kanazawa-01/scene-01.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-01/scene-01.webp</image:loc>
@@ -17,15 +38,6 @@
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-04/scene-01.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-01/scene-01.webp</image:loc>
@@ -53,9 +65,6 @@
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-09/scene-01.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-02/scene-02.webp</image:loc>
@@ -88,6 +97,27 @@
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-11/scene-01.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-01/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-03/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-04/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-05/scene-03.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-06/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-07/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-01/scene-01.webp</image:loc>
     </image:image>
     <image:image>
@@ -115,27 +145,6 @@
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-09/scene-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-01/scene-02.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-02/scene-02.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-03/scene-01.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-04/scene-02.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-05/scene-03.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-06/scene-02.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/cebu4-07/scene-02.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh1/chidori-coffee.webp</image:loc>
     </image:image>
     <image:image>
@@ -154,6 +163,48 @@
       <image:loc>https://tomotravel-pm.com/images/hochiminh6/airport-departure.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd1/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd2/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd3/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd6/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-01/scene-01.webp</image:loc>
     </image:image>
     <image:image>
@@ -161,9 +212,6 @@
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-03/scene-03.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-01.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-05/scene-03.webp</image:loc>
@@ -199,73 +247,88 @@
       <image:loc>https://tomotravel-pm.com/images/travel/manila-07/scene-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/kanazawa-01/scene-01.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st1/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-01.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/cebu2nd1</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd2.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd3.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd4.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd5.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd6.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd7.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-06.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd8.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-07.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd9.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-08.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd/cebu2nd10.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-09.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/V8Q69llrJcY/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行初日】セブパシフィックでセブ島へ！東横インセブってどうなの？</video:title>
-      <video:description>セブ島旅行初日の体験談。セブパシフィック航空でのフライト、空港でのタクシー待ち、東横インセブのレビュー。</video:description>
+      <video:description>往復29,400円の直行便で、2泊4日のセブ島へ。シヌログ期間の空港でタクシーを1時間半待ち、東横インセブの客室をチェック。隣のJモールを歩き、ネオトーキョーのラーメンを食べてから、初日の夜へ向かいます。</video:description>
       <video:player_loc>https://www.youtube.com/embed/V8Q69llrJcY</video:player_loc>
       <video:publication_date>2025-02-21T22:00:17-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/cebu2nd2</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd2/21.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd2/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd2/22.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd2/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd2/23.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd2/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd2/24.png</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd2/photo-04.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/z5APVNRi0FQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行初日夜前編】セブ島JTVってどんな感じ？夜遊びのリアル</video:title>
-      <video:description>セブ島のJTVを実際に体験!B-pinkとClub Kの雰囲気や料金、スタッフとのコミュニケーションについて詳しくレポート。</video:description>
+      <video:description>セブ島のJTVを実際に体験!B-pinkとClub Kの雰囲気や料金、スタッフとのコミュニケーションについて詳しくレポート。セブ島夜遊びを楽しむコツと注意点も合わせてご紹介します。</video:description>
       <video:player_loc>https://www.youtube.com/embed/z5APVNRi0FQ</video:player_loc>
       <video:publication_date>2025-03-01T17:30:28-08:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/hero-night.webp</image:loc>
     </image:image>
@@ -348,512 +411,512 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/lp-service</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/privacy-policy</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/traveltest</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videoinstructioneditor</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st1</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st1/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st1/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st1/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st1/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st1/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st1/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st1/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st1/photo-04.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/hDhjySf4SSI/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行1日目前半】フィリピン・セブ島３泊４日！ビビリな男の海外一人旅！【前途多難】</video:title>
-      <video:description>セブ島への3泊4日一人旅の初日をレポート！成田空港からマニラ経由でセブ島へ。お金のトラブルやホテルでの思わぬハプニングなど、ビビりな男の海外一人旅の様子をお届け！</video:description>
+      <video:description>セブ島への3泊4日一人旅の初日をレポート！成田空港からマニラ経由でセブ島へ。お金のトラブルやホテルでの思わぬハプニング、ゴキブリとの遭遇など、ビビりな男の海外一人旅の失敗と教訓をお届け！</video:description>
       <video:player_loc>https://www.youtube.com/embed/hDhjySf4SSI</video:player_loc>
       <video:publication_date>2024-08-03T03:20:25-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st2</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st2/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st2/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st2/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st2/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st2/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/pEIZNHzBEq4/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行1日目後半】治安が悪い？マンゴーストリートの夜を散策。ジョリビー、バー、JTV巡り！英語が話せなくても楽しめるか！？【フィリピン一人旅】</video:title>
-      <video:description>セブ島の夜を満喫！マンゴーストリートでジョリビーを堪能し、PHILLYやJTVを体験。英語が苦手でも楽しめる夜遊びのリアルレポート。</video:description>
+      <video:description>セブ島の夜を満喫！マンゴーストリートでジョリビーを堪能し、PHILLYやJTVを体験。英語が苦手でも楽しめる夜遊びのリアルレポート。注意点やハプニングも赤裸々に公開。</video:description>
       <video:player_loc>https://www.youtube.com/embed/pEIZNHzBEq4</video:player_loc>
       <video:publication_date>2024-08-12T00:06:58-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st3</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/6.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-06.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st3/7.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-07.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/khZIpS93W10/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行2日目前半】衝撃のセブ島偽物市！？パチ物パークモールを散策した後は神様に懺悔しにサントニーニョ教会に行くしかない！？ついでにセブ島スーパーの物価はこんなもん！【フィリピン一人旅】</video:title>
-      <video:description>セブ島2日目の冒険！パークモールの偽ブランド天国からサントニーニョ教会まで、ローカル感あふれるセブを探索。</video:description>
+      <video:description>セブ島2日目の冒険！パークモールの偽ブランド天国からサントニーニョ教会まで、ローカル感あふれるセブを探索。コロン・ストリートや138モールでの買い物体験、現地スーパーでの物価調査も公開！</video:description>
       <video:player_loc>https://www.youtube.com/embed/khZIpS93W10</video:player_loc>
       <video:publication_date>2024-08-26T01:00:23-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st4</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/6.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-06.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/7.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-07.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/8.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-08.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st4/9.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-09.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/qI4ls-2Bg68/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行2日目中編】デートに最適！！憧れのルーフトップバーで美女とのデートが楽しすぎたｗｗ【フィリピン一人旅】</video:title>
-      <video:description>セブ島2日目中編！ルーフトップバーでの美女とのデート体験を完全公開。セブITパークの高層ビルから見る絶景、ネオトーキョーでの日本食体験など。</video:description>
+      <video:description>セブ島2日目中編！ルーフトップバーでの美女とのデート体験を完全公開。セブITパークの高層ビルから見る絶景、ネオトーキョーでの日本食、現地タクシー事情まで、ロマンチックな夜の冒険をリアルレポート！</video:description>
       <video:player_loc>https://www.youtube.com/embed/qI4ls-2Bg68</video:player_loc>
       <video:publication_date>2024-09-04T04:53:19-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st5</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/6.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-06.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/7.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-07.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st5/8.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-08.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Ositw2CX8PI/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行2日目後半～3日目前半】偶然？運命！？初めて行ったJTVが楽しすぎたｗｗ【ノリでプール行ってみた】</video:title>
-      <video:description>セブ島一人旅レポート、今回は2日目の夜から3日目の昼過ぎまでの出来事をお届けします。深夜のJTV体験とノリで行ったローカルプールでのハプニング。</video:description>
+      <video:description>セブ島旅行2日目夜から3日目昼過ぎのリアル体験記！深夜のJTVでの驚きの出会い、ノリで行ったローカルプールでのハプニング満載な冒険をレポート。セブの夜と昼、両方の魅力をVLOG風にお届け！</video:description>
       <video:player_loc>https://www.youtube.com/embed/Ositw2CX8PI</video:player_loc>
       <video:publication_date>2024-09-13T19:00:11-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st6</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st6/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st6/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st6/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st6/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st6/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu1st6/6.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-06.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/BM2PLqTeT6w/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行3日目後半～帰国】やることないから激安マッサージ美女と行ってJTVで飲んだ【海外旅行でホテルはケチるな】</video:title>
-      <video:description>セブ島一人旅最終日の様子。激安マッサージデート、JTVでの出来事、悪夢の大渋滞、ホテルのリアルレビュー、そして帰国までの記録。</video:description>
+      <video:description>セブ島一人旅最終日レポ！3日目午後、激安マッサージデートからまさかの大渋滞、JTV、ホテルの正直レビュー、そして帰国までのドタバタ劇。偽物問題やホテル選びの教訓も。</video:description>
       <video:player_loc>https://www.youtube.com/embed/BM2PLqTeT6w</video:player_loc>
       <video:publication_date>2024-09-27T01:50:00-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu2nd3</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd3/blog1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd3/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd3/blog2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd3/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd3/blog3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd3/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd3/blog4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd3/photo-04.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/LNnFkivOQtE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>お酒と美女…酔っ払いすぎた男の夜遊びのリアル！【1日目夜後半】</video:title>
-      <video:description>シヌログ祭り期間中のセブ島ナイトライフを体験！セブ島人気JTV「Club Blue（クラブ ブルー）」でのRicaちゃんとの再会、酔っ払いすぎた夜の様子。</video:description>
+      <video:description>シヌログ祭り期間中のセブ島ナイトライフを体験！セブ島人気JTV「Club Blue（クラブ ブルー）」でのRicaちゃんとの再会、酔っ払いすぎた夜、Forest Spaでのマッサージまで。セブ島夜遊びのリアルな注意点も解説。</video:description>
       <video:player_loc>https://www.youtube.com/embed/LNnFkivOQtE</video:player_loc>
       <video:publication_date>2025-03-15T02:00:26-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu2nd4</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/6.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-06.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd4/7.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-07.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ofMvQYhii58/hqdefault.jpg</video:thumbnail_loc>
       <video:title>JTVで飲みすぎるとこうなる【2日目夜前編】</video:title>
-      <video:description>セブ島旅行2日目の夜遊び体験談。Neo Tokyoでのマッサージ、ルーフトップバーでの食事、Club Kでの飲みすぎエピソード。</video:description>
+      <video:description>セブ島旅行2日目の夜遊び体験談。Neo Tokyoでのマッサージ、ルーフトップバーでの食事、Club KでのAYAさんとの再会とテキーラ飲みすぎエピソード。セブの夜のリアルレポート。</video:description>
       <video:player_loc>https://www.youtube.com/embed/ofMvQYhii58</video:player_loc>
       <video:publication_date>2025-03-29T02:26:56-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu2nd5</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd5/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd5/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd5/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd5/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd5/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/D51AdCFznis/hqdefault.jpg</video:thumbnail_loc>
       <video:title>フィリピンのキャバクラでキレて帰る男【2日目夜後編】</video:title>
-      <video:description>セブ島旅行2日目の夜、JTVでのテキーラおねだりに耐えきれず激怒！一部始終と深夜のやけ食い日本食レポート。</video:description>
+      <video:description>セブ島一人旅2日目の夜、飲みすぎ＆JTVのおねだりに耐えきれずまさかのブチギレ！？Club Blueでの事件の顛末と深夜の日本食レビュー。セブの夜遊び失敗談。</video:description>
       <video:player_loc>https://www.youtube.com/embed/D51AdCFznis</video:player_loc>
       <video:publication_date>2025-04-12T02:00:16-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu2nd6</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd6/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd6/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd6/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd6/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd6/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd6/photo-03.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Q2WSkH83ULs/hqdefault.jpg</video:thumbnail_loc>
       <video:title>セブのマッサージは気持ちいい</video:title>
-      <video:description>セブ島旅行3日目、本編未公開の昼間の様子。リンガムマッサージ『Kalani Spa』体験、ローカルバスでの移動、ITパークでの散策など、まったりとしたセブの日常をお届けします。</video:description>
+      <video:description>セブ島旅行3日目の昼間の記録。噂のリンガムマッサージ『Kalani Spa』体験レポから、ローカルバス移動、ITパーク散策まで。観光だけじゃないセブの日常。動画未公開シーン。</video:description>
       <video:player_loc>https://www.youtube.com/embed/Q2WSkH83ULs</video:player_loc>
       <video:publication_date>2025-04-21T05:16:09-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu2nd7</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd7/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd7/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd7/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd7/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd7/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/oONFOnW9cY0/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【3日目夜前編】セブ最大級のJTV！Wingで美女と夜遊び！プロのライブに酔いしれる夜…！</video:title>
-      <video:description>セブ島旅行3日目の夜。JTV「Wing」での体験、美女ローズさんとの出会い、プロのライブショー、東横インセブのレビュー。</video:description>
+      <video:description>セブ島旅行3日目の夜。最大級JTV「Wing」での美女ローズさんとの出会い、プロのライブパフォーマンス体験、東横インセブのレビューまで詳細レポート。</video:description>
       <video:player_loc>https://www.youtube.com/embed/oONFOnW9cY0</video:player_loc>
       <video:publication_date>2025-04-26T02:01:11-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu2nd8</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd8/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd8/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd8/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd8/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu2nd8/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/dfEUSp-BXNM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島3日目後編】JTVで飲みまくったらぼったくりタクシー引いて飛行機でゲ×吐いた件</video:title>
-      <video:description>セブ島旅行3日目の夜、JTV「Club K」と「Club Blue」での夜遊び体験。美女メアリーさん、RICAさんとの出会い、飲み過ぎによるぼったくりタクシー被害、そして空港での大失態までを赤裸々に語ります。</video:description>
+      <video:description>セブ島旅行3日目の夜はJTVハシゴ酒！Club KとClub Blueで美女と乾杯し泥酔。ぼったくりタクシーの洗礼を受け、帰りの飛行機ではまさかの大失態…。</video:description>
       <video:player_loc>https://www.youtube.com/embed/dfEUSp-BXNM</video:player_loc>
       <video:publication_date>2025-05-03T02:01:02-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu3rd1</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd1/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd1/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd1/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd1/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd1/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd1/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd1/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd1/photo-04.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/jwd2WxvLPkg/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行】JTV美女と再会デート！ベイフロントホテルセブの紹介！！【初日】</video:title>
-      <video:description>セブ島旅行初日！JTVで出会った美女AYAちゃんと再会し、ベイフロントホテルキャピトルサイトの紹介から、マンゴーストリートでの食事、ITパークでのショッピングまでデートの様子をお届けします。</video:description>
+      <video:description>セブ島旅行『夢の島編』がついにスタート！初日はJTVで出会った美女AYAちゃんと感動の再会。ベイフロントホテルキャピトルサイトのルームツアーから、マンゴーストリート近くの『カーサヴェルデ』でのステーキディナーまで、デートの様子をTomo旅VLOGがお届けします。</video:description>
       <video:player_loc>https://www.youtube.com/embed/jwd2WxvLPkg</video:player_loc>
       <video:publication_date>2025-05-18T02:00:57-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu3rd2</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd2/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd2/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd2/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd2/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd2/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/NBb_lL0VOa4/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島】××確定！？フィリピン美女とのデートが…【海外ひとり旅】</video:title>
-      <video:description>セブ島旅行初日後半！AYAちゃんとITパークのアヤラモール・セントラルブロックで水着探し。マッサージ、ルーフトップバー、そして旅の持ち物紹介まで。</video:description>
+      <video:description>セブ島旅行『夢の島編』初日後半！AYAちゃんとITパークのアヤラモールで水着を選び、マッサージで癒され、ルーフトップバーで夜景を堪能。さらにTomoの海外旅行ガチ持ち物も大公開！Tomo旅VLOGがお届けします。</video:description>
       <video:player_loc>https://www.youtube.com/embed/NBb_lL0VOa4</video:player_loc>
       <video:publication_date>2025-05-25T02:00:29-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu3rd3</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd3/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd3/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd3/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd3/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd3/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/-1uny6EVRbM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【全部ダメ】海→プール→マッサージ→ラーメン…全部潰れた日【ひとり旅】</video:title>
-      <video:description>セブ島旅行2日目！元JTV嬢のAYAちゃんとのデートはトラブルだらけ！プール、マッサージ、ラーメン屋…次々と降りかかる災難。僕たちは無事にデートを終えられるのか！？</video:description>
+      <video:description>セブ島旅行で元JTV嬢のAYAちゃんとデート！しかし、プールに入れない、マッサージは満員、ラーメン屋は閉店とトラブル続出！果たしてこのデートの行方は…？</video:description>
       <video:player_loc>https://www.youtube.com/embed/-1uny6EVRbM</video:player_loc>
       <video:publication_date>2025-05-31T02:00:00-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu3rd4</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd4/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd4/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd4/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd4/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd4/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/jAzACOONKEE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【ひとり旅】フィリピン旅行で絶対に避けるべき時期とは？</video:title>
-      <video:description>トラブル続きのセブ島デート後編。日本食レストランでAYAちゃんが初寿司を体験！そして夜、JTVに向かうとまさかの全店休業…その衝撃の理由とは！？</video:description>
+      <video:description>フィリピン旅行でまさかの事態！選挙期間中はJTVやバーが全滅？お酒が飲めない禁酒令とは。セブ島旅行を計画中の方は必見のトラブル回避情報です。</video:description>
       <video:player_loc>https://www.youtube.com/embed/jAzACOONKEE</video:player_loc>
       <video:publication_date>2025-06-08T02:01:03-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu3rd5</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd5/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd5/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd5/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd5/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd5/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/9aDFQ46hqMM/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【フィリピン旅行】セブ島の穴場プール＆格安マッサージ 美女との恋の結末は？</video:title>
-      <video:description>セブ島旅行VLOG最終日！AYAちゃんと過ごす最後の一日。Cebu Westown Lagoonでのプールデート、格安マッサージ、そして空港での別れ。感動のフィナーレをご覧ください。</video:description>
+      <video:description>セブ島旅行最終日！リベンジのプールでAYAちゃんの水着姿を堪能し、格安マッサージで癒される。そして、ついに迎える別れの時。美女との恋の結末は？Tomo旅VLOG夢の島編、感動のフィナーレ！</video:description>
       <video:player_loc>https://www.youtube.com/embed/9aDFQ46hqMM</video:player_loc>
       <video:publication_date>2025-06-21T04:00:20-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu3rd6</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd6/1.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd6/2.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-02.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd6/3.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-03.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd6/4.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-04.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/cebu3rd6/5.jpg</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-05.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/eFv3Q2sQUpw/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【感動の別れ】マクタン空港で観光客がハマる“罠”とは【注意】</video:title>
-      <video:description>セブ島旅行VLOG最終回！AYAちゃんとの別れの後、ネオトーキョーで危険人物に遭遇！？そして空港で絶対食べてはいけないラーメンとは…？最後まで見逃せない情報満載！</video:description>
+      <video:description>セブ島旅行最終章！AYAちゃんとの感動の別れ…のはずが、その裏で危険な出来事が。空港での注意点や、JTVの裏話、そしてセブで絶対食べてはいけないラーメン情報まで。最後まで気を抜けないTomo旅VLOG！</video:description>
       <video:player_loc>https://www.youtube.com/embed/eFv3Q2sQUpw</video:player_loc>
       <video:publication_date>2025-06-28T02:30:18-07:00</video:publication_date>
     </video:video>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-01/scene-02.webp</image:loc>
     </image:image>
@@ -873,7 +936,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-02/scene-02.webp</image:loc>
     </image:image>
@@ -890,7 +953,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-03/scene-01.webp</image:loc>
     </image:image>
@@ -907,7 +970,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-04/scene-02.webp</image:loc>
     </image:image>
@@ -927,7 +990,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-05</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-05/scene-03.webp</image:loc>
     </image:image>
@@ -947,7 +1010,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-06</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-06/scene-02.webp</image:loc>
     </image:image>
@@ -964,7 +1027,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu4-07</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-07/scene-02.webp</image:loc>
     </image:image>
@@ -984,7 +1047,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hanoi-hochiminh-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-01/scene-01.webp</image:loc>
     </image:image>
@@ -1004,7 +1067,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hanoi-hochiminh-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-02/scene-02.webp</image:loc>
     </image:image>
@@ -1021,7 +1084,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hanoi-hochiminh-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-03/scene-02.webp</image:loc>
     </image:image>
@@ -1038,7 +1101,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hanoi-hochiminh-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-04/scene-01.webp</image:loc>
     </image:image>
@@ -1058,7 +1121,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh1/chidori-coffee.webp</image:loc>
     </image:image>
@@ -1080,7 +1143,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh1</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh1/chidori-coffee.webp</image:loc>
     </image:image>
@@ -1112,7 +1175,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-01/scene-01.webp</image:loc>
     </image:image>
@@ -1132,7 +1195,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-02/scene-01.webp</image:loc>
     </image:image>
@@ -1149,7 +1212,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-03/scene-03.webp</image:loc>
     </image:image>
@@ -1169,7 +1232,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-04/scene-02.webp</image:loc>
     </image:image>
@@ -1189,7 +1252,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-05</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-05/scene-02.webp</image:loc>
     </image:image>
@@ -1206,7 +1269,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-06</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-06/scene-03.webp</image:loc>
     </image:image>
@@ -1226,7 +1289,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-07</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-07/scene-03.webp</image:loc>
     </image:image>
@@ -1246,7 +1309,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-08</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-08/scene-02.webp</image:loc>
     </image:image>
@@ -1266,7 +1329,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2-09</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-09/scene-02.webp</image:loc>
     </image:image>
@@ -1286,7 +1349,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh2</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh2/bui-vien-night.webp</image:loc>
     </image:image>
@@ -1309,7 +1372,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh3</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh3/concept-games.webp</image:loc>
     </image:image>
@@ -1332,7 +1395,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh4</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh4/grandmalu-room.webp</image:loc>
     </image:image>
@@ -1355,7 +1418,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh5</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh5/takumi-conversation.webp</image:loc>
     </image:image>
@@ -1378,7 +1441,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/hochiminh6</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh6/airport-departure.webp</image:loc>
     </image:image>
@@ -1404,11 +1467,20 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/insta360x4</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-11/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-09/scene-02.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/kanazawa-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/kanazawa-01/scene-01.webp</image:loc>
     </image:image>
@@ -1428,7 +1500,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-01/scene-02.webp</image:loc>
     </image:image>
@@ -1448,7 +1520,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-02/scene-01.webp</image:loc>
     </image:image>
@@ -1468,7 +1540,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-03/scene-02.webp</image:loc>
     </image:image>
@@ -1488,7 +1560,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-04/scene-03.webp</image:loc>
     </image:image>
@@ -1508,7 +1580,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-05</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-05/scene-03.webp</image:loc>
     </image:image>
@@ -1528,7 +1600,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-06</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-06/scene-03.webp</image:loc>
     </image:image>
@@ -1548,7 +1620,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-07</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-07/scene-02.webp</image:loc>
     </image:image>
@@ -1568,7 +1640,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
     </image:image>
@@ -1588,7 +1660,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-02/scene-02.webp</image:loc>
     </image:image>
@@ -1608,7 +1680,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-03/scene-02.webp</image:loc>
     </image:image>
@@ -1628,7 +1700,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-04/scene-02.webp</image:loc>
     </image:image>
@@ -1645,7 +1717,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-05</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-05/scene-02.webp</image:loc>
     </image:image>
@@ -1665,7 +1737,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-06</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-06/scene-03.webp</image:loc>
     </image:image>
@@ -1685,7 +1757,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-07</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-07/scene-02.webp</image:loc>
     </image:image>
@@ -1705,7 +1777,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-08</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-08/scene-03.webp</image:loc>
     </image:image>
@@ -1725,7 +1797,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-09</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-09/scene-03.webp</image:loc>
     </image:image>
@@ -1745,7 +1817,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-10</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-10/scene-03.webp</image:loc>
     </image:image>
@@ -1765,7 +1837,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila-cebu-11</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-11/scene-01.webp</image:loc>
     </image:image>
@@ -1782,7 +1854,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-01/scene-01.webp</image:loc>
     </image:image>
@@ -1802,7 +1874,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-02/scene-01.webp</image:loc>
     </image:image>
@@ -1822,7 +1894,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-03/scene-01.webp</image:loc>
     </image:image>
@@ -1839,7 +1911,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-04/scene-01.webp</image:loc>
     </image:image>
@@ -1859,7 +1931,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-05</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-05/scene-02.webp</image:loc>
     </image:image>
@@ -1876,7 +1948,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-06</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-06/scene-01.webp</image:loc>
     </image:image>
@@ -1893,7 +1965,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-07</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-07/scene-02.webp</image:loc>
     </image:image>
@@ -1913,7 +1985,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-08</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-08/scene-02.webp</image:loc>
     </image:image>
@@ -1933,7 +2005,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila2-09</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-09/scene-01.webp</image:loc>
     </image:image>
@@ -1953,7 +2025,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila3-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
     </image:image>
@@ -1973,7 +2045,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila3-02</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
     </image:image>
@@ -1993,7 +2065,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/manila3-03</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
     </image:image>
@@ -2012,8 +2084,80 @@
     </video:video>
   </url>
   <url>
-    <loc>https://tomotravel-pm.com/blog/series-cebu4</loc>
+    <loc>https://tomotravel-pm.com/blog/series-cebu1</loc>
     <lastmod>2026-10-12</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st1/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st2/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st3/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st4/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st5/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu1st6/photo-01.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tomotravel-pm.com/blog/series-cebu2</loc>
+    <lastmod>2026-10-12</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd1/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd2/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd3/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd4/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd5/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd6/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd7/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu2nd8/photo-01.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tomotravel-pm.com/blog/series-cebu3</loc>
+    <lastmod>2026-10-12</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd1/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd2/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd3/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd4/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd5/photo-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/cebu3rd6/photo-01.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tomotravel-pm.com/blog/series-cebu4</loc>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/cebu4-01/scene-02.webp</image:loc>
     </image:image>
@@ -2038,7 +2182,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-hanoi-hochiminh</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-01/scene-01.webp</image:loc>
     </image:image>
@@ -2054,7 +2198,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-hochiminh2</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-01/scene-01.webp</image:loc>
     </image:image>
@@ -2085,14 +2229,14 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-kanazawa</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/kanazawa-01/scene-01.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-manila-cebu</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
     </image:image>
@@ -2129,7 +2273,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-manila</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-01/scene-02.webp</image:loc>
     </image:image>
@@ -2154,7 +2298,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-manila2</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-01/scene-01.webp</image:loc>
     </image:image>
@@ -2185,7 +2329,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-manila3</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
     </image:image>
@@ -2198,14 +2342,14 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-takanawa</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/takanawa-01/scene-02.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/series-thailand</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-01/scene-01.webp</image:loc>
     </image:image>
@@ -2233,7 +2377,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/takanawa-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/takanawa-01/scene-02.webp</image:loc>
     </image:image>
@@ -2253,7 +2397,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-01</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-01/scene-01.webp</image:loc>
     </image:image>
@@ -2273,7 +2417,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-02</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-02/scene-02.webp</image:loc>
     </image:image>
@@ -2293,7 +2437,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-03</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-03/scene-03.webp</image:loc>
     </image:image>
@@ -2313,7 +2457,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-04</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-01.webp</image:loc>
     </image:image>
@@ -2333,7 +2477,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-05</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-05/scene-03.webp</image:loc>
     </image:image>
@@ -2353,7 +2497,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-06</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-06/scene-03.webp</image:loc>
     </image:image>
@@ -2373,7 +2517,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-07</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-07/scene-02.webp</image:loc>
     </image:image>
@@ -2393,7 +2537,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/thailand-08</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-08/scene-03.webp</image:loc>
     </image:image>
@@ -2413,7 +2557,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/games/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/tomo-game-cover.webp</image:loc>
     </image:image>
@@ -2422,6 +2566,9 @@
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/music-cover.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/games/media/nyanko-rush-cover.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/tomo-game-play.webp</image:loc>
@@ -2435,10 +2582,16 @@
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/music-play.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/games/media/nyanko-rush-title.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/games/media/nyanko-rush-play.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/games/beat-tripper/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/beat-tripper/stage.webp</image:loc>
     </image:image>
@@ -2448,7 +2601,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/ktv/charm</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/assets2/charmlogo.jpg</image:loc>
     </image:image>
@@ -2486,7 +2639,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/ktv/indexktv</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/assets2/charm-featured.webp</image:loc>
     </image:image>
@@ -2502,7 +2655,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/ktv/lex</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/assets/lounge-01.webp</image:loc>
     </image:image>
@@ -2543,7 +2696,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/ktv/newkaimoana</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/images/1.jpg</image:loc>
     </image:image>
@@ -2563,7 +2716,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videos/cebu-jtv</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/z5APVNRi0FQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行初日夜前編】セブ島JTVってどんな感じ？夜遊びのリアル</video:title>
@@ -2574,7 +2727,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videos/charm</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/uf67dP5Cg70/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【甘すぎ♡】マニラ夜遊び！ホテル内の隠れ家KTVへ【Charm Music Lounge】</video:title>
@@ -2585,11 +2738,11 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videos/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videos/new-kai-moana</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/T4Azkowjg14/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【フィリピン】マラテのJTVに潜入！マニラの夜遊びでおすすめのお店！【New Kai Moana】</video:title>
@@ -2600,7 +2753,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/website/memorylog/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/website/memorylog/images/user_03.jpg</image:loc>
     </image:image>
@@ -2655,6 +2808,6 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/sitemap</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

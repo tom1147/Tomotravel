@@ -1,13 +1,16 @@
 /* Shared geometry; each series owns its paper, ink, accent and display face. */
 :root {
-  --font-body: "Noto Sans JP", "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
-  --font-serif: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  /* Sturdy Japanese faces first: Hiragino on Apple, Noto on Android, BIZ UDPGothic/Meiryo on Windows
+     (Yu Gothic at regular weight renders too thin for long reading on Windows). */
+  --font-body: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "BIZ UDPGothic", Meiryo, system-ui, sans-serif;
+  --font-serif: "Hiragino Mincho ProN", "Noto Serif JP", "Noto Serif CJK JP", "BIZ UDPMincho", "Yu Mincho", YuMincho, serif;
+  --font-latin: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --font-display: var(--font-body);
   --paper: #faf9f5;
   --surface: #f1f0e9;
   --ink: #182026;
-  --muted: #606966;
-  --line: #d5d8cf;
+  --muted: #5d6662;
+  --line: #d9dcd3;
   --accent: #234b9d;
   --accent-soft: #e8edf7;
   --white: #ffffff;
@@ -16,6 +19,8 @@
   --photo-shadow: #10182070;
   --on-accent: #ffffff;
   --shell: 1184px;
+  --measure: 720px;
+  --radius: 4px;
 }
 .palette-cobalt-paper { --accent: #234b9d; --accent-soft: #e8edf7; }
 .palette-navy-amber { --paper: #f8f7f3; --ink: #172431; --surface: #eeece4; --accent: #855725; --accent-soft: #f1e5cf; }
@@ -27,3 +32,7 @@
 .palette-paper-saffron { --paper: #faf9f4; --surface: #f1edde; --ink: #24261f; --muted: #666653; --accent: #79611b; --accent-soft: #f4ebc8; }
 .palette-paper-coral { --paper: #fbf8f5; --surface: #f0e9e2; --ink: #2f2828; --muted: #756461; --accent: #a64c3d; --accent-soft: #f5e4df; --font-display: var(--font-serif); }
 .palette-ivory-lacquer { --paper: #faf8f2; --surface: #f0ece2; --ink: #292f29; --muted: #686c61; --line: #d6d5c8; --accent: #7b302b; --accent-soft: #f1e1d9; --font-display: var(--font-serif); }
+/* The early Cebu journeys: sea, sunset and night-lagoon tones. */
+.palette-sea-paper { --paper: #f7f9f8; --surface: #e7efed; --ink: #15302f; --muted: #566b68; --line: #cfdcd9; --accent: #1b6767; --accent-soft: #dbebe8; }
+.palette-sunset-paper { --paper: #faf7f3; --surface: #f1e8df; --ink: #2b231f; --muted: #6d625a; --line: #ddd2c7; --accent: #a04d27; --accent-soft: #f4e1d3; }
+.palette-indigo-paper { --paper: #f8f8fb; --surface: #eceef6; --ink: #1b2140; --muted: #5d6380; --line: #d5d8e6; --accent: #3a49a8; --accent-soft: #e3e6f6; --font-display: var(--font-serif); }

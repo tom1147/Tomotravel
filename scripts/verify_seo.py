@@ -88,10 +88,10 @@ def main(output=None):
             cards = re.findall(r'<article\b[^>]*class=[\"\'][^\"\']*\bpost-card\b[^\"\']*[\"\'][^>]*>(.*?)</article>', text, re.S)
             expected = []
             for card in cards:
-                heading = re.search(r'<h2\b[^>]*>(.*?)</h2>', card, re.S)
+                heading = re.search(r'<(h[23])\b[^>]*>(.*?)</\1>', card, re.S)
                 links = Document(card).select('a')
                 if heading and links:
-                    name = ' '.join(html.unescape(re.sub('<[^>]+>', '', heading[1])).split())
+                    name = ' '.join(html.unescape(re.sub('<[^>]+>', '', heading[2])).split())
                     expected.append((urljoin(url, links[0].get('href')), name))
             items = listing.get('itemListElement', [])
             if listing.get('@type') != 'ItemList' or listing.get('numberOfItems') != len(cards) or [(i.get('url'), i.get('name')) for i in items] != expected:

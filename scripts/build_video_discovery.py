@@ -109,6 +109,12 @@ def main():
     for path in sources:
         original = path.read_text(encoding='utf-8-sig')
         body = original.split('</head>', 1)[-1]
+        editorial = 'class="travel-site' in body
+        series_key = re.search(r'<meta name="travel-series-key" content="([^"]+)"', original)
+        # Editorial stories already link to YouTube and keep id="article-video". Only the early Cebu
+        # journeys belong to this Philippines catalog; the other travel series are not listed here.
+        if editorial and not (series_key and series_key[1] in ('cebu1', 'cebu2', 'cebu3')):
+            continue
         ids = list(dict.fromkeys(re.findall(r'(?:youtube(?:-nocookie)?\.com/embed/|data-youtube-id=[\"\'])([\w-]{11})', body)))
         if not ids:
             continue
@@ -116,6 +122,11 @@ def main():
         info = metadata[vid]
         if not all(info.get(key) for key in ['title', 'uploadDate', 'duration']):
             raise ValueError('Unverified video: ' + vid)
+        if editorial:
+            catalog.append({**info, 'id': vid, 'source': path.relative_to(ROOT).as_posix(), 'articleUrl': canonical(path),
+                            'destination': (ORIGIN + '/videos/' + WATCH[vid]['slug']) if vid in WATCH else canonical(path) + '#article-video',
+                            'durationLabel': duration_label(info['duration'])})
+            continue
         current = re.sub(r'\n?<!-- video-discovery:start -->.*?<!-- video-discovery:end -->\n?', '', original, flags=re.S)
         # A stable fragment works for both static iframes and the existing LEX slot.
         player = re.search(r'<(?:iframe|div)\b[^>]*(?:youtube(?:-nocookie)?\.com/embed/' + re.escape(vid) + r'|data-youtube-id=[\"\']' + re.escape(vid) + r')[^>]*>', current, re.S)

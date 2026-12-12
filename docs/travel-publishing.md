@@ -15,12 +15,26 @@
 | マニラサード編 | 3 |
 | ハノイ・ホーチミン編 | 4 |
 
+## 2026-12-12 ブログ全体の再設計
+
+- 初期の21記事（セブ島ファースト・セカンド・サード編の20記事とInsta360 X4の機材記事）も、ほかの記事と同じ記事テンプレートへ移した。URLは変えていない（`/cebu2nd1`・`/cebu2nd2` もそのまま）。
+- 本文・見出し・写真の説明・表・PRリンクは公開済みHTMLの文言をそのまま保ち、旧ヘッダー、サイドバー、リンク先のないタグ、旧シェアボタン、重複した前後リンク、本文中のチャンネルボタンだけを除いた。移行結果は `docs/travel-legacy-early.json` に固定し、以後はここを編集する。
+- 移行は `scripts/migrate_legacy_articles.py` で一度だけ行った（記録用）。現在のHTMLはすでに新テンプレートなので、再実行するときは移行前のHTMLを `--source-dir` で指定する。
+- 写真は元のJPEG/PNG（最大3840px・1枚1MB超）から、1440pxと720pxのWebPを `images/travel/<記事>/photo-NN.webp` に作った。元画像は残している。
+- セブ島の3シリーズに一覧ページ `/blog/series-cebu1`・`/blog/series-cebu2`・`/blog/series-cebu3` を追加。機材記事はシリーズ一覧を作らずブログ一覧から案内する（`NO_HUB`）。
+- 記事ページ：公開日・旅先・読了目安・動画の長さ、冒頭の「今回の旅のメモ」（要点）、入れ子の目次、PR表記（プロモーションリンクがある記事のみ）、X・LINE・Facebook・リンクコピー、書き手カード、写真付きの前後リンク、ほかのシリーズから選ぶ「あわせて読みたい旅」、読了の進行バー。記事末尾のAdSense（`blog_ads.py`）は従来どおり本番ビルドで1か所に入る。
+- シリーズ一覧：旅先・回数・動画の合計時間・動画公開の期間と、ほかのシリーズへの案内。
+- ブログトップ：記事数などの数字、新着3本、国別の「旅先とシリーズから選ぶ」、絞り込み（`/search?q=` からの検索語も引き継ぐ）、ブログについてのQ&A（FAQPage）、書き手カード。
+- 言語切り替えはヘッダー内に置き、本文に重ならないようにした（`data-lang-switch`）。新しい文言と初期21記事、英語が未作成だったマニラサード編第2・3回の英語を追加済み。
+- 共通の書式は `assets/travel-editorial-tokens.css`（書体・シリーズ別の色）と `assets/travel-editorial.css`。読み込みの `?v=` は `build_travel_articles.py` の `ASSET_VERSION` で揃える。
+
 ## 編集データ
 
 - `docs/travel-articles.json`：公開本文、公開動画ID、写真、シリーズ、公開日。記事再生成の入力。
 - `docs/travel-source-audit.json`：元ファイル名、字幕の種類、動画の尺、原稿の確認事項。公開ビルドからは除外する。
 - `docs/travel-design-system.json`：実装前に生成した10系統のページ全体のデザイン案と方針。
 - `docs/travel-legacy-articles.json`：先に確認したホーチミン6記事の本文と写真を保存したもの。
+- `docs/travel-legacy-early.json`：初期21記事（セブ島1〜3シリーズ・Insta360 X4）の本文、元の公開日、タグ、写真。
 - `scripts/video_metadata.json`：公開YouTubeから確認したタイトル・公開日時・動画の長さ。
 - `assets/travel-editorial-tokens.css`：シリーズ別の色と書体。
 - `assets/travel-editorial.css`：記事、シリーズ一覧、ブログトップのレイアウト。
@@ -61,7 +75,7 @@ python scripts/build_production.py --output <空のビルド専用フォルダ>
 python scripts/preview_site.py --root <同じフォルダ> --port 8768
 ```
 
-記事には本文・画像・YouTube iframeが最初からHTMLにある。ブログの全記事へのリンクもHTMLに残り、JavaScriptは絞り込みだけを補助する。記事は `BlogPosting`、シリーズ一覧は `CollectionPage` と `ItemList`、動画は確認済みの `VideoObject` として出力する。
+記事には本文・画像・YouTube iframeが最初からHTMLにある。ブログの全記事へのリンクもHTMLに残り、JavaScriptは絞り込みだけを補助する。記事は `BlogPosting`（書き手の `Person`、旅先の `Place`、キーワード、読了目安つき）、シリーズ一覧は `CollectionPage` と `ItemList`、ブログトップのQ&Aは `FAQPage`、動画は確認済みの `VideoObject` として出力する。動画の位置には `id="article-video"` を残し、`/videos/` からのリンク先を保つ。
 
 本番ビルドは `/blog/` 配下のすべての個別記事で、前後の記事リンクの下にAdSenseを自動で1枠挿入する。KTV・JTVを扱うブログ記事も含む。
 

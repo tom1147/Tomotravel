@@ -8,18 +8,19 @@ from urllib.parse import urlsplit, urljoin
 
 from PIL import Image
 from audit_seo import Document, LD, ORIGIN, ROOT, resolve_file
-from build_travel_articles import SERIES, freeze_legacy_index, hub_path, route, PUBLISHED
+from build_travel_articles import SERIES, NO_HUB, hub_path, route, load_rows, title_of, published_of
 
 
 def verify():
     errors = []
-    rows = json.loads((ROOT / 'docs/travel-articles.json').read_text(encoding='utf-8'))['articles']
+    rows = load_rows()
     videos = json.loads((ROOT / 'scripts/video_metadata.json').read_text(encoding='utf-8'))
     counts = Counter(r['series'] for r in rows)
     if counts.keys() != SERIES.keys():
         errors.append(f'Wrong series inventory: {counts}')
     for key in ('slug', 'file', 'youtubeId'):
-        if len({r[key] for r in rows}) != len(rows):
+        values = [r[key] for r in rows if r.get(key)]
+        if len(set(values)) != len(values):
             errors.append(f'Duplicate {key}')
     images_count = 0
     # Episode 4 explicitly reuses a room photo from episode 1 and credits that
@@ -31,21 +32,25 @@ def verify():
         doc = Document(text)
         body = text.split('</head>', 1)[-1]
         title = re.findall(r'<h1\b[^>]*>(.*?)</h1>', body, re.S)
-        if len(title) != 1 or html.unescape(re.sub('<[^>]+>', '', title[0])) != row['youtubeTitle']:
-            errors.append(f'{source}: H1 does not match the verified YouTube title')
+        if len(title) != 1 or html.unescape(re.sub('<[^>]+>', '', title[0])) != title_of(row):
+            errors.append(f'{source}: H1 does not match the verified title')
         frames = [f for f in doc.select('iframe') if 'youtube.com/embed/' in f.get('src', '')]
-        if len(frames) != 1 or '/embed/' + row['youtubeId'] not in frames[0]['src']:
+        if row.get('youtubeId') and (len(frames) != 1 or '/embed/' + row['youtubeId'] not in frames[0]['src']):
             errors.append(f'{source}: wrong/missing YouTube player')
+        if row.get('youtubeId') and 'id="article-video"' not in body:
+            errors.append(f'{source}: video anchor used by /videos/ is missing')
         graph = json.loads(LD.findall(text)[0])['@graph']
         article = next((n for n in graph if n.get('@type') == 'BlogPosting'), {})
         video = next((n for n in graph if n.get('@type') == 'VideoObject'), {})
         for key in ['name', 'uploadDate', 'duration']:
+            if not row.get('youtubeId'):
+                break
             expected = videos[row['youtubeId']].get('title' if key == 'name' else key)
             if video.get(key) != expected:
                 errors.append(f'{source}: VideoObject {key} differs from official video metadata')
-        if article.get('datePublished') != row.get('publishedOn', PUBLISHED):
-            errors.append(f'{source}: incorrect article publication date')
-        if row['imageStatus'] != 'complete' or len(row['images']) < (1 if row.get('isLegacy') else 2):
+        if article.get('datePublished') != published_of(row):
+            errors.append(f'{source}: article date must not be backdated to video publication')
+        if row['series'] not in NO_HUB and (row['imageStatus'] != 'complete' or len(row['images']) < (1 if row.get('isLegacy') else 2)):
             errors.append(f'{source}: images not complete')
         section_ids = {s['id'] for s in row['sections']}
         for pic in row['images']:
@@ -71,7 +76,7 @@ def verify():
             if value.startswith('#') and value[1:] not in ids:
                 errors.append(f'{source}: broken section anchor {value}')
             target = urljoin(ORIGIN + '/' + source, value)
-            allowed_videos = {row['youtubeId']} | credited_video_references.get(row['slug'], set())
+            allowed_videos = {row.get('youtubeId')} | credited_video_references.get(row['slug'], set())
             if urlsplit(target).netloc == 'www.youtube.com' and '/watch' in target and not any(vid in target for vid in allowed_videos):
                 errors.append(f'{source}: section links to a different video')
         if row.get('skipChapterTimes') and re.search(r'(?:&amp;|&)t=\d+s', body):
@@ -85,6 +90,8 @@ def verify():
                 if value.startswith('/') and not resolve_file(value):
                     errors.append(f'{source}: missing local dependency {value}')
     for series in SERIES:
+        if series in NO_HUB:
+            continue
         count = counts[series]
         path = ROOT / hub_path(series)
         text = path.read_text(encoding='utf-8')
@@ -97,13 +104,13 @@ def verify():
     blog = (ROOT / 'blog.html').read_text(encoding='utf-8')
     cards = re.findall(r'<article class="post-card"[^>]*>(.*?)</article>', blog, re.S)
     targets = [urlsplit(Document(card).select('a')[0]['href']).path for card in cards]
-    expected_total = len(rows) + len(freeze_legacy_index())
-    if len(targets) != expected_total or len(set(targets)) != expected_total:
-        errors.append(f'Blog directory must contain {expected_total} distinct stories')
+    if len(targets) != len(rows) or len(set(targets)) != len(rows):
+        errors.append(f'Blog directory must contain {len(rows)} distinct stories')
     for row in rows:
         if route(row['file']) not in targets:
             errors.append(f'{row["file"]}: not linked from blog')
     report = {'stories': len(rows), 'new_source_videos': len([r for r in rows if not r.get('isLegacy')]),
+              'migrated_early_articles': len([r for r in rows if r.get('legacyKind') == 'early']),
               'series': dict(counts), 'reviewed_hero_and_body_photos': images_count, 'blog_cards': len(cards), 'errors': errors}
     out = ROOT / 'artifacts/travel-archive/verification.json'
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -1,80 +1,99 @@
 {
- "text": {
-  "とも旅ちゃんねるVLOG": {
-   "h": "Tomo Travel Channel <span class=\"vlog-text\">VLOG</span>",
-   "t": "Tomo Travel Channel VLOG"
-  },
-  "投稿者: Tomo | 2025年5月22日 | セブ島, AYA, デート, ベイフロントホテル, 初日": {
-   "h": "<span><i class=\"fas fa-user\"></i> Posted by: <span><span>Tomo</span></span></span> | <span><i class=\"fas fa-calendar-alt\"></i> <time datetime=\"2025-05-22T10:00:00+09:00\">May 22, 2025</time></span> | <span><i class=\"fas fa-tag\"></i> <span>Cebu, AYA, Dates, Bayfront Hotel, Day 1</span></span>"
-  },
-  "「あれから3カ月…あの旅の余韻はまだ僕の中に残っていた。もう一度確かめたくなったんだ、あの旅の続きを…」どうも、Tomoです！都内で働く冴えないサラリーマンが、刺激を求めて再びセブ島へ！そう、ついに「セブ島～夢の島編～」が始まります！今回は、前回JTVで出会った美女AYAちゃんとの再会、そしてデートの模様をお届けします！": {
-   "h": "\"Three months have passed since then... the afterglow of that trip still lingered in me. I wanted to see it again, the continuation of that journey...\"<br>Hey, it's Tomo! An unremarkable office worker in Tokyo heads back to Cebu in search of excitement! Yes, \"<strong>Cebu: The Dream Island Chapter</strong>\" finally begins! This time I'll show you my reunion and date with AYA, the beauty I met at a JTV last time!"
-  },
-  "旅の始まり：再びセブの地へ": "The trip begins: back on Cebu soil",
-  "この旅は、2025年5月9日金曜日の成田空港第2ターミナルから始まりました。今回もセブパシフィック航空を利用して、一路セブ島へ！旅の目的は、もちろん…「女の子と遊ぶ！」。前回JTVで出会ったAYAちゃんと、色々な場所へ遊びに行く約束をしたんです。今回は海にも行きたいなと考えていて、前回とはまた違った遊び方を模索中。JTVなどの夜のお店は…多分行くとは思うけど控えめにする予定です（笑）": {
-   "h": "This trip began on Friday, May 9, 2025, at Narita Airport Terminal 2. Once again I flew Cebu Pacific straight to Cebu! The purpose of the trip, of course... \"<strong>to hang out with a girl!</strong>\" I'd promised AYA, whom I met at a JTV last time, to go to all sorts of places together. This time I'd like to go to the sea too, and I'm exploring a different way to enjoy the trip than last time. As for JTVs and other night spots... I'll probably go, but I plan to keep it modest lol"
-  },
-  "チェックインは既に済ませ、いざ出発！セブ・マクタン空港に到着すると、いつもの光景が広がっていました。前回はタクシーを捕まえるのに1時間半もかかりましたが、今回はどうでしょう？Grabを呼ぼうとしたら、なんとマンゴーストリート近くのホテルまで700ペソと高額表示！普通のタクシーなら、ぼったくられても700ペソ以内で行けるだろうと踏み、係員に声をかけてタクシーに乗り込みました。メーターを見ると401ペソ。Grabだと約1.75倍かかってしまう計算ですね。やはりリスクは上がりますが通常のタクシーの方が安いです。": "I'd already checked in, so off we go! Arriving at Mactan-Cebu Airport, the usual scene unfolded. Last time it took an hour and a half to catch a taxi; how about this time? When I tried to call a Grab, it showed a steep 700 pesos to my hotel near Mango Street! Figuring a regular taxi would get me there for under 700 pesos even if I got ripped off, I asked an attendant and got in a taxi. The meter showed 401 pesos. So Grab would have cost about 1.75 times as much. The risk is higher, but regular taxis are still cheaper.",
-  "ベイフロントホテルキャピトルサイトに到着＆ルームツアー！": "Arriving at Bayfront Hotel Capitol Site, plus a room tour!",
-  "無事、宿泊先の「ベイフロントホテルキャピトルサイト」に到着！AYAちゃんとの待ち合わせ時間（午後3時半）まで少し時間があるので、まずはチェックインを済ませて荷物を置き、部屋の準備をします。": {
-   "h": "I arrived safely at my hotel, \"<strong>Bayfront Hotel Capitol Site</strong>\"! I had a little time before meeting AYA (3:30 p.m.), so first I checked in, dropped my bags and got the room ready."
-  },
-  "ベイフロントホテルキャピトルサイトに到着！期待が高まります。": "Arrived at Bayfront Hotel Capitol Site! Expectations are rising.",
-  "ホテルはとても感じが良く、ロビーも賑わっていました。朝食、ランチ、ディナーも提供していて、ランチは499ペソ（約1297円）、ディナーは649ペソ（約1687円）とのこと。今回は利用しませんでしたが、なかなか良さそうな雰囲気でした。": "The hotel had a very pleasant feel, and the lobby was lively. It serves breakfast, lunch and dinner; lunch is 499 pesos (about 1,297 yen) and dinner 649 pesos (about 1,687 yen). I didn't use them this time, but it looked quite nice.",
-  "エレベーターで自分のフロアへ。雰囲気も良く、きれいなホテルです。プールやジムも完備しているみたいなので、後で行ってみようかな。僕の部屋は1004号室。カードキーをピッとかざして入室し、定位置に差し込むタイプです。": "I took the elevator to my floor. It's a clean hotel with a nice atmosphere. It seems to have a pool and a gym too, so maybe I'll check them out later. My room is 1004. It's the type where you tap the key card to enter and then insert it into a slot.",
-  "お部屋の様子は？": "What's the room like?",
-  "キッチンエリア: シンクと作業スペースがあり、無料の水と冷蔵庫も完備。": {
-   "h": "<strong>Kitchen area</strong>: A sink and work space, plus free water and a fridge."
-  },
-  "リビング・ベッドエリア: 韓国製LGのエアコン、テレビ、鏡があり、床もピカピカで虫一匹いません！ベッドはキングサイズかクイーンサイズか分かりませんが、二人でも十分な広さで快適そう。": {
-   "h": "<strong>Living and bed area</strong>: An LG (Korean) air conditioner, a TV and a mirror, and the floor is spotless, not a single bug! I'm not sure if the bed is king- or queen-size, but it's plenty roomy for two and looks comfortable."
-  },
-  "バスルーム: めちゃくちゃ広いです！天井からのレインシャワーと手持ちシャワーの両方があり、トイレにはフィリピンで一般的な、お尻を水で洗い流すためのハンドシャワーが付いていました。アメニティには歯ブラシがありましたが、カミソリはありませんでした。": {
-   "h": "<strong>Bathroom</strong>: Ridiculously spacious! There's both a ceiling rain shower and a handheld shower, and the toilet had the hand-held bidet sprayer common in the Philippines. The amenities included a toothbrush, but no razor."
-  },
-  "広さと眺め: 部屋は1DKくらいの広さがあり、窓からはロビンソンズが見え、マンゴーストリートのすぐ裏手という立地の良さが伺えます。ただ、窓の真下では解体工事をしており、景観はあまり良くありませんでした。歩いて出かける際は、大通り側を選んだ方が良さそうです。暗い細道は避けましょう！": {
-   "h": "<strong>Size and view</strong>: The room is about the size of a one-bedroom with a kitchen, and from the window you can see Robinsons, which shows how good the location is, right behind Mango Street. However, there was demolition work going on right below the window, so the view wasn't great. When going out on foot, it seems better to take the main road. Avoid dark narrow streets!"
-  },
-  "広々としたベッドと清潔な室内。快適な滞在が期待できそう！": "A spacious bed and a clean room. Looks like a comfortable stay!",
-  "ベイフロントホテルキャピトルサイト、すごく良いホテルですね！": "Bayfront Hotel Capitol Site is a really good hotel!",
-  "AYAちゃんと再会！ドキドキのデート開始！": "Reunited with AYA! A thrilling date begins!",
-  "そしてついに…！AYAちゃんと合流できました！「めちゃくちゃかわいいです！」もう、それしか言葉が出ません（笑）これから一緒にご飯を食べに行こうということになり、マンゴーストリートの近くまで歩いて向かいます。": {
-   "h": "And finally...! I met up with AYA! \"<strong>She's ridiculously cute!</strong>\" That's all I can say lol We decided to go eat together and walked toward Mango Street."
-  },
-  "手ぶらで来るわけにはいかないので、ささやかなプレゼントも渡しました。とても喜んでくれたようで、僕も嬉しくなりました。フィリピンの道は舗装が荒れていたり、少し汚れていたりするので、AYAちゃんに注意を促しながら一緒に歩きました。": "I couldn't come empty-handed, so I gave her a small present too. She seemed very happy, which made me happy too. Philippine roads can be rough and a bit dirty, so I walked with AYA while warning her to watch her step.",
-  "AYAちゃんとマンゴーストリート周辺を散策。夢のような時間です。": "Strolling around Mango Street with AYA. A dreamlike time.",
-  "こんな美女と歩けるなんて、幸せで仕方ありません。「あなたに会えてうれしいです」と伝えたい、まさに夢のような時間。普段彼女ができないようなことを、今回は一緒に体験していこうと思っています。AYAちゃんは、以前働いていたClub Kはもう辞めちゃったみたいですが、それでも会ってくれるなんて嬉しい限りです。": "Walking with such a beauty, I'm so happy I can't stand it. I want to tell her, \"I'm happy to see you.\" Truly a dreamlike time. This time I plan to experience together the things she can't usually do. AYA seems to have quit Club K, where she used to work, but I'm thrilled she'd still meet me.",
-  "有名なサークル（フエンテ・オスメニャサークル）の近くまで来ましたが、目当てのステーキ屋さんがなかなか見つからず…。「暑い…結構歩いた…」15分ほど探して、ようやく「カーサヴェルデ (Casa Verde)」というお店に到着！": {
-   "h": "We came near the famous circle (Fuente Osmena Circle), but couldn't find the steak place we were looking for... \"So hot... we've walked a lot...\" After searching for about 15 minutes, we finally reached a place called \"<strong>Casa Verde</strong>\"!"
-  },
-  "ステーキディナー＠カーサヴェルデ": "Steak dinner at Casa Verde",
-  "「カーサヴェルデ」は、ぱっと見お店っぽくない外観ですが、中に入ると涼しくて一安心。「幸せ♡」AYAちゃんも嬉しそうです。メニューを見て、僕はオールOKよ！（なんでも頼んでね）とカッコつけようとしましたが、英語での注文に苦戦…結局AYAちゃんに助けてもらいました（笑）": "\"Casa Verde\" doesn't look much like a restaurant from the outside, but inside it was cool, which was a relief. \"Happy♡\" AYA looked happy too. Looking at the menu, I tried to act cool, \"Anything's OK!\" (order whatever you like), but I struggled ordering in English... and in the end AYA helped me lol",
-  "僕たちはステーキ、パスタ、そして1.5Lのコーラを注文。AYAちゃんとシェアするコーラ、最高です。「タガーイ！（乾杯）」世界一コーラをうまそうに飲む男、Tomoです（自称）。": "We ordered steak, pasta and a 1.5 L Coke. Sharing a Coke with AYA, the best. \"Tagay! (Cheers)\" I'm Tomo, the man who drinks Coke more deliciously than anyone in the world (self-proclaimed).",
-  "カーサヴェルデの料理。ステーキとマッシュポテトが美味しそう！": "The food at Casa Verde. The steak and mashed potatoes look delicious!",
-  "そして料理が到着！ステーキ、めっちゃうまそう！サラダ付きのポテト（マッシュポテトでした）も添えられています。": "And the food arrived! The steak looks so good! It came with potatoes and salad (the potatoes were mashed).",
-  "ステーキ: お値段495ペソ（約1209円）。ソースはブルドッグの特濃ソースのような香りで、とんかつを食べている気分に。お肉は…うーん、普通かな。そして、ナイフでなかなか切れない（笑）脂身が全くない牛カツみたいな味でした。": {
-   "h": "<strong>Steak</strong>: 495 pesos (about 1,209 yen). The sauce smelled like Bull-Dog's thick tonkatsu sauce, so it felt like eating tonkatsu. The meat was... hmm, so-so. And it was hard to cut with the knife lol It tasted like a beef cutlet with no fat at all."
-  },
-  "マッシュポテト: 「うまい！これはうまいぞ！肉よりうまいかも！」じゃがバターのような味で、めちゃくちゃ美味しかったです。AYAちゃんも気に入った様子でした。": {
-   "h": "<strong>Mashed potatoes</strong>: \"<strong>Delicious! These are delicious! Maybe better than the meat!</strong>\" They tasted like baked potato with butter and were ridiculously good. AYA seemed to like them too."
-  },
-  "ステーキはちょっと残念でしたが、マッシュポテトが大当たり！お腹いっぱいになりました。": "The steak was a little disappointing, but the mashed potatoes were a big hit! I was stuffed.",
-  "プラン変更！水着を買いにITパークへ": "Change of plans! To IT Park to buy a swimsuit",
-  "食後はマッサージに行こうかと思っていましたが、明日一緒に海に行くことになったので、AYAちゃんの水着がないとのこと。急遽プランを変更して、水着を買いにITパークへ移動することにしました！": {
-   "h": "After dinner I'd thought of going for a massage, but we'd decided to go to the sea together tomorrow, and AYA didn't have a swimsuit. We changed plans on the spot and headed to <strong>IT Park</strong> to buy one!"
-  },
-  "お会計は1200ペソ（約3120円）くらいでした。Grabを呼んでITパークへ向かいます。そこで水着を買って、その後は前回RICAちゃんと行ったようなマッサージ店に行き、夜は飲みに行こうかなと考えています。": "The bill came to about 1,200 pesos (about 3,120 yen). We called a Grab to IT Park. The plan: buy a swimsuit there, then go to a massage place like the one I went to with RICA last time, and maybe go for drinks at night.",
-  "初日からAYAちゃんとのデート、本当に楽しいです！この旅、まだまだ始まったばかり。次回はITパークでのショッピングと、その後の展開をお届けします！": "A date with AYA from day one, it's really fun! This trip has only just begun. Next time, I'll show you the shopping in IT Park and what happened after!",
-  "次回予告！ AYAちゃんとのデートはまだまだ続く！ITパークでのお買い物、そして夜の街へ…？ ご期待ください！": {
-   "h": "<strong>Coming up next!</strong> The date with AYA continues! Shopping in IT Park, and then into the night...? Stay tuned!"
-  },
-  "夢の島編": "Dream Island chapter",
-  "ベイフロントホテル": "Bayfront Hotel",
-  "カーサヴェルデ": "Casa Verde",
-  "初日": "Day 1",
-  "ベイフロントホテルキャピトルサイトの外観イメージ": "An image of the exterior of Bayfront Hotel Capitol Site",
-  "ベイフロントホテルの客室（ベッドとリビングスペース）": "A room at Bayfront Hotel (bed and living space)",
-  "AYAちゃんとマンゴーストリートを歩く様子（イメージ）": "Walking Mango Street with AYA (illustrative)",
-  "カーサヴェルデのステーキとパスタ": "Steak and pasta at Casa Verde"
- }
+  "text": {
+    "とも旅ちゃんねるVLOG": {
+      "h": "Tomo Travel Channel <span class=\"vlog-text\">VLOG</span>",
+      "t": "Tomo Travel Channel VLOG"
+    },
+    "投稿者: Tomo | 2025年5月22日 | セブ島, AYA, デート, ベイフロントホテル, 初日": {
+      "h": "<span><i class=\"fas fa-user\"></i> Posted by: <span><span>Tomo</span></span></span> | <span><i class=\"fas fa-calendar-alt\"></i> <time datetime=\"2025-05-22T10:00:00+09:00\">May 22, 2025</time></span> | <span><i class=\"fas fa-tag\"></i> <span>Cebu, AYA, Dates, Bayfront Hotel, Day 1</span></span>"
+    },
+    "「あれから3カ月…あの旅の余韻はまだ僕の中に残っていた。もう一度確かめたくなったんだ、あの旅の続きを…」どうも、Tomoです！都内で働く冴えないサラリーマンが、刺激を求めて再びセブ島へ！そう、ついに「セブ島～夢の島編～」が始まります！今回は、前回JTVで出会った美女AYAちゃんとの再会、そしてデートの模様をお届けします！": {
+      "h": "\"Three months have passed since then... the afterglow of that trip still lingered in me. I wanted to see it again, the continuation of that journey...\"<br>Hey, it's Tomo! An unremarkable office worker in Tokyo heads back to Cebu in search of excitement! Yes, \"<strong>Cebu: The Dream Island Chapter</strong>\" finally begins! This time I'll show you my reunion and date with AYA, the beauty I met at a JTV last time!"
+    },
+    "旅の始まり：再びセブの地へ": "The trip begins: back on Cebu soil",
+    "この旅は、2025年5月9日金曜日の成田空港第2ターミナルから始まりました。今回もセブパシフィック航空を利用して、一路セブ島へ！旅の目的は、もちろん…「女の子と遊ぶ！」。前回JTVで出会ったAYAちゃんと、色々な場所へ遊びに行く約束をしたんです。今回は海にも行きたいなと考えていて、前回とはまた違った遊び方を模索中。JTVなどの夜のお店は…多分行くとは思うけど控えめにする予定です（笑）": {
+      "h": "This trip began on Friday, May 9, 2025, at Narita Airport Terminal 2. Once again I flew Cebu Pacific straight to Cebu! The purpose of the trip, of course... \"<strong>to hang out with a girl!</strong>\" I'd promised AYA, whom I met at a JTV last time, to go to all sorts of places together. This time I'd like to go to the sea too, and I'm exploring a different way to enjoy the trip than last time. As for JTVs and other night spots... I'll probably go, but I plan to keep it modest lol"
+    },
+    "チェックインは既に済ませ、いざ出発！セブ・マクタン空港に到着すると、いつもの光景が広がっていました。前回はタクシーを捕まえるのに1時間半もかかりましたが、今回はどうでしょう？Grabを呼ぼうとしたら、なんとマンゴーストリート近くのホテルまで700ペソと高額表示！普通のタクシーなら、ぼったくられても700ペソ以内で行けるだろうと踏み、係員に声をかけてタクシーに乗り込みました。メーターを見ると401ペソ。Grabだと約1.75倍かかってしまう計算ですね。やはりリスクは上がりますが通常のタクシーの方が安いです。": "I'd already checked in, so off we go! Arriving at Mactan-Cebu Airport, the usual scene unfolded. Last time it took an hour and a half to catch a taxi; how about this time? When I tried to call a Grab, it showed a steep 700 pesos to my hotel near Mango Street! Figuring a regular taxi would get me there for under 700 pesos even if I got ripped off, I asked an attendant and got in a taxi. The meter showed 401 pesos. So Grab would have cost about 1.75 times as much. The risk is higher, but regular taxis are still cheaper.",
+    "ベイフロントホテルキャピトルサイトに到着＆ルームツアー！": "Arriving at Bayfront Hotel Capitol Site, plus a room tour!",
+    "無事、宿泊先の「ベイフロントホテルキャピトルサイト」に到着！AYAちゃんとの待ち合わせ時間（午後3時半）まで少し時間があるので、まずはチェックインを済ませて荷物を置き、部屋の準備をします。": {
+      "h": "I arrived safely at my hotel, \"<strong>Bayfront Hotel Capitol Site</strong>\"! I had a little time before meeting AYA (3:30 p.m.), so first I checked in, dropped my bags and got the room ready."
+    },
+    "ベイフロントホテルキャピトルサイトに到着！期待が高まります。": "Arrived at Bayfront Hotel Capitol Site! Expectations are rising.",
+    "ホテルはとても感じが良く、ロビーも賑わっていました。朝食、ランチ、ディナーも提供していて、ランチは499ペソ（約1297円）、ディナーは649ペソ（約1687円）とのこと。今回は利用しませんでしたが、なかなか良さそうな雰囲気でした。": "The hotel had a very pleasant feel, and the lobby was lively. It serves breakfast, lunch and dinner; lunch is 499 pesos (about 1,297 yen) and dinner 649 pesos (about 1,687 yen). I didn't use them this time, but it looked quite nice.",
+    "エレベーターで自分のフロアへ。雰囲気も良く、きれいなホテルです。プールやジムも完備しているみたいなので、後で行ってみようかな。僕の部屋は1004号室。カードキーをピッとかざして入室し、定位置に差し込むタイプです。": "I took the elevator to my floor. It's a clean hotel with a nice atmosphere. It seems to have a pool and a gym too, so maybe I'll check them out later. My room is 1004. It's the type where you tap the key card to enter and then insert it into a slot.",
+    "お部屋の様子は？": "What's the room like?",
+    "キッチンエリア: シンクと作業スペースがあり、無料の水と冷蔵庫も完備。": {
+      "h": "<strong>Kitchen area</strong>: A sink and work space, plus free water and a fridge."
+    },
+    "リビング・ベッドエリア: 韓国製LGのエアコン、テレビ、鏡があり、床もピカピカで虫一匹いません！ベッドはキングサイズかクイーンサイズか分かりませんが、二人でも十分な広さで快適そう。": {
+      "h": "<strong>Living and bed area</strong>: An LG (Korean) air conditioner, a TV and a mirror, and the floor is spotless, not a single bug! I'm not sure if the bed is king- or queen-size, but it's plenty roomy for two and looks comfortable."
+    },
+    "バスルーム: めちゃくちゃ広いです！天井からのレインシャワーと手持ちシャワーの両方があり、トイレにはフィリピンで一般的な、お尻を水で洗い流すためのハンドシャワーが付いていました。アメニティには歯ブラシがありましたが、カミソリはありませんでした。": {
+      "h": "<strong>Bathroom</strong>: Ridiculously spacious! There's both a ceiling rain shower and a handheld shower, and the toilet had the hand-held bidet sprayer common in the Philippines. The amenities included a toothbrush, but no razor."
+    },
+    "広さと眺め: 部屋は1DKくらいの広さがあり、窓からはロビンソンズが見え、マンゴーストリートのすぐ裏手という立地の良さが伺えます。ただ、窓の真下では解体工事をしており、景観はあまり良くありませんでした。歩いて出かける際は、大通り側を選んだ方が良さそうです。暗い細道は避けましょう！": {
+      "h": "<strong>Size and view</strong>: The room is about the size of a one-bedroom with a kitchen, and from the window you can see Robinsons, which shows how good the location is, right behind Mango Street. However, there was demolition work going on right below the window, so the view wasn't great. When going out on foot, it seems better to take the main road. Avoid dark narrow streets!"
+    },
+    "広々としたベッドと清潔な室内。快適な滞在が期待できそう！": "A spacious bed and a clean room. Looks like a comfortable stay!",
+    "ベイフロントホテルキャピトルサイト、すごく良いホテルですね！": "Bayfront Hotel Capitol Site is a really good hotel!",
+    "AYAちゃんと再会！ドキドキのデート開始！": "Reunited with AYA! A thrilling date begins!",
+    "そしてついに…！AYAちゃんと合流できました！「めちゃくちゃかわいいです！」もう、それしか言葉が出ません（笑）これから一緒にご飯を食べに行こうということになり、マンゴーストリートの近くまで歩いて向かいます。": {
+      "h": "And finally...! I met up with AYA! \"<strong>She's ridiculously cute!</strong>\" That's all I can say lol We decided to go eat together and walked toward Mango Street."
+    },
+    "手ぶらで来るわけにはいかないので、ささやかなプレゼントも渡しました。とても喜んでくれたようで、僕も嬉しくなりました。フィリピンの道は舗装が荒れていたり、少し汚れていたりするので、AYAちゃんに注意を促しながら一緒に歩きました。": "I couldn't come empty-handed, so I gave her a small present too. She seemed very happy, which made me happy too. Philippine roads can be rough and a bit dirty, so I walked with AYA while warning her to watch her step.",
+    "AYAちゃんとマンゴーストリート周辺を散策。夢のような時間です。": "Strolling around Mango Street with AYA. A dreamlike time.",
+    "こんな美女と歩けるなんて、幸せで仕方ありません。「あなたに会えてうれしいです」と伝えたい、まさに夢のような時間。普段彼女ができないようなことを、今回は一緒に体験していこうと思っています。AYAちゃんは、以前働いていたClub Kはもう辞めちゃったみたいですが、それでも会ってくれるなんて嬉しい限りです。": "Walking with such a beauty, I'm so happy I can't stand it. I want to tell her, \"I'm happy to see you.\" Truly a dreamlike time. This time I plan to experience together the things she can't usually do. AYA seems to have quit Club K, where she used to work, but I'm thrilled she'd still meet me.",
+    "有名なサークル（フエンテ・オスメニャサークル）の近くまで来ましたが、目当てのステーキ屋さんがなかなか見つからず…。「暑い…結構歩いた…」15分ほど探して、ようやく「カーサヴェルデ (Casa Verde)」というお店に到着！": {
+      "h": "We came near the famous circle (Fuente Osmena Circle), but couldn't find the steak place we were looking for... \"So hot... we've walked a lot...\" After searching for about 15 minutes, we finally reached a place called \"<strong>Casa Verde</strong>\"!"
+    },
+    "ステーキディナー＠カーサヴェルデ": "Steak dinner at Casa Verde",
+    "「カーサヴェルデ」は、ぱっと見お店っぽくない外観ですが、中に入ると涼しくて一安心。「幸せ♡」AYAちゃんも嬉しそうです。メニューを見て、僕はオールOKよ！（なんでも頼んでね）とカッコつけようとしましたが、英語での注文に苦戦…結局AYAちゃんに助けてもらいました（笑）": "\"Casa Verde\" doesn't look much like a restaurant from the outside, but inside it was cool, which was a relief. \"Happy♡\" AYA looked happy too. Looking at the menu, I tried to act cool, \"Anything's OK!\" (order whatever you like), but I struggled ordering in English... and in the end AYA helped me lol",
+    "僕たちはステーキ、パスタ、そして1.5Lのコーラを注文。AYAちゃんとシェアするコーラ、最高です。「タガーイ！（乾杯）」世界一コーラをうまそうに飲む男、Tomoです（自称）。": "We ordered steak, pasta and a 1.5 L Coke. Sharing a Coke with AYA, the best. \"Tagay! (Cheers)\" I'm Tomo, the man who drinks Coke more deliciously than anyone in the world (self-proclaimed).",
+    "カーサヴェルデの料理。ステーキとマッシュポテトが美味しそう！": "The food at Casa Verde. The steak and mashed potatoes look delicious!",
+    "そして料理が到着！ステーキ、めっちゃうまそう！サラダ付きのポテト（マッシュポテトでした）も添えられています。": "And the food arrived! The steak looks so good! It came with potatoes and salad (the potatoes were mashed).",
+    "ステーキ: お値段495ペソ（約1209円）。ソースはブルドッグの特濃ソースのような香りで、とんかつを食べている気分に。お肉は…うーん、普通かな。そして、ナイフでなかなか切れない（笑）脂身が全くない牛カツみたいな味でした。": {
+      "h": "<strong>Steak</strong>: 495 pesos (about 1,209 yen). The sauce smelled like Bull-Dog's thick tonkatsu sauce, so it felt like eating tonkatsu. The meat was... hmm, so-so. And it was hard to cut with the knife lol It tasted like a beef cutlet with no fat at all."
+    },
+    "マッシュポテト: 「うまい！これはうまいぞ！肉よりうまいかも！」じゃがバターのような味で、めちゃくちゃ美味しかったです。AYAちゃんも気に入った様子でした。": {
+      "h": "<strong>Mashed potatoes</strong>: \"<strong>Delicious! These are delicious! Maybe better than the meat!</strong>\" They tasted like baked potato with butter and were ridiculously good. AYA seemed to like them too."
+    },
+    "ステーキはちょっと残念でしたが、マッシュポテトが大当たり！お腹いっぱいになりました。": "The steak was a little disappointing, but the mashed potatoes were a big hit! I was stuffed.",
+    "プラン変更！水着を買いにITパークへ": "Change of plans! To IT Park to buy a swimsuit",
+    "食後はマッサージに行こうかと思っていましたが、明日一緒に海に行くことになったので、AYAちゃんの水着がないとのこと。急遽プランを変更して、水着を買いにITパークへ移動することにしました！": {
+      "h": "After dinner I'd thought of going for a massage, but we'd decided to go to the sea together tomorrow, and AYA didn't have a swimsuit. We changed plans on the spot and headed to <strong>IT Park</strong> to buy one!"
+    },
+    "お会計は1200ペソ（約3120円）くらいでした。Grabを呼んでITパークへ向かいます。そこで水着を買って、その後は前回RICAちゃんと行ったようなマッサージ店に行き、夜は飲みに行こうかなと考えています。": "The bill came to about 1,200 pesos (about 3,120 yen). We called a Grab to IT Park. The plan: buy a swimsuit there, then go to a massage place like the one I went to with RICA last time, and maybe go for drinks at night.",
+    "初日からAYAちゃんとのデート、本当に楽しいです！この旅、まだまだ始まったばかり。次回はITパークでのショッピングと、その後の展開をお届けします！": "A date with AYA from day one, it's really fun! This trip has only just begun. Next time, I'll show you the shopping in IT Park and what happened after!",
+    "次回予告！ AYAちゃんとのデートはまだまだ続く！ITパークでのお買い物、そして夜の街へ…？ ご期待ください！": {
+      "h": "<strong>Coming up next!</strong> The date with AYA continues! Shopping in IT Park, and then into the night...? Stay tuned!"
+    },
+    "夢の島編": "Dream Island chapter",
+    "ベイフロントホテル": "Bayfront Hotel",
+    "カーサヴェルデ": "Casa Verde",
+    "初日": "Day 1",
+    "ベイフロントホテルキャピトルサイトの外観イメージ": "An image of the exterior of Bayfront Hotel Capitol Site",
+    "ベイフロントホテルの客室（ベッドとリビングスペース）": "A room at Bayfront Hotel (bed and living space)",
+    "AYAちゃんとマンゴーストリートを歩く様子（イメージ）": "Walking Mango Street with AYA (illustrative)",
+    "カーサヴェルデのステーキとパスタ": "Steak and pasta at Casa Verde",
+    "01旅の始まり：再びセブの地へ": {
+      "h": "<span>01</span>The trip begins: back on Cebu soil"
+    },
+    "02ベイフロントホテルキャピトルサイトに到着＆ルームツアー！": {
+      "h": "<span>02</span>Arriving at Bayfront Hotel Capitol Site, plus a room tour!"
+    },
+    "03AYAちゃんと再会！ドキドキのデート開始！": {
+      "h": "<span>03</span>Reunited with AYA! A thrilling date begins!"
+    },
+    "04ステーキディナー＠カーサヴェルデ": {
+      "h": "<span>04</span>Steak dinner at Casa Verde"
+    },
+    "05プラン変更！水着を買いにITパークへ": {
+      "h": "<span>05</span>Change of plans! To IT Park to buy a swimsuit"
+    },
+    "YouTubeで本編を再生：【セブ島旅行】JTV美女と再会デート！ベイフロントホテルセブの紹介！！【初日】": "Play the full video on YouTube: [Cebu trip] A reunion date with a JTV beauty! Introducing Bayfront Hotel Cebu!! [Day 1]",
+    "動画：【セブ島旅行】JTV美女と再会デート！ベイフロントホテルセブの紹介！！【初日】（動画公開 2025.05.18）": {
+      "h": "Video: <a href=\"https://www.youtube.com/watch?v=jwd2WxvLPkg\" target=\"_blank\" rel=\"noopener noreferrer\">[Cebu trip] A reunion date with a JTV beauty! Introducing Bayfront Hotel Cebu!! [Day 1]</a> (video published 2025.05.18)"
+    }
+  }
 }
