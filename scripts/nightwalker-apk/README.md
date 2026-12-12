@@ -4,10 +4,10 @@ Cloudflare R2 の非公開バケット `tomo-nightwalker-downloads` に APK を�
 
 - ダウンロード URL: `https://tomo-nightwalker-apk.tom-middle-pakipaki2.workers.dev/TomoNightwalker-Android-latest.apk`
 
-- 現行の配布キー: `TomoNightwalker-Android-v42.0.0.apk`
-- 元ファイル: `output/TomoNightwalker-Android-v42.0.0.apk`
+- 現行の配布キー: `TomoNightwalker-Android-v42.0.1.apk`
+- 元ファイル: `output/TomoNightwalker-Android-v42.0.1.apk`
 - サイズ: 443,227,381 bytes
-- SHA-256: `28e5135c4f729db2ac8ab36071eb3e189db7778957b26f3c7b0c504e95f3122a`
+- SHA-256: `bd46c7d9810fda82eb7de0b9e2d05a679a82fb3c468177c3f90629fd79fa16ee`
 - APK 署名: v2・v3 検証済み
 
 R2 は Standard ストレージクラスを使い、公開用の `r2.dev` URL は有効にしない。Worker は GET と HEAD のみを許可し、部分取得に対応する。旧v31・v36・v37の直接URLと `latest.apk` のURLは、現行版にリダイレクトする。旧v31オブジェクトは非公開バケット内に保管する。
@@ -99,3 +99,6 @@ v41.7.1 / Android66：ユーザー承認済みのナギ頭身を全身8ポーズ
 
 
 v42.0.0 / Android67：UIを全面リデザインし、魔法・スキル・必殺の演出を強化。近接ボスが逆を向いて見える不具合を修正し、各地区に32人の幹部を追加。おまかせ編成・連敗時の応援ブースト・ボス図鑑を追加。セーブデータはそのまま引き継げます。
+
+
+v42.0.1 / Android68：10人レイド画面の仲間カード表示（顔・名前・左端の実績余白）の切れを修正。v42.0.0 の全機能とセーブ互換を維持。
