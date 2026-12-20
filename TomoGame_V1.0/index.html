@@ -13,73 +13,49 @@
     <meta charset="UTF-8">
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Tomo Game - Tropical Merge Puzzle</title>
+    <title>Tomo Game V2.0 - Tropical Magic</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Zen+Maru+Gothic:wght@400;700;900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=6">
-    <link rel="stylesheet" href="tokens.css?v=6">
+    <link rel="stylesheet" href="style.css?v=2.0.0">
+    <link rel="preload" href="assets/v2/logo.webp" as="image">
 
     <!-- PWA -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#101b24">
+    <meta name="theme-color" content="#111951">
     <!-- iOS PWA対応 -->
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Tomo Game">
-    <link rel="apple-touch-icon" href="assets/icon512.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/icon512.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="assets/icon512.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="assets/icon512.png">
-    <!-- iOS スプラッシュスクリーン用の背景色 -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="assets/v2/icon192.png">
     <!-- フルスクリーン対応 -->
     <meta name="mobile-web-app-capable" content="yes">
 
-    <!-- ローディング中のフラッシュ防止：ゲーム画面を非表示にして背景色を先にセット -->
-    <style>
-        /* 読み込み中のフラッシュ防止用インラインCSS */
-        body { background: #050d18; margin: 0; padding: 0; }
-        #game-container.hidden, #game-over.hidden, #settings-panel.hidden,
-        #cast-panel.hidden, #cast-detail-modal.hidden { display: none !important; }
-        /* Evolution guideを最初は非表示にして画像フラッシュを防ぐ */
-        #evolution-guide { visibility: hidden; }
-    </style>
-
+    <style>body{margin:0;background:#111951} [hidden]{display:none!important}</style>
     <script>
-        // Service Worker 登録
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('sw.js')
-                    .then(reg => console.log('SW registered'))
-                    .catch(err => console.log('SW registration failed'));
-            });
+        if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+            window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js')
+                .catch(() => console.warn('オフライン用データを読み込めませんでした。')));
         }
     </script>
-<style id="seo-image-layout">.blog-content img, .blog-sidebar img, .post-thumbnail img { height: auto; }</style>
 
-    <link rel="canonical" href="https://tomotravel-pm.com/tomogame_v1.0/">
-    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="canonical" href="https://tomo-travel-game.pages.dev/">
+    <link rel="icon" href="assets/v2/icon192.png" type="image/png">
     <meta name="description" content="南国の島で仲間を合体させよう！同じ仲間同士がぶつかると進化するパズルゲーム。">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta property="og:title" content="Tomo Game - Tropical Merge Puzzle">
+    <meta property="og:title" content="Tomo Game V2.0 - Tropical Magic">
     <meta property="og:description" content="南国の島で仲間を合体させよう！同じ仲間同士がぶつかると進化するパズルゲーム。">
-    <meta property="og:url" content="https://tomotravel-pm.com/tomogame_v1.0/">
+    <meta property="og:url" content="https://tomo-travel-game.pages.dev/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="とも旅ちゃんねるVLOG">
     <meta property="og:locale" content="ja_JP">
-    <meta property="og:image" content="https://tomotravel-pm.com/images/tomoicon.png">
-    <meta property="og:image:alt" content="とも旅ちゃんねるVLOG">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tomo Game - Tropical Merge Puzzle">
+    <meta property="og:image" content="https://tomo-travel-game.pages.dev/assets/v2/icon512.png">
+    <meta property="og:image:alt" content="Tomo Game V2.0">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Tomo Game V2.0 - Tropical Magic">
     <meta name="twitter:description" content="南国の島で仲間を合体させよう！同じ仲間同士がぶつかると進化するパズルゲーム。">
-    <meta name="twitter:image" content="https://tomotravel-pm.com/images/tomoicon.png">
-    <meta name="twitter:image:alt" content="とも旅ちゃんねるVLOG">
-    <meta property="og:image:width" content="500">
-    <meta property="og:image:height" content="500">
+    <meta name="twitter:image" content="https://tomo-travel-game.pages.dev/assets/v2/icon512.png">
+    <meta name="twitter:image:alt" content="Tomo Game V2.0">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
 <script type="application/ld+json" id="site-structured-data">
 {
   "@context": "https://schema.org",
@@ -113,9 +89,9 @@
     },
     {
       "@type": "WebPage",
-      "@id": "https://tomotravel-pm.com/tomogame_v1.0/#webpage",
-      "url": "https://tomotravel-pm.com/tomogame_v1.0/",
-      "name": "Tomo Game - Tropical Merge Puzzle",
+      "@id": "https://tomo-travel-game.pages.dev/#webpage",
+      "url": "https://tomo-travel-game.pages.dev/",
+      "name": "Tomo Game V2.0 - Tropical Magic",
       "description": "南国の島で仲間を合体させよう！同じ仲間同士がぶつかると進化するパズルゲーム。",
       "inLanguage": "ja",
       "isPartOf": {
@@ -124,21 +100,19 @@
       "publisher": {
         "@id": "https://tomotravel-pm.com/#organization"
       },
-      "dateModified": "2026-10-12",
+      "dateModified": "2026-12-20",
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "@id": "https://tomotravel-pm.com/tomogame_v1.0/#primaryimage",
-        "url": "https://tomotravel-pm.com/images/tomoicon.png",
-        "width": 500,
-        "height": 500
+        "@id": "https://tomo-travel-game.pages.dev/#primaryimage",
+        "url": "https://tomo-travel-game.pages.dev/assets/v2/icon512.png"
       },
       "breadcrumb": {
-        "@id": "https://tomotravel-pm.com/tomogame_v1.0/#breadcrumb"
+        "@id": "https://tomo-travel-game.pages.dev/#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://tomotravel-pm.com/tomogame_v1.0/#breadcrumb",
+      "@id": "https://tomo-travel-game.pages.dev/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -149,8 +123,8 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Tomo Game - Tropical Merge Puzzle",
-          "item": "https://tomotravel-pm.com/tomogame_v1.0/"
+          "name": "Tomo Game V2.0 - Tropical Magic",
+          "item": "https://tomo-travel-game.pages.dev/"
         }
       ]
     }
@@ -160,246 +134,195 @@
 </head>
 
 <body>
-    <!-- Title Screen -->
-    <div id="title-screen">
-        <div class="title-content">
-            <a class="back-link" href="https://tomotravel-pm.com/">← とも旅に戻る</a>
-            <div class="arcade-eyebrow">TOMO TRAVEL / MERGE PUZZLE</div>
-            <div class="title-logo">
-                <h1 class="title-main">
-                    <span class="title-tomo">Tomo</span>
-                    <span class="title-game">Game</span>
-                </h1>
-                <div class="title-tagline">落とす。くっつく。止まらない。</div>
-            </div>
-            <p class="title-description">旅で出会った仲間が、まさかの大進化。<br>連鎖をつないで、フィーバーを決めよう。</p>
-            <div class="title-play-actions">
-                <button id="start-btn">あそぶ <span aria-hidden="true">↗</span></button>
-                <span class="title-best">自己ベスト <strong id="title-best-score">0</strong></span>
-            </div>
-            <div class="quick-rules">
-                <span><b>01</b> 横に動かして、離す</span>
-                <span><b>02</b> 同じ仲間を合体</span>
-                <span><b>03</b> 5連鎖でスコア2倍</span>
-            </div>
-            <div class="music-box">
-                <div class="music-box-header">旅のおとも / BGM</div>
-                <div class="music-box-selector">
-                    <button id="bgm-prev" class="music-nav-btn" aria-label="前の曲">‹</button>
-                    <div class="music-info">
-                        <div id="bgm-name" class="music-name">-</div>
-                        <div id="bgm-counter" class="music-counter">- / -</div>
-                    </div>
-                    <button id="bgm-next" class="music-nav-btn" aria-label="次の曲">›</button>
-                </div>
-            </div>
-
-            <button class="sound-toggle quiet-button" aria-pressed="false">サウンド ON</button>
-        </div>
-        <div class="title-art" aria-hidden="true">
-            <div class="art-caption">SAME FACE. NEXT LEVEL.</div>
-            <div class="art-orbit"></div>
-            <img class="art-ball art-ball-one" src="assets/tama1.png" alt="" width="1828" height="1162" decoding="async">
-            <img class="art-ball art-ball-two" src="assets/tama4.png" alt="" width="1828" height="1162" decoding="async">
-            <img class="art-ball art-ball-three" src="assets/tama6.png" alt="" width="1828" height="1162" decoding="async">
-            <img class="art-ball art-ball-four" src="assets/tama11.png" alt="" width="1828" height="1162" decoding="async">
-            <span class="art-merge">MERGE!</span>
-            <span class="art-level">LV.11 / ともまで届く？</span>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4.5Q5 .8 8.4 2.7l13.1 7.6q2.9 1.7 0 3.4L8.4 21.3Q5 23.2 5 19.5Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5.5" d="M7 5v14M17 5v14"/></symbol>
+    <symbol id="cup" viewBox="0 0 24 24"><path d="M5 5H2v2a5 5 0 0 0 5 5M19 5h3v2a5 5 0 0 1-5 5M12 14v5m-4 2h8" stroke-width="2.5"/><path d="M6 3h12v5c0 9-12 9-12 0Z" fill="currentColor"/><path d="M9 6v2" stroke="white"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9h4l5-5v16l-5-5H3Z"/><path d="M16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+    <symbol id="silent" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9h4l5-5v16l-5-5H3Z"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+    <symbol id="gear" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" stroke-width="1.2" d="M10 2h4l.7 2.7 2.2 1.2 2.7-.6 2.1 3.5-1.9 2v2.4l1.9 2-2.1 3.5-2.7-.6-2.2 1.2L14 22h-4l-.7-2.7-2.2-1.2-2.7.6-2.1-3.5 1.9-2v-2.4l-1.9-2 2.1-3.5 2.7.6 2.2-1.2ZM8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14M6 9h2m8 0h2M6 13h1"/></symbol>
+    <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 20v-1a7 5 0 0 1 14 0v1m0-16a4 4 0 0 1 0 8m2 2q4 1 4 6"/></symbol>
+    <symbol id="note" viewBox="0 0 24 24"><path d="M8 17V6l12-3v12M8 10l12-3"/><g fill="currentColor"><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/></g></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" stroke-width="3"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke-width="3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" stroke-width="3"/></symbol>
+    <symbol id="swap" viewBox="0 0 24 24"><path d="M3 8h17l-4-4M21 16H4l4 4"/></symbol>
+    <symbol id="reroll" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M4 9a9 9 0 0 1 16-1M20 15a9 9 0 0 1-16 1"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="m2 11 10-9 10 9m-18 0v10h5v-7h6v7h5V11"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M14 2 4 14h7l-1 8 10-12h-7Z"/></symbol>
+</svg>
+<div class="scenery" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<main id="title-screen">
+    <header class="corners">
+        <div class="record"><svg aria-hidden="true"><use href="#cup"/></svg><span>BEST SCORE<strong id="title-best-score">0</strong></span></div>
+        <button class="round" id="sound-btn" aria-label="サウンド"><svg aria-hidden="true"><use href="#sound"/></svg></button>
+        <button class="round" data-open="settings" aria-label="設定"><svg aria-hidden="true"><use href="#gear"/></svg></button>
+    </header>
+    <div class="title-content">
+        <h1><img class="logo" width="2098" height="749" src="assets/v2/logo.webp" alt="Tomo Game — Tropical Magic" fetchpriority="high"></h1>
+        <div id="lineup" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button id="start-btn" class="primary" aria-label="START ゲーム開始"><svg aria-hidden="true"><use href="#play"/></svg>START</button>
+        <div class="title-tools">
+            <button data-open="how"><svg aria-hidden="true"><use href="#book"/></svg>あそび方</button>
+            <button data-open="cast"><svg aria-hidden="true"><use href="#people"/></svg>キャスト</button>
         </div>
     </div>
-
-    <!-- Game Container (hidden initially) -->
-    <div id="game-container" class="hidden">
-        <!-- Header -->
-        <header id="game-header">
-            <div class="header-left">
-                <div class="title">Tomo Game</div>
-                <div class="title-sub">MERGE CLUB</div>
-            </div>
-            <div class="header-right">
-                <div class="score-card">
-                    <span class="score-label">SCORE</span>
-                    <span id="score" class="score-value">0</span>
-                </div>
-                <div class="score-card best">
-                    <span class="score-label">BEST</span>
-                    <span id="best-score" class="score-value">0</span>
-                </div>
-                <div class="score-card max-lv">
-                    <span class="score-label">MAX LV</span>
-                    <span id="max-level" class="score-value">0</span>
-                </div>
-                <button id="settings-btn" class="settings-btn" title="一時停止・設定" aria-label="一時停止・設定">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="3" />
-                        <path
-                            d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z" />
-                    </svg>
-                </button>
-                <button id="cast-btn" class="cast-btn" title="仲間図鑑" aria-label="仲間図鑑">図鑑</button>
-            </div>
-        </header>
-
-        <div id="chain-panel">
-            <div class="chain-heading"><strong id="chain-label">連鎖をつなごう</strong><span id="chain-goal">5連鎖で FEVER ×2</span></div>
-            <div class="chain-segments" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-            <div class="chain-clock"><div id="chain-time"></div></div>
+    <footer>
+        <div class="music-player">
+            <button class="listen" aria-label="試聴"><svg aria-hidden="true"><use href="#note"/></svg></button>
+            <button class="prev" aria-label="前の曲"><svg aria-hidden="true"><use href="#left"/></svg></button>
+            <button class="track" data-open="music" aria-label="曲を選ぶ"><span class="track-name"></span><small class="track-no"></small></button>
+            <button class="next" aria-label="次の曲"><svg aria-hidden="true"><use href="#right"/></svg></button>
         </div>
-        <!-- Next Preview -->
-        <div id="next-preview">
-            <div class="next-inner">
-                <span class="next-label">つぎ</span>
-                <div id="next-cat" class="next-cat"></div>
-            </div>
-            <div class="hold-inner">
-                <button id="hold-btn" class="hold-btn" title="玉をキープ・交換（H）" aria-label="玉をキープ・交換">
-                    <span class="hold-label">キープ</span>
-                    <div id="hold-cat" class="hold-cat"></div>
-                </button>
-                <span id="hold-count" class="hold-count">5</span>
-            </div>
-            <div class="reroll-inner">
-                <button id="reroll-btn" class="reroll-btn" title="玉を引き直す（R）" aria-label="玉を引き直す">
-                    <span class="reroll-label">チェンジ</span>
-                    <span class="reroll-icon" aria-hidden="true">↻</span>
-                </button>
-                <span id="reroll-count" class="reroll-count">3</span>
-            </div>
-            <div class="skill-inner">
-                <button id="skill-btn" class="skill-btn" disabled>
-                    <span class="skill-label">SKILL</span>
-                    <span class="skill-icon">⚡</span>
-                </button>
-                <span id="skill-count" class="skill-count">0/6</span>
-            </div>
-            <button id="skip-bomb-btn" class="skip-bomb-btn hidden">ボムをパス</button>
+        <div class="title-footer-links">
+            <a href="https://tomotravel-pm.com/games/">とも旅のゲーム一覧</a>
+            <span class="version">V2.0</span>
         </div>
+    </footer>
+</main>
 
-        <!-- Game Canvas -->
-        <div id="game-area" tabindex="0" role="region" aria-label="ゲーム盤面。左右キーで移動、スペースで落とす、Hでキープ、Rでチェンジ" aria-describedby="play-hint">
-            <div id="play-hint">横に動かして、離すと落下</div>
-            <div id="milestone" role="status" aria-live="polite"></div>
-            <div id="combo-display" class="combo-badge hidden">x0</div>
+<main id="game-container" hidden>
+    <div class="layout">
+        <div class="dashboard">
+            <img class="logo" src="assets/v2/logo.webp" alt="Tomo Game">
+            <div class="stats glass">
+                <div class="points"><small>SCORE</small><strong id="score">0</strong></div>
+                <div class="best"><small><svg aria-hidden="true"><use href="#cup"/></svg>BEST</small><strong id="best-score">0</strong></div>
+                <div class="level"><small>MAX LV</small><strong id="max-level">–</strong></div>
+            </div>
+            <div id="chain" class="glass">
+                <span><svg aria-hidden="true"><use href="#bolt"/></svg><b id="chain-label">FEVER</b></span>
+                <div class="segments"><i></i><i></i><i></i><i></i><i></i></div>
+                <small id="chain-goal">5連鎖で得点2倍</small>
+                <div id="chain-time"></div>
+            </div>
+            <nav>
+                <button class="round" data-open="how" aria-label="あそび方"><svg aria-hidden="true"><use href="#book"/></svg></button>
+                <button class="round" data-open="cast" aria-label="キャスト"><svg aria-hidden="true"><use href="#people"/></svg></button>
+                <button class="round" id="settings-btn" data-open="settings" aria-label="一時停止・設定"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+            </nav>
+        </div>
+        <div id="game-area">
             <div id="danger-line"></div>
-            <canvas id="game-canvas"></canvas>
-            <!-- Skill Video Overlay (game-area内) -->
-            <div id="skill-video-overlay" class="hidden">
+            <canvas id="game-canvas" tabindex="0" aria-label="ゲーム盤。左右キーで移動、スペースで落とす"></canvas>
+            <div id="play-hint">
+                <div class="recipe"></div>
+                <b>同じ玉を合わせて進化！</b>
+                <span>左右に動かして、離すと落下</span>
+            </div>
+            <div id="notice" role="status"></div>
+            <div id="skill-video-overlay" hidden>
                 <video id="skill-video" playsinline webkit-playsinline></video>
-                <button id="skill-video-skip" class="skill-video-skip-btn">SKIP ▶▶</button>
+                <button id="skill-video-skip">SKIP <svg aria-hidden="true"><use href="#right"/></svg></button>
             </div>
         </div>
-
-        <!-- Evolution Guide -->
-        <div id="evolution-guide">
-            <div class="guide-title">仲間の進化 <span>小さい → 大きい</span></div>
-            <div id="evolution-chart"></div>
-        </div>
-    </div>
-
-    <!-- Settings Panel -->
-    <div id="settings-panel" class="hidden" role="dialog" aria-modal="true" aria-label="一時停止・設定">
-        <div class="settings-content">
-            <div class="settings-header">
-                <span class="settings-title">ひとやすみ</span>
-                <button id="settings-close" class="settings-close-btn" aria-label="ゲームに戻る">×</button>
-            </div>
-            <div class="settings-section">
-                <div class="settings-section-label">MUSIC</div>
-                <div class="music-box-selector">
-                    <button id="settings-bgm-prev" class="music-nav-btn" aria-label="前の曲">&lt;</button>
-                    <div class="music-info">
-                        <div id="settings-bgm-name" class="music-name">-</div>
-                        <div id="settings-bgm-counter" class="music-counter">- / -</div>
-                    </div>
-                    <button id="settings-bgm-next" class="music-nav-btn" aria-label="次の曲">&gt;</button>
-                </div>
-            </div>
-            <div class="preference-buttons">
-                <button class="sound-toggle quiet-button" aria-pressed="false">サウンド ON</button>
-                <button id="motion-toggle" class="quiet-button" aria-pressed="false">演出 たっぷり</button>
-            </div>
-            <p class="settings-help">指・マウスで狙って、離して落とす。<br>PC：← → 移動 / Space 落下 / H キープ / R チェンジ<br>同じ仲間が合体すると進化。5連鎖でフィーバー！<br>この画面を開いている間、ゲームは一時停止します。</p>
-            <button id="resume-btn" class="primary-button">ゲームに戻る →</button>
-        </div>
-    </div>
-
-    <!-- Cast Panel (リストのみ) -->
-    <div id="cast-panel" class="hidden" role="dialog" aria-modal="true" aria-label="仲間図鑑">
-        <div class="cast-content">
-            <div class="cast-header">
-                <span class="cast-title">CAST LIST</span>
-                <button id="cast-close" class="cast-close-btn" aria-label="図鑑を閉じる">&times;</button>
-            </div>
-            <div id="cast-list" class="cast-list">
-                <!-- JSで動的に追加 -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Cast Detail Modal (独立した全画面モーダル) -->
-    <div id="cast-detail-modal" class="hidden" role="dialog" aria-modal="true" aria-label="仲間のプロフィール">
-        <div class="detail-modal-content">
-            <button id="detail-modal-close" class="detail-modal-close-btn" aria-label="図鑑に戻る">&times;</button>
-            <div id="detail-image" class="detail-image"></div>
-            <div id="detail-name" class="detail-name">Character Name</div>
-            <div id="detail-level" class="detail-level">Level X</div>
-            <div id="detail-desc" class="detail-desc">
-                南国のビーチで出会った女の子。<br>
-                マージすると更なる進化を遂げるかも！？
-            </div>
-            <div class="detail-links">
-                <!-- JSで動的に追加 -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Game Over Overlay -->
-    <div id="game-over" class="hidden">
-        <div class="game-over-content">
-            <div class="gameover-icon">NICE PLAY!</div>
-            <p class="subtitle">仲間があふれちゃった！次はどこまでいける？</p>
-            <div class="run-summary"><span>最大連鎖 <strong id="result-combo">0</strong></span><span>合体回数 <strong id="result-merges">0</strong></span></div>
-            <div class="result-card">
-                <div class="result-row">
-                    <span class="result-label">SCORE</span>
-                    <span id="final-score" class="result-value">0</span>
-                </div>
-                <div class="result-divider"></div>
-                <div class="result-row">
-                    <span class="result-label">BEST</span>
-                    <span id="highscore" class="result-value best">0</span>
-                </div>
-                <div class="result-divider"></div>
-                <div class="result-row">
-                    <span class="result-label">MAX LEVEL</span>
-                    <span id="final-max-level" class="result-value max-lv-value">-</span>
-                </div>
-                <div id="new-record" class="new-record hidden">NEW RECORD!</div>
-            </div>
-            <div class="share-buttons">
-                <button id="share-twitter" class="share-btn twitter">
-                    <span>Share on X</span>
-                </button>
-                <button id="share-line" class="share-btn line">
-                    <span>LINE</span>
-                </button>
-            </div>
-            <button id="continue-btn" class="continue-btn">
-                1回だけ復活する
+        <div id="next-preview">
+            <div class="up-next glass"><small>NEXT</small><span id="next-cat"></span></div>
+            <button class="action" id="hold-btn" title="キープ・交換（H）">
+                <span id="hold-cat"><svg aria-hidden="true"><use href="#swap"/></svg></span><small>HOLD</small><b id="hold-count">5</b>
             </button>
-            <div id="countdown-area" class="hidden">
-                <div class="spinner"></div>
-                <p>復活を準備中…</p>
+            <button class="action" id="reroll-btn" title="引き直す（R）">
+                <svg aria-hidden="true"><use href="#reroll"/></svg><small>REROLL</small><b id="reroll-count">5</b>
+            </button>
+            <button class="action" id="skip-bomb-btn" hidden><svg aria-hidden="true"><use href="#right"/></svg><small>ボムをパス</small></button>
+            <div id="selection" class="glass" hidden>
+                <span id="select-info"></span><button id="skill-execute-btn" class="primary">発動</button>
             </div>
-            <button id="restart-btn">もう一回あそぶ ↗</button>
         </div>
+        <button id="evolution-chart" class="glass" data-open="cast" aria-label="進化順とキャストを見る"></button>
     </div>
+</main>
+<dialog id="how" aria-labelledby="how-title">
+    <div class="sheet">
+        <header><h2 id="how-title">あそび方</h2><button class="close" aria-label="閉じる"><svg aria-hidden="true"><use href="#close"/></svg></button></header>
+        <div class="recipe"></div>
+        <div class="rules">
+            <h3>同じ玉をくっつけよう</h3>
+            <p>左右に動かし、指やマウスを離すと玉が落ちます。同じ玉がぶつかると、ひとつ上のレベルに進化。Lv.11同士を合わせると全消し＆スコア2倍！</p>
+            <h3>5連鎖でフィーバー</h3>
+            <p>2.4秒以内に次の合体を決めると連鎖。5連鎖目から、連鎖が続く間は合体の得点が2倍になります。</p>
+            <h3>困ったら HOLD と REROLL</h3>
+            <p>HOLDで手元の玉を保管・交換、REROLLで別の玉に引き直せます。それぞれ1ゲームに5回まで。</p>
+            <h3>ピンチを切り抜けよう</h3>
+            <p>ラインを超えて玉が止まったら、あと2投で解消しよう。ボムで盤面を揺らしたり、よしきの特殊玉で好きな玉を1つ消したりできます。キャストごとのスキルは図鑑で確認できます。</p>
+            <p class="keys">← → 移動　 Space 落下　 H キープ<br>R 引き直し　 Esc 一時停止<br>スキル中は ← → で移動、Space で選択、Enter で発動</p>
+        </div>
+        <button class="primary close">OK</button>
+    </div>
+</dialog>
 
-    <!-- Matter.js -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
-    <script src="js/objects.js"></script>
-    <script src="js/game.js?v=6"></script>
+<dialog id="cast" aria-labelledby="cast-title">
+    <div class="sheet">
+        <header><h2 id="cast-title">キャスト図鑑</h2><button class="close" aria-label="閉じる"><svg aria-hidden="true"><use href="#close"/></svg></button></header>
+        <div id="cast-list"></div>
+    </div>
+</dialog>
+
+<dialog id="detail" aria-labelledby="detail-title">
+    <div class="sheet">
+        <header><h2 id="detail-title">キャスト</h2><button class="close" aria-label="閉じる"><svg aria-hidden="true"><use href="#close"/></svg></button></header>
+        <div id="detail-image"></div>
+        <h3 id="detail-name"></h3>
+        <p id="detail-desc"></p>
+        <p id="detail-skill"></p>
+        <div id="detail-links"></div>
+    </div>
+</dialog>
+
+<dialog id="settings" aria-labelledby="settings-title">
+    <div class="sheet">
+        <header><h2 id="settings-title">設定</h2><button class="close" aria-label="閉じる"><svg aria-hidden="true"><use href="#close"/></svg></button></header>
+        <button class="choose-song" data-open="music"><svg aria-hidden="true"><use href="#note"/></svg><span class="track-name"></span><svg aria-hidden="true"><use href="#right"/></svg></button>
+        <button class="switch" data-pref="sound">サウンド</button>
+        <button class="switch" data-pref="music">BGM</button>
+        <button class="switch" data-pref="numbers">玉にレベルを表示</button>
+        <button class="switch" data-pref="video">スキル動画</button>
+        <button class="switch" data-pref="reducedMotion">動きをひかえめに</button>
+        <button class="primary close" id="resume-btn">閉じる</button>
+        <button class="subtle" id="quit-btn" data-open="quit"><svg aria-hidden="true"><use href="#home"/></svg>タイトルに戻る</button>
+    </div>
+</dialog>
+
+<dialog id="music" aria-labelledby="music-title">
+    <div class="sheet">
+        <header><h2 id="music-title">BGMを選ぶ</h2><button class="close" aria-label="閉じる"><svg aria-hidden="true"><use href="#close"/></svg></button></header>
+        <div id="playlist"></div>
+    </div>
+</dialog>
+
+<dialog id="quit" aria-labelledby="quit-title">
+    <div class="sheet">
+        <header><h2 id="quit-title">タイトルに戻る</h2><button class="close" aria-label="閉じる"><svg aria-hidden="true"><use href="#close"/></svg></button></header>
+        <p>プレイ中のゲームを終了します。ベストスコアは残ります。</p>
+        <button class="primary close">ゲームを続ける</button>
+        <button class="subtle" data-home>終了する</button>
+    </div>
+</dialog>
+
+<dialog id="game-over" aria-labelledby="game-over-title">
+    <div class="sheet">
+        <header><h2 id="game-over-title">GAME OVER</h2></header>
+        <p id="new-record" hidden>NEW RECORD!</p>
+        <div class="result-score"><small>SCORE</small><strong id="final-score">0</strong></div>
+        <div class="results">
+            <div><span>ベストスコア</span><b id="highscore"></b></div>
+            <div><span>最高レベル</span><b id="final-max-level"></b></div>
+            <div><span>最大連鎖</span><b id="result-combo"></b></div>
+            <div><span>合体回数</span><b id="result-merges"></b></div>
+        </div>
+        <button class="primary" id="continue-btn">1回だけ復活する</button>
+        <button id="restart-btn"><svg aria-hidden="true"><use href="#reroll"/></svg>もう一度あそぶ</button>
+        <button class="subtle" data-home><svg aria-hidden="true"><use href="#home"/></svg>タイトルに戻る</button>
+        <div class="share"><span>結果をシェア</span><a id="share-twitter" target="_blank" rel="noopener noreferrer">X</a><a id="share-line" target="_blank" rel="noopener noreferrer">LINE</a></div>
+    </div>
+</dialog>
+
+<script src="js/vendor/matter.min.js"></script>
+<script src="js/objects.js?v=2.0.0"></script>
+<script src="js/orbs.js?v=2.0.0"></script>
+<script src="js/round.js?v=2.0.0"></script>
+<script src="js/board.js?v=2.0.0"></script>
+<script src="js/game.js?v=2.0.0"></script>
 </body>
-
 </html>

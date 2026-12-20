@@ -292,7 +292,7 @@ def main():
         previous = next((x for x in old if x.get('@type') in ('BlogPosting', 'Article')), {})
         description = md.get('description') or md.get('og:description') or {
             'traveltest.html': 'とも旅ちゃんねるのお仕事のご依頼・店舗紹介・取材に関するご案内とお問い合わせ。',
-            'TomoGame_V1.0/index.html': 'Tomo Game - Tropical Merge Puzzle。ブラウザで楽しめるマージパズルゲーム。',
+            'TomoGame_V1.0/index.html': 'Tomo Game V2.0 - Tropical Magic。ブラウザで楽しめるマージパズルゲーム。',
             'VideoInstructionEditor.html': 'AI動画生成の指示書を編集するブラウザツール。シーン構成や動画指示を整理できます。',
             'website/memorylog/index.html': 'Tomo Travel Memories。とも旅の旅の記録を紹介します。',
         }.get(source, title)

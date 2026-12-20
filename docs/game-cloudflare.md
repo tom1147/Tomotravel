@@ -18,6 +18,12 @@ python scripts/build_game_cloudflare.py --output artifacts/cloudflare-game/relea
 
 Cloudflare Dashboard → Workers & Pages → tomo-travel-game → Create a new deployment → Production で、生成したフォルダを **folder** から選び、全ファイルのアップロード成功を確認して公開します。`file` から大きなZIPを選ぶと単一ファイルの上限にかかります。
 
+Wranglerで既存プロジェクトへ反映する場合は、空のフォルダにビルドしてから本番ブランチを明示します。
+
+```powershell
+npx wrangler pages deploy artifacts/cloudflare-game/release-YYYYMMDD-N --project-name tomo-travel-game --branch main
+```
+
 Direct Upload方式のため、GitHubへのpushだけではCloudflareのゲームは更新されません。Netlify本体は従来どおり自動更新されます。Cloudflareに公開後、開始・合体・音楽選択・動画素材・ホームへのリンクを確認してください。
 
 ## URL・サイト側の整合性
@@ -29,4 +35,4 @@ python scripts/build_seo.py
 python scripts/verify_seo.py
 ```
 
-最高記録と音量設定はブラウザの保存領域にあり、ドメインが変わるため旧URLから自動では引き継がれません。旧データ自体はブラウザに残ります。
+Cloudflare公開URLでの更新では、アプリIDと保存キーを維持するため、インストール済みのWebアプリ、最高記録、設定を引き継ぎます。旧ドメインに保存された記録は、ブラウザの保存領域が異なります。

@@ -1,88 +1,50 @@
-// Service Worker for Tomo Game PWA v6
-const CACHE_NAME = 'tomo-game-v6';
-const urlsToCache = [
-    './',
-    './index.html',
-    './style.css',
-    './style.css?v=6',
-    './tokens.css?v=6',
-    './js/game.js',
-    './js/game.js?v=6',
-    './js/objects.js',
-    './manifest.json',
-    './assets/tama1.png',
-    './assets/tama2.png',
-    './assets/tama3.png',
-    './assets/tama4.png',
-    './assets/tama5.png',
-    './assets/tama6.png',
-    './assets/tama7.png',
-    './assets/tama8.png',
-    './assets/tama9.png',
-    './assets/tama10.png',
-    './assets/tama11.png',
-    './assets/tama12.png',
-    './assets/bomb2.png',
-    './assets/beach_night_bg.png',
-    './assets/title.png',
-    './assets/icon512.png',
-    './assets/haa.jpg',
-    './assets/aya.png',
-    './assets/tomoend.png',
-    './assets/tomogame.png'
+// Tomo Game V2.0. Only the game shell and playable art are required offline.
+const CACHE = 'tomo-game-v2.0.0';
+const CORE = [
+    './index.html', './style.css?v=2.0.0', './manifest.json',
+    './assets/v2/icon192.png', './assets/v2/icon512.png',
+    './js/vendor/matter.min.js',
+    ...['objects','orbs','round','board','game'].map(file => './js/'+file+'.js?v=2.0.0'),
+    './assets/v2/nunito.woff2', './assets/v2/logo.webp',
+    './assets/v2/island.webp', './assets/v2/lagoon.webp','./assets/v2/bomb2.webp',
+    './assets/v2/haa.webp', './assets/v2/aya.webp', './assets/v2/tomoend.webp',
+    ...Array.from({length:12}, (_,i) => './assets/v2/tama'+(i+1)+'.webp')
 ];
 
-// インストール時にキャッシュ
-self.addEventListener('install', (event) => {
-    event.waitUntil(
-        caches.open(CACHE_NAME)
-            .then((cache) => {
-                // 個別にキャッシュ（一部失敗しても続行）
-                return Promise.allSettled(
-                    urlsToCache.map(url => cache.add(url).catch(err => {
-                        console.warn('Failed to cache:', url, err);
-                    }))
-                );
-            })
-    );
-    self.skipWaiting();
+self.addEventListener('install', event => {
+    event.waitUntil((async () => {
+        const cache = await caches.open(CACHE);
+        await cache.addAll(CORE.map(file => new Request(file, {cache:'reload'})));
+        await self.skipWaiting();
+    })());
 });
 
-// 古いキャッシュを削除
-self.addEventListener('activate', (event) => {
-    event.waitUntil(
-        caches.keys().then((cacheNames) => {
-            return Promise.all(
-                cacheNames.map((cacheName) => {
-                    if (cacheName.startsWith('tomo-game-') && cacheName !== CACHE_NAME) {
-                        return caches.delete(cacheName);
-                    }
-                })
-            );
-        })
-    );
-    self.clients.claim();
+self.addEventListener('activate', event => {
+    event.waitUntil((async () => {
+        const names = await caches.keys();
+        await Promise.all(names
+            .filter(name => name.startsWith('tomo-game-') && name !== CACHE)
+            .map(name => caches.delete(name)));
+        await self.clients.claim();
+    })());
 });
 
-// リクエスト時にネットワーク優先（キャッシュはフォールバック）
-self.addEventListener('fetch', (event) => {
-    // 動画ファイルはキャッシュしない（サイズが大きいため）
-    if (event.request.url.includes('.mp4') || event.request.url.includes('.mp3')) {
-        event.respondWith(fetch(event.request).catch(() => caches.match(event.request)));
-        return;
-    }
-
-    event.respondWith(
-        fetch(event.request)
-            .then((response) => {
-                if (response && response.status === 200 && response.type === 'basic') {
-                    const responseClone = response.clone();
-                    caches.open(CACHE_NAME).then((cache) => {
-                        cache.put(event.request, responseClone);
-                    });
-                }
-                return response;
-            })
-            .catch(() => caches.match(event.request))
-    );
+self.addEventListener('fetch', event => {
+    const req = event.request;
+    const url = new URL(req.url);
+    if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
+    const home = req.mode === 'navigate' &&
+        [self.registration.scope, new URL('index.html',self.registration.scope).href].includes(url.origin+url.pathname);
+    const key = home ? './index.html' : req;
+    if (!home && !CORE.some(path => new URL(path,self.registration.scope).href === req.url)) return;
+    event.respondWith((async () => {
+        const cache = await caches.open(CACHE);
+        try {
+            const response = await fetch(req,{cache:'no-cache'});
+            if (response.ok) return response;
+            return await cache.match(key) || response;
+        } catch {
+            return await cache.match(key) || Response.error();
+        }
+    })());
 });

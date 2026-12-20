@@ -1,31 +1,31 @@
 {
-    "name": "Tomo Game - Tropical Magic",
+    "name": "Tomo Game V2.0 - Tropical Magic",
     "short_name": "Tomo Game",
     "description": "トロピカルマージパズルゲーム",
     "start_url": "./index.html",
     "scope": "./",
     "id": "tomo-game",
     "display": "standalone",
-    "display_override": ["standalone", "fullscreen"],
+    "display_override": [
+        "standalone",
+        "fullscreen"
+    ],
     "orientation": "portrait",
-    "background_color": "#101b24",
-    "theme_color": "#101b24",
-    "categories": ["games", "entertainment"],
+    "background_color": "#111951",
+    "theme_color": "#111951",
+    "categories": [
+        "games",
+        "entertainment"
+    ],
     "icons": [
         {
-            "src": "assets/icon512.png",
+            "src": "assets/v2/icon512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any"
         },
         {
-            "src": "assets/icon512.png",
-            "sizes": "512x512",
-            "type": "image/png",
-            "purpose": "maskable"
-        },
-        {
-            "src": "assets/tama11.png",
+            "src": "assets/v2/icon192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any"

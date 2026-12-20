@@ -8,6 +8,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 GAME = ROOT / 'TomoGame_V1.0'
 OLD_URL = 'https://tomotravel-pm.com/tomogame_v1.0/'
+PRODUCTION_URL = 'https://tomo-travel-game.pages.dev/'
 
 
 def build(output, public_url):
@@ -21,8 +22,9 @@ def build(output, public_url):
     if output.exists() and any(output.iterdir()):
         raise ValueError('Output directory must be empty; existing files are never removed')
     output.mkdir(parents=True, exist_ok=True)
-    files = [GAME / name for name in ('index.html', 'style.css', 'tokens.css', 'manifest.json', 'sw.js', 'js/game.js', 'js/objects.js')]
-    files += sorted((GAME / 'assets').rglob('*'))
+    files = [GAME / name for name in ('index.html', 'style.css', 'tokens.css', 'manifest.json', 'sw.js')]
+    files += sorted(source for source in (GAME / 'js').rglob('*') if source.suffix in ('.js', '.txt'))
+    files += sorted(source for source in (GAME / 'assets').rglob('*') if source.suffix != '.md')
     count = 0
     for source in files:
         if not source.is_file():
@@ -34,16 +36,17 @@ def build(output, public_url):
         shutil.copy2(source, destination)
         count += 1
     html = (output / 'index.html').read_text(encoding='utf-8')
-    html = html.replace(OLD_URL, public_url)
+    html = html.replace(OLD_URL, public_url).replace(PRODUCTION_URL, public_url)
     html = html.replace('href="../index.html"', 'href="https://tomotravel-pm.com/"')
     html = html.replace('href="/favicon.ico" type="image/x-icon"', 'href="assets/icon512.png" type="image/png"')
     (output / 'index.html').write_text(html, encoding='utf-8')
-    code = (output / 'js/game.js').read_text(encoding='utf-8').replace(OLD_URL, public_url)
+    code = (output / 'js/game.js').read_text(encoding='utf-8').replace(OLD_URL, public_url).replace(PRODUCTION_URL, public_url)
     (output / 'js/game.js').write_text(code, encoding='utf-8')
     (output / '_headers').write_text(
         '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n'
         '/\n  Cache-Control: no-cache\n/index.html\n  Cache-Control: no-cache\n'
         '/sw.js\n  Cache-Control: no-cache\n/js/*\n  Cache-Control: no-cache\n'
+        '/style.css\n  Cache-Control: no-cache\n/manifest.json\n  Cache-Control: no-cache\n'
         '/assets/*\n  Cache-Control: public, max-age=86400\n', encoding='utf-8')
     (output / '404.html').write_text(
         '<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'

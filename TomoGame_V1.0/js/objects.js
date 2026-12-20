@@ -1,14 +1,4 @@
-/**
- * オブジェクト定義ファイル
- * 
- * 🔧 カスタマイズ方法:
- * - 絵文字を変更: emoji プロパティを編集
- * - 画像に変更: image プロパティにURLを設定
- * - サイズ調整: radius プロパティを編集
- * 
- * Tomo Game - Tropical Night Edition
- */
-
+// Tomo Game V2.0 — 進化順、特殊玉、楽曲。半径は盤面座標で指定。
 const CAT_OBJECTS = [
     // 南国テーマのカラーパレット
     // image プロパティがあれば画像を表示、なければ絵文字を表示
@@ -16,7 +6,7 @@ const CAT_OBJECTS = [
         level: 1,
         name: 'さかしん(Sakashin)',
         emoji: '🌴',
-        image: './assets/tama1.png',
+        image: 'assets/v2/tama1.webp',
         radius: 25,
         color: '#1a4d7c',
         score: 1,
@@ -30,7 +20,7 @@ const CAT_OBJECTS = [
         level: 2,
         name: '30番(No.30)',
         emoji: '🌊',
-        image: './assets/tama2.png',
+        image: 'assets/v2/tama2.webp',
         radius: 35,
         color: '#0d6b8a',
         score: 3,
@@ -44,7 +34,7 @@ const CAT_OBJECTS = [
         level: 3,
         name: 'アマラ(Amara)',
         emoji: '🐚',
-        image: './assets/tama3.png',
+        image: 'assets/v2/tama3.webp',
         radius: 46,
         color: '#0a8b8b',
         score: 6,
@@ -57,7 +47,7 @@ const CAT_OBJECTS = [
         level: 4,
         name: 'アヤ(Aya)',
         emoji: '🌺',
-        image: './assets/tama4.png',
+        image: 'assets/v2/tama4.webp',
         radius: 56,
         color: '#ff6b9d',
         score: 10,
@@ -70,7 +60,7 @@ const CAT_OBJECTS = [
         level: 5,
         name: 'エムジェイ(MJ)',
         emoji: '🥥',
-        image: './assets/tama5.png',
+        image: 'assets/v2/tama5.webp',
         radius: 66,
         color: '#8b6914',
         score: 15,
@@ -84,7 +74,7 @@ const CAT_OBJECTS = [
         level: 6,
         name: 'ネコ(My Cat)',
         emoji: '🏄',
-        image: './assets/tama6.png',
+        image: 'assets/v2/tama6.webp',
         radius: 81,
         color: '#00a8cc',
         score: 21,
@@ -95,7 +85,7 @@ const CAT_OBJECTS = [
         level: 7,
         name: 'ローズ(ROSE)',
         emoji: '🤿',
-        image: './assets/tama7.png',
+        image: 'assets/v2/tama7.webp',
         radius: 93,
         color: '#006994',
         score: 28,
@@ -109,7 +99,7 @@ const CAT_OBJECTS = [
         level: 8,
         name: 'ネコ(My Cat)',
         emoji: '⛵',
-        image: './assets/tama8.png',
+        image: 'assets/v2/tama8.webp',
         radius: 105,
         color: '#1e3a5f',
         score: 36,
@@ -120,7 +110,7 @@ const CAT_OBJECTS = [
         level: 9,
         name: 'ハァ（Ha）',
         emoji: '🌙',
-        image: './assets/tama9.png',
+        image: 'assets/v2/tama9.webp',
         radius: 112,
         color: '#2d1b4e',
         score: 45,
@@ -134,7 +124,7 @@ const CAT_OBJECTS = [
         level: 10,
         name: 'アヤ(Aya)',
         emoji: '🌟',
-        image: './assets/tama10.png',
+        image: 'assets/v2/tama10.webp',
         radius: 124,
         color: '#ffd700',
         score: 55,
@@ -148,7 +138,7 @@ const CAT_OBJECTS = [
         level: 11,
         name: 'とも(Tomo)',
         emoji: '👑',
-        image: './assets/tama11.png',
+        image: 'assets/v2/tama11.webp',
         radius: 142,
         color: '#ff8c42',
         score: 100,
@@ -166,7 +156,7 @@ const DROPPABLE_MAX_LEVEL = 5;
 const BOMB_OBJECT = {
     name: 'ボムボム',
     emoji: '💣',
-    image: './assets/bomb2.png',
+    image: 'assets/v2/bomb2.webp',
     radius: 45,
     color: '#2d2d2d',
     isBomb: true,
@@ -179,7 +169,7 @@ const BOMB_CHANCE = 0.05;
 const TAMA12_OBJECT = {
     name: 'よしき(Yoshiki)',
     emoji: '🎸',
-    image: './assets/tama12.png',
+    image: 'assets/v2/tama12.webp',
     radius: 40,
     color: '#800080',
     isYoshiki: true, // 特殊フラグ
@@ -254,48 +244,3 @@ const BGM_LIST = [
     { name: '夜の猫(BGM)', file: './assets/sounds/bgm_026.mp3' },
     { name: '星降るセブの夜に…', file: './assets/sounds/BGM_038.mp3' },
 ];
-
-// 設定
-const CONFIG = {
-    useImage: false,
-    imageBasePath: './assets/cats/',
-};
-
-/**
- * レベルからオブジェクト情報を取得
- */
-function getCatByLevel(level) {
-    return CAT_OBJECTS.find(cat => cat.level === level) || CAT_OBJECTS[0];
-}
-
-/**
- * ランダムな落下用猫を取得（レベル1〜5）
- */
-function getRandomDroppableCat() {
-    const level = Math.floor(Math.random() * DROPPABLE_MAX_LEVEL) + 1;
-    return getCatByLevel(level);
-}
-
-/**
- * 進化チャートを描画
- */
-function renderEvolutionChart() {
-    const chart = document.getElementById('evolution-chart');
-    if (!chart) return;
-
-    const items = CAT_OBJECTS.map((cat, index) => {
-        let content;
-        if (cat.image) {
-            content = `<img src="${cat.image}" alt="${cat.name}" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">`;
-        } else {
-            content = cat.emoji;
-        }
-        const item = `<div class="evo-item" title="Lv.${cat.level} ${cat.name}">${content}</div>`;
-        const arrow = index < CAT_OBJECTS.length - 1 ? '<span class="evo-arrow">→</span>' : '';
-        return item + arrow;
-    });
-
-    chart.innerHTML = items.join('');
-}
-
-// チャート描画は game.js の initEvolutionChart() で行うため、ここでは自動描画しない

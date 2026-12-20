@@ -16,7 +16,7 @@ class GamePackageTests(unittest.TestCase):
         self.root = Path(self.temp.name) / 'source'
         self.game = self.root / 'TomoGame_V1.0'
         self.game.mkdir(parents=True)
-        for name in ['style.css', 'tokens.css', 'manifest.json', 'sw.js', 'js/game.js', 'js/objects.js', 'assets/icon512.png']:
+        for name in ['style.css', 'tokens.css', 'manifest.json', 'sw.js', 'js/game.js', 'js/objects.js', 'js/orbs.js', 'js/round.js', 'js/board.js', 'js/vendor/matter.min.js', 'js/vendor/Matter-LICENSE.txt', 'assets/icon512.png', 'assets/v2/artwork.md']:
             target = self.game / name
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text('fixture', encoding='utf-8')
@@ -45,6 +45,9 @@ class GamePackageTests(unittest.TestCase):
         self.assertIn(self.url, (self.output / 'js/game.js').read_text())
         self.assertTrue((self.output / '404.html').is_file())
         self.assertFalse((self.output / '.hallmark').exists())
+        self.assertFalse((self.output / 'assets/v2/artwork.md').exists())
+        for asset in ['js/orbs.js', 'js/round.js', 'js/board.js', 'js/vendor/matter.min.js', 'js/vendor/Matter-LICENSE.txt']:
+            self.assertTrue((self.output / asset).is_file(), asset)
         self.assertNotIn('main site', html)
 
     def test_existing_output_is_preserved(self):
