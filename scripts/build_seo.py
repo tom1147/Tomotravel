@@ -202,8 +202,10 @@ def faq_node(text, url):
 
 def breadcrumbs(text, url, title):
     """The same trail the reader sees; the last item carries the page's own title."""
-    trail = re.search(r'<nav class="travel-breadcrumb"[^>]*>(.*?)</nav>', text, re.S)
+    trail = re.search(r'<nav class="(?:travel-breadcrumb|breadcrumbs)"[^>]*>(.*?)</nav>', text, re.S)
     rows = [(text_content(label), urljoin(ORIGIN, html.unescape(href))) for href, label in re.findall(r'<a href="([^"]+)">(.*?)</a>', trail[1], re.S)] if trail else [('ホーム', ORIGIN + '/')]
+    if rows[0][1] != ORIGIN + '/':
+        rows.insert(0, ('ホーム', ORIGIN + '/'))
     rows.append((title, url))
     return {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': name, 'item': link} for i, (name, link) in enumerate(rows)
@@ -276,7 +278,7 @@ def directory_page(records):
     url, title = ORIGIN + '/sitemap', 'サイトマップ | ' + NAME
     graph = common_nodes() + [{'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': title, 'inLanguage': 'ja', 'isPartOf': {'@id': ORIGIN + '/#website'}, 'breadcrumb': {'@id': url + '#breadcrumb'}},
                               breadcrumbs(body, url, 'サイトマップ')]
-    write_text(ROOT / 'sitemap.html', site_page(path='/sitemap', title=name, description='とも旅ちゃんねるの全ページの一覧。旅先ガイド、KTV・JTVマップ、動画、旅行記、ゲームを分類から探せます。', body=body, kind='directory', words=t, schema=graph))
+    write_text(ROOT / 'sitemap.html', site_page(path='/sitemap', title=name, description='とも旅ちゃんねるの全ページの一覧。旅先ガイド、KTV・JTVマップ、動画、旅行記、ゲームを分類から探せます。', body=body, kind='directory', words=t, schema=graph, look='cinema'))
     # Page names double as link text here, so their English comes from the pages' own dictionaries.
     english = {}
     for r in records:

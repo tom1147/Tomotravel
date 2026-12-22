@@ -1,7 +1,8 @@
-"""Build every page that is not a travel story, from one set of data and one design.
+"""Build the pages that are not travel stories.
 
-Home, destination guides, answer pages, profile, enquiry page, KTV map and shop pages,
-video directory and watch pages, 404, and the static English versions.
+Generated in full: destination guides, answer pages, profile, enquiry page, video directory and
+watch pages, privacy policy, 404, and the static English versions.
+Written by hand, with only marked parts filled in here: index.html and ktv/*.html.
 Run after build_travel_articles.py and before build_seo.py.
 """
 from __future__ import annotations
@@ -17,10 +18,12 @@ from audit_seo import ORIGIN, ROOT
 from build_travel_articles import (NO_HUB, SERIES, SERIES_EN, TITLES, card, duration_clock, hero, hub_url, japan_date, load_rows,
                                    route, seconds_of, series_order, series_rows, title_of, trip_time)
 from guide_content import CITY, GUIDES
-from ktv_content import DETAIL, MAP, SHOPS
+from ktv_content import DETAIL, SHOPS
 from prep_content import BEFORE, BOOKING, ENTRY, GEAR, PACK
 from site_files import write_text
-from site_shell import CHANNEL, CITIES, I18N_VERSION, UPDATED, Words, X_ACCOUNT, esc, footer, header, page, plain, save_words, styles, title_html
+import site_shell
+from site_shell import CHANNEL, CITIES, UPDATED, VERSION, Words, X_ACCOUNT, esc, plain, save_words, title_html
+from translate_html import english
 
 ROWS = load_rows()
 BY_SLUG = {r['slug']: r for r in ROWS}
@@ -33,6 +36,12 @@ CITY_NAME = {k: (ja, en) for k, ja, en in CITIES}
 ENGLISH = {'/ktv/indexktv': '/en/ktv/', '/ktv/charm': '/en/ktv/charm', '/ktv/lex': '/en/ktv/lex', '/ktv/newkaimoana': '/en/ktv/newkaimoana',
            **{'/guide/' + g['slug']: '/en/guide/' + g['slug'] for g in GUIDES if g.get('english')}}
 CARD_SIZES = '(min-width:1100px) 360px, (min-width:650px) 46vw, 92vw'
+
+
+HEAD_SIZES = '(min-width:1000px) 62vw, 100vw'
+# The word set in gold in each guide's heading.
+GOLD = {'manila-airport-to-malate': ('マラテ', 'Malate'), 'malate-safety': ('治安', 'safe'), 'malate-ktv-price': ('料金', 'prices'), 'cebu-jtv-price': ('料金', 'prices'),
+        'philippines-election-liquor-ban': ('禁酒令', 'liquor ban'), 'pattaya-koh-larn': ('ラン島', 'Koh Larn'), 'ho-chi-minh-nightlife': ('夜の街', 'at night'), 'solo-travel-costs': ('実費', 'really cost')}
 
 
 # ---- small pieces -----------------------------------------------------------
@@ -90,6 +99,28 @@ def heading(t, title, more=None):
     return f'<div class="section-head"><h2{f" id={chr(34)}{title[2]}{chr(34)}" if len(title) > 2 else ""}>{t(title[0], title[1])}</h2>{link}</div>'
 
 
+def opening(t, trail, title, inner='', *, photo='', script='', cls=''):
+    """The top of a page: heading on the left, photo fading in from the right, a handwritten line on it."""
+    note = f'<p class="cine-script">{script}</p>' if script else ''
+    return (f'<header class="cine-head {"has-photo" if photo else ""} {cls}">{f"<div class={chr(34)}cine-photo{chr(34)}>{photo}</div>" if photo else ""}'
+            f'<div class="travel-shell">{crumbs(t, *trail)}<h1>{title}</h1>{inner}</div>{note}</header>')
+
+
+def page(*, body, **kw):
+    """The black-and-gold frame. Everything below the opening hangs on the home page's golden line."""
+    top, mark, rest = body.partition('</header>')
+    if mark and 'story-section' in rest or 'class="band' in rest:
+        rest = re.sub(r'<section class="(band|story-section)', r'<section class="\1 journey-stage', rest)
+        parts = rest.split(' journey-stage')
+        for i in range(1, len(parts)):
+            parts[i], n = re.subn(r'(<h2\b[^>]*>)', r'\1<span class="journey-marker" aria-hidden="true"></span>', parts[i], count=1)
+            assert n, 'A section of the golden line needs a heading: ' + parts[i][:80]
+        rest = ' journey-stage'.join(parts)
+        body = f'{top}{mark}\n<div class="cine-atlas" id="journey-atlas"><svg class="journey-route" aria-hidden="true"><path></path></svg>{rest}</div>'
+        kw['head'] = kw.get('head', '') + f'<script src="/assets/home-journey.js?v={VERSION}" defer></script>'
+    return site_shell.page(body=body, look='cinema', **kw)
+
+
 def story_cards(rows):
     return '<div class="article-grid">' + ''.join(card(r, cls='teaser-card') for r in rows) + '</div>'
 
@@ -145,12 +176,14 @@ def alternates(path):
     return {'ja': path, 'en': ENGLISH[path]} if path in ENGLISH else None
 
 
-def split_title(t, title):
-    """'Main｜detail' as a heading with a smaller second line."""
-    def two(text, mark):
+def split_title(t, title, gold=('', '')):
+    """'Main｜detail' as a heading with a smaller second line; `gold` is the word set in gold."""
+    def two(text, mark, word):
         main, _, sub = text.partition(mark)
+        assert word in main, (word, main)
+        main = main.replace(word, f'<span class="gold">{word}</span>', 1) if word else main
         return main + (f'<span class="h1-sub">{sub[:1].upper() + sub[1:]}</span>' if sub else '')
-    return t(two(title[0], '｜'), two(title[1], ': '))
+    return t(two(title[0], '｜', gold[0]), two(title[1], ': ', gold[1]))
 
 
 # ---- home ----------------------------------------------------------------------
@@ -177,30 +210,9 @@ def city_cards(t):
     for key, ja, en in CITIES:
         c = CITY[key]
         count = sum(c['match'](r['slug']) for r in ROWS)
-        out += (f'<a class="city-card" href="/guide/{key}">{pic(c["image"], "", sizes="(min-width:1100px) 240px, (min-width:650px) 46vw, 92vw")}'
-                f'<span class="city-name"><b>{t(ja, en)}</b><small>{t(f"旅行記{count}本", f"{count} stories")}</small></span></a>')
+        out += (f'<a class="city-card" href="/guide/{key}"><span class="country-picture">{pic(c["image"], "", sizes="(min-width:1100px) 240px, (min-width:650px) 46vw, 92vw")}<span class="country-script" lang="en" translate="no">{en.removesuffix(" City")}</span></span>'
+                f'<b><span>{t(ja, en)}</span><i aria-hidden="true">›</i></b><small>{t(f"旅行記{count}本", f"{count} stories")}</small></a>')
     return f'<div class="city-grid">{out}</div>'
-
-
-def home():
-    t = Words('ja')
-    count, hours, countries, trips = archive_facts()
-    latest = sorted([r for r in ROWS if r.get('uploadDate') and hero(r)], key=lambda r: r['uploadDate'], reverse=True)[:3]
-    questions = rows_list(t, [('/guide/' + s, t(*q), t(*a)) for s, q, a in QUESTIONS], 'answer-rows')
-    vid = 'uf67dP5Cg70'
-    ktv = ''.join(f'<li><a href="{s["page"]}"{EXTERNAL if s.get("external") else ""}><b lang="en">{s["name"]}</b><span>{t("休業中", "Closed") if s.get("closed") else t(s["set"][0] + "ペソ", s["set"][1] + " pesos")}</span></a></li>' for s in SHOPS if not s.get('external'))
-    body = f'''<section class="hero theme-night"><picture><source media="(max-width: 560px)" srcset="/images/home/hero-night-phone.webp" width="900" height="1125"><img class="hero-photo" src="{HERO}" width="1672" height="941" alt="" fetchpriority="high" decoding="async"></picture><div class="travel-shell hero-copy"><h1>{t("東南アジアの<br>一人旅を動画で。", "Solo travel in Southeast Asia,<br>on video.")}</h1><p>{t("タイ、ベトナム、フィリピン。払った金額も、うまくいかなかった夜も、そのまま残しています。", "Thailand, Vietnam, the Philippines. What I paid and what went wrong, all on record.")}</p><p class="hero-links"><a class="btn btn-main" href="#destinations">{t("旅先から探す", "Browse destinations")}</a><a class="btn btn-line" href="/ktv/indexktv">{t("マニラのKTVマップ", "Manila KTV map")}</a></p></div></section>
-<section class="band travel-shell" id="destinations" aria-labelledby="destinations-title">{heading(t, ("どこへ行きますか", "Where are you going?", "destinations-title"), ("/guide/", ("旅先ガイドの一覧", "All guides")))}{city_cards(t)}</section>
-<section class="band travel-shell questions" aria-labelledby="questions-title">{heading(t, ("よく調べられること", "What people look up", "questions-title"))}{questions}<p class="fine">{t("金額は、訪れたときに払った額や案内された額です。くわしい条件は各ページに書いています。", "Amounts are what I paid or was quoted at the time. Each page gives the details.")}</p></section>
-<section class="band travel-shell" id="travel" aria-labelledby="latest-title">{heading(t, ("新着の旅行記", "Latest stories", "latest-title"), ("/blog", (f"{count}本すべて見る", f"See all {count}")))}{story_cards(latest)}</section>
-<section class="band theme-night night-band" id="videos" aria-labelledby="night-title"><div class="travel-shell night-grid"><div>{player(t, vid, "ktv/photos/charm-stage.webp", t.attr("ステージとソファ席を見渡せるCharm Music Loungeの店内", "Charm Music Lounge: the stage and sofa seats"))}</div><div class="night-copy"><h2 id="night-title">{t("マラテの夜を、入る前に知る", "Know Malate’s nightlife before you go in")}</h2><p>{t("KTVとJTVの場所、料金、店内の様子を、地図と動画で比べられます。", "Compare KTVs and JTVs by location, price and atmosphere, on a map and on video.")}</p><ul class="mini-prices">{ktv}</ul><p class="hero-links"><a class="btn btn-main" href="/ktv/indexktv">{t("地図と料金表を見る", "See the map and prices")}</a><a class="btn btn-line" href="/videos/">{t("動画の一覧", "All videos")}</a></p></div></div></section>
-<section class="band travel-shell about-band" id="about" aria-labelledby="about-title"><img src="/images/tomoicon-192.webp" width="160" height="160" alt="{t.attr("ともの似顔絵アイコン", "Tomo’s portrait icon")}" loading="lazy" decoding="async"><div><h2 id="about-title">{t("ともです。一人で旅をしています。", "I’m Tomo. I travel alone.")}</h2><p>{t("英語は得意ではありません。単語と身振りで何とかしながら、タイ、ベトナム、フィリピン、日本を歩いてきました。", "My English isn’t great. I get by on single words and gestures, and that has taken me around Thailand, Vietnam, the Philippines and Japan.")}</p><dl class="figures"><div><dt>{t("旅行記", "Stories")}</dt><dd>{t(f"{count}本", str(count))}</dd></div><div><dt>{t("動画", "Video")}</dt><dd>{t(f"約{hours}時間", f"About {hours} hours")}</dd></div><div><dt>{t("旅した国", "Countries")}</dt><dd>{t(f"{countries}か国", str(countries))}</dd></div></dl><p><a class="text-link" href="/about">{t("プロフィールと、記事の作り方", "Profile, and how the stories are made")}</a></p></div></section>
-<section class="band contact-band" id="contact" aria-labelledby="contact-title"><div class="travel-shell contact-grid"><div><h2 id="contact-title">{t("お仕事のご依頼、お問い合わせ", "Work with me, or get in touch")}</h2><p>{t("店舗の動画取材と、Webサイトの制作を受けています。記事の内容についてのご連絡も、こちらからどうぞ。", "I film venues and build websites. Questions about an article are welcome here too.")}</p>{enquiry_paths(t)}</div>{contact_form(t, subject=("ご用件", "What is this about?"), message=("ご相談の内容をお書きください", "Tell me what you need"))}</div></section>
-<section id="thank-you-page" class="band travel-shell thank-you" hidden><h2 tabindex="-1">{t("お問い合わせを受け付けました", "Your message has been received")}</h2><p>{t("内容を確認して、メールでお返事します。", "I will read it and reply by email.")}</p><p><a class="btn btn-main" href="/">{t("トップへ戻る", "Back to the home page")}</a></p></section>'''
-    title = t('東南アジア一人旅の動画と実費｜マニラ・セブ・ホーチミン・パタヤ', 'Solo travel in Southeast Asia: videos and real costs from Manila, Cebu, Ho Chi Minh City and Pattaya')
-    desc = 'タイ、ベトナム、フィリピンの一人旅を、本人が撮った動画と記事で紹介。空港からの移動、治安、食事、KTV・JTVの料金まで、実際に払った金額で確かめられます。'
-    save('index.html', page(path='/', title=title, description=desc, body=body, mood='day', header_mood='night', image=HERO, kind='home', words=t, modified=UPDATED,
-                            head=f'<link rel="preload" as="image" href="{HERO}" media="(min-width: 561px)" fetchpriority="high"><link rel="preload" as="image" href="/images/home/hero-night-phone.webp" media="(max-width: 560px)" fetchpriority="high">'), t)
 
 
 # ---- guides ---------------------------------------------------------------------
@@ -259,7 +271,8 @@ def guide_page(g, lang='ja'):
     contents_html = contents(t, toc)
     toc_title = t('このページの内容', 'On this page')
     label, value = g['asof']
-    markup = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, *trail)}<div class="guide-opening"><div><h1>{split_title(t, g["title"])}</h1><ul class="guide-meta"><li><span>{t(*label)}</span><b>{t(*value)}</b></li><li><span>{t("書いた人", "Written by")}</span><b><a href="/about">{t("とも", "Tomo")}</a></b></li></ul></div><figure>{pic(g["image"], "", sizes="(min-width:1100px) 460px, 94vw", eager=True)}</figure></div></div></header>
+    meta = f'<ul class="guide-meta"><li><span>{t(*label)}</span><b>{t(*value)}</b></li><li><span>{t("書いた人", "Written by")}</span><b><a href="/about">{t("とも", "Tomo")}</a></b></li></ul>'
+    markup = f'''{opening(t, trail, split_title(t, g["title"], GOLD[g["slug"]]), meta, photo=pic(g["image"], "", sizes=HEAD_SIZES, eager=True))}
 <div class="reading-grid travel-shell"><article class="story-prose guide-prose"><section class="answers" aria-labelledby="answers-title"><h2 id="answers-title">{t("先に答え", "The short answer")}</h2><ul>{answers}</ul></section><details class="mobile-contents"><summary>{toc_title}</summary><ol>{contents_html}</ol></details>{body}<section class="story-guides"><h2>{t("次に調べること", "Look up next")}</h2>{related}</section>{author_box(t)}</article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="{t.attr("このページの内容", "On this page")}"><h2>{toc_title}</h2><ol>{contents_html}</ol></nav></div></aside></div>
 <section class="band travel-shell" aria-labelledby="stories-title">{heading(t, ("もとになった旅行記", "The stories behind this page", "stories-title"), ("/blog", ("すべての旅行記", "All stories")))}{english_cards(t, [BY_SLUG[s] for s in g["articles"]]) if lang == "en" else story_cards([BY_SLUG[s] for s in g["articles"]])}</section>'''
     file = path.lstrip('/') + '.html'
@@ -308,7 +321,9 @@ def city_page(key):
         night = f'<section class="band theme-night night-band" aria-labelledby="night-title"><div class="travel-shell">{heading(t, (*c["night_title"], "night-title"))}<p class="band-lead">{t(*c["night_lead"])}</p>{rows_list(t, items, "answer-rows")}{extra}</div></section>'
     seconds = sum(seconds_of(r.get('duration')) for r in rows)
     anchor = key if key != 'pattaya' else 'thailand'
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("/guide/", "旅先ガイド", "Guides"), ("", ja, en))}<div class="guide-opening is-city"><div><h1>{split_title(t, c["title"])}</h1><p class="guide-lead">{t(*c["lead"])}</p><ul class="guide-meta"><li><span>{t("旅行記", "Stories")}</span><b>{t(f"{len(rows)}本", str(len(rows)))}</b></li><li><span>{t("動画", "Video")}</span><b>{t(f"約{max(1, round(seconds / 3600))}時間", f"About {max(1, round(seconds / 3600))} hours" if seconds > 5400 else "About 1 hour")}</b></li></ul></div><figure>{pic(c["image"], t.attr(*c["alt"]), sizes="(min-width:1100px) 620px, 94vw", eager=True)}<figcaption>{t(*c["alt"])}</figcaption></figure></div></div></header>
+    lead = (f'<p class="guide-lead">{t(*c["lead"])}</p><ul class="guide-meta"><li><span>{t("旅行記", "Stories")}</span><b>{t(f"{len(rows)}本", str(len(rows)))}</b></li>'
+            f'<li><span>{t("動画", "Video")}</span><b>{t(f"約{max(1, round(seconds / 3600))}時間", f"About {max(1, round(seconds / 3600))} hours" if seconds > 5400 else "About 1 hour")}</b></li></ul>')
+    body = f'''{opening(t, [("/guide/", "旅先ガイド", "Guides"), ("", ja, en)], split_title(t, c["title"], (ja, en)), lead, photo=pic(c["image"], t.attr(*c["alt"]), sizes=HEAD_SIZES, eager=True), script=f'<span lang="en" translate="no">{en.removesuffix(" City")}</span>', cls="is-city")}
 <section class="band travel-shell" aria-labelledby="first-title">{heading(t, ("行く前に調べること", "Look up before you go", "first-title"))}{day}</section>{night}
 <section class="band travel-shell" aria-labelledby="latest-title">{heading(t, (f"{ja}の新しい旅行記", f"Latest stories from {en}", "latest-title"), (f"/videos/#{anchor}", ("動画で見る", "Watch the videos")))}{story_cards(newest)}</section>
 <section class="band travel-shell" aria-labelledby="all-title">{heading(t, ("旅ごとに読む", "Read trip by trip", "all-title"))}{series_lists(t, rows)}</section>'''
@@ -319,8 +334,14 @@ SHORT = {s: a for s, _, a in QUESTIONS}
 SHORT['travel-prep'] = ('持ち物、予約、入国の申請', 'Gear, booking, entry forms')
 
 
+def night_photo():
+    """The night sky of the home page."""
+    return f'<img src="{HERO}" width="1672" height="941" alt="" fetchpriority="high" decoding="async">'
+
+
 def guide_index():
     t = Words('ja')
+    lead = f'<p class="guide-lead">{t("自分で歩いて払った記録から、旅の前に知りたいことを街ごと、質問ごとにまとめました。", "What you want to know before a trip, by city and by question, from places I walked and prices I paid.")}</p>'
     groups = ''
     for mood, title in [('day', ('移動、治安、お金', 'Getting around, safety, money')), ('night', ('夜の街', 'Nights out'))]:
         items = [('/guide/' + g['slug'], t(*g['short']), t(*SHORT[g['slug']])) for g in GUIDES if g['mood'] == mood]
@@ -328,7 +349,7 @@ def guide_index():
             items.append(('/guide/travel-prep', t('旅の準備', 'Before you go'), t(*SHORT['travel-prep'])))
         inner = f'{heading(t, (*title, mood + "-title"))}{rows_list(t, items, "answer-rows")}'
         groups += f'<section class="band {"theme-night night-band" if mood == "night" else "travel-shell"}" aria-labelledby="{mood}-title">{f"<div class={chr(34)}travel-shell{chr(34)}>{inner}</div>" if mood == "night" else inner}</section>'
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("", "旅先ガイド", "Guides"))}<h1>{t("旅先ガイド", "Guides")}</h1><p class="guide-lead">{t("自分で歩いて払った記録から、旅の前に知りたいことを街ごと、質問ごとにまとめました。", "What you want to know before a trip, by city and by question, from places I walked and prices I paid.")}</p></div></header>
+    body = f'''{opening(t, [("", "旅先ガイド", "Guides")], t('<span class="gold">旅先</span>ガイド', "Guides"), lead, photo=night_photo(), script=t("旅で出会う、<br>もうひとつの世界。", "Another world,<br>met on the road."), cls="is-night")}
 <section class="band is-first travel-shell" aria-labelledby="city-title">{heading(t, ("街から選ぶ", "Choose a city", "city-title"))}{city_cards(t)}</section>{groups}'''
     save('guide/index.html', page(path='/guide/', title=t('旅先ガイド｜マニラ・セブ・ホーチミン・ハノイ・パタヤの一人旅', 'Guides: solo travel in Manila, Cebu, Ho Chi Minh City, Hanoi and Pattaya'),
                                   description='マニラ、セブ、ホーチミン、ハノイ、パタヤの一人旅ガイド。空港からの移動、治安、旅の費用、KTV・JTVの料金を、実際に払った金額をもとにまとめています。',
@@ -363,7 +384,8 @@ def prep_page():
                   [[a, b, c, d, f'<a href="{u}"{EXTERNAL}>{n} ↗</a>'] for a, b, c, d, u, n in ENTRY])
     steps = '<ol class="steps">' + ''.join(f'<li><div>{t(*b)}</div></li>' for b in BEFORE) + '</ol>'
     toc = contents(t, [('preparation', t('出発前にすること', 'Before you leave')), ('entry', t('国ごとの入国手続き', 'Entry forms by country')), ('equipment', t('持っていく物', 'What I pack')), ('booking', t('予約に使うサイト', 'Sites I book with'))])
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("/guide/", "旅先ガイド", "Guides"), ("", "旅の準備", "Before you go"))}<h1>{t("東南アジア一人旅の準備", "Preparing for a solo trip in Southeast Asia")}</h1><p class="guide-lead">{t("配車アプリの登録、入国の電子申請、持ち物、予約。毎回していることを順番に並べました。", "Ride apps, electronic entry forms, packing and booking: what I do every time, in order.")}</p><ul class="guide-meta"><li><span>{t("入国手続きを確認した日", "Entry rules checked")}</span><b>{t("2026年12月22日", "December 22, 2026")}</b></li><li><span>{t("書いた人", "Written by")}</span><b><a href="/about">{t("とも", "Tomo")}</a></b></li></ul></div></header>
+    lead = f'''<p class="guide-lead">{t("配車アプリの登録、入国の電子申請、持ち物、予約。毎回していることを順番に並べました。", "Ride apps, electronic entry forms, packing and booking: what I do every time, in order.")}</p><ul class="guide-meta"><li><span>{t("入国手続きを確認した日", "Entry rules checked")}</span><b>{t("2026年12月22日", "December 22, 2026")}</b></li><li><span>{t("書いた人", "Written by")}</span><b><a href="/about">{t("とも", "Tomo")}</a></b></li></ul>'''
+    body = f'''{opening(t, [("/guide/", "旅先ガイド", "Guides"), ("", "旅の準備", "Before you go")], t('東南アジア一人旅の<span class="gold">準備</span>', '<span class="gold">Preparing</span> for a solo trip in Southeast Asia'), lead, photo=pic("images/travel/manila3-01/scene-01.webp", "", sizes=HEAD_SIZES, eager=True))}
 <div class="reading-grid travel-shell"><article class="story-prose guide-prose"><p class="pr-disclosure"><span>PR</span><b>{t("このページには広告リンクが含まれます。", "This page contains advertising links.")}</b></p><details class="mobile-contents"><summary>{t("このページの内容", "On this page")}</summary><ol>{toc}</ol></details>
 <section class="story-section" id="preparation"><h2>{t("出発前にすること", "Before you leave")}</h2>{steps}</section>
 <section class="story-section" id="entry"><h2>{t("国ごとの入国手続き", "Entry forms by country")}</h2>{entry}<p class="guide-note">{t("手続きは変わることがあります。出発の前に、必ず公式サイトで確かめてください。どれも無料なので、料金を求めるサイトは公式ではありません。", "Rules change, so check the official site before you leave. All of these are free; a site that asks for money is not the official one.")}</p></section>
@@ -371,7 +393,7 @@ def prep_page():
 <section class="story-section" id="booking"><h2>{t("予約に使うサイト", "Sites I book with")}</h2><ul class="prep-cards is-booking">{booking}</ul><p class="fine">{t("PRのリンクから予約すると、旅の資金の一部になります。", "Booking through a PR link helps fund the trips.")}</p></section>{author_box(t)}</article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="{t.attr("このページの内容", "On this page")}"><h2>{t("このページの内容", "On this page")}</h2><ol>{toc}</ol></nav></div></aside></div>'''
     save('guide/travel-prep.html', page(path='/guide/travel-prep', title=t('東南アジア一人旅の準備｜入国の電子申請・持ち物・予約サイト', 'Preparing for a solo trip in Southeast Asia: entry forms, packing and booking'),
                                         description='タイのTDAC、フィリピンのeTravel、ベトナムの入国申告など国ごとの手続きと、配車アプリの登録、持ち物、予約サイトを、毎回の旅の順番でまとめました。',
-                                        body=body, current='guide', image='images/travel/manila-cebu-01/scene-03.webp', kind='guide', words=t, modified=UPDATED, published='2026-12-22'), t)
+                                        body=body, current='guide', image='images/travel/manila3-01/scene-01.webp', kind='guide', words=t, modified=UPDATED, published='2026-12-22'), t)
 
 
 # ---- profile and enquiries ---------------------------------------------------------
@@ -386,7 +408,11 @@ def about_page():
         note = when[1] if when[0][0] == '旅した時期' else (f'動画公開 {when[1][0]}', f'Video published {when[1][1]}')
         rows.append([(f'<a href="{hub_url(key)}">{SERIES[key][0]}</a>', f'<a href="{hub_url(key)}">{SERIES_EN[key]}</a>'), note, (f'{len(group)}本', str(len(group)))])
     history = table(t, [('旅', 'Trip'), ('時期', 'When'), ('旅行記', 'Stories')], rows)
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("", "プロフィール", "Profile"))}<div class="profile-opening"><img src="/images/tomoicon-192.webp" width="192" height="192" alt="{t.attr("ともの似顔絵アイコン", "Tomo’s portrait icon")}"><div><h1>{t("とも", "Tomo")}</h1><p class="guide-lead">{t("30代で一人旅を始め、東南アジアを中心に動画と文章で記録しています。YouTubeとこのサイトの名前は「とも旅ちゃんねる」です。", "I started travelling alone in my thirties and record it on video and in writing, mostly in Southeast Asia, as “Tomo Travel Channel” on YouTube and here.")}</p><p class="author-links"><a href="{CHANNEL}" target="_blank" rel="noopener noreferrer me">YouTube ↗</a><a href="{X_ACCOUNT}" target="_blank" rel="noopener noreferrer me">X ↗</a></p></div></div></div></header>
+    lead = f'''<p class="guide-lead">{t("30代で一人旅を始め、東南アジアを中心に動画と文章で記録しています。YouTubeとこのサイトの名前は「とも旅ちゃんねる」です。", "I started travelling alone in my thirties and record it on video and in writing, mostly in Southeast Asia, as “Tomo Travel Channel” on YouTube and here.")}</p><p class="author-links"><a href="{CHANNEL}" target="_blank" rel="noopener noreferrer me">YouTube ↗</a><a href="{X_ACCOUNT}" target="_blank" rel="noopener noreferrer me">X ↗</a></p>'''
+    # The same cut-out as on the home page: the filter drops the blue backdrop of the icon.
+    portrait = ('<svg width="0" height="0" aria-hidden="true"><defs><filter id="portrait-chroma" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  8 0 -8 0 2" result="keyed"/><feComposite in="SourceGraphic" in2="keyed" operator="in"/></filter></defs></svg>'
+                f'<img class="author-cutout" src="/images/tomoicon.png" alt="{t.attr("とも旅ちゃんねるのとも", "Tomo of Tomo Travel Channel")}" width="500" height="500" fetchpriority="high" decoding="async">')
+    body = f'''{opening(t, [("", "プロフィール", "Profile")], t('<span class="gold">とも</span>', '<span class="gold">Tomo</span>'), lead, photo=portrait, script=t("見たことのない景色に<br>会いに行こう。", "Off to see places<br>I’ve never seen."), cls="is-profile")}
 <div class="travel-shell profile-body story-prose guide-prose">
 <dl class="figures"><div><dt>{t("旅行記", "Stories")}</dt><dd>{t(f"{count}本", str(count))}</dd></div><div><dt>{t("動画", "Video")}</dt><dd>{t(f"約{hours}時間", f"About {hours} hours")}</dd></div><div><dt>{t("旅した国", "Countries")}</dt><dd>{t(f"{countries}か国", str(countries))}</dd></div></dl>
 <section class="story-section"><h2>{t("どんな旅をしているか", "How I travel")}</h2><p>{t("荷物は少なめ、予定はゆるめ。LCCと手頃なホテルを使い、昼は街を歩き、夜は店を訪ねます。英語は得意ではないので、単語と身振り、翻訳アプリで話します。", "Light luggage and loose plans. I fly low-cost, stay in affordable hotels, walk by day and visit bars at night. My English is limited, so I use single words, gestures and a translation app.")}</p><p>{t("お釣りが足りなかった日も、飲みすぎた夜も書いています。同じことが起きたときに、知っていれば困らないからです。", "I also write about the day my change was short and the night I drank too much, because knowing helps when it happens to you.")}</p></section>
@@ -406,7 +432,8 @@ def filming_page():
     cards_html = ''.join(f'<li><h3>{t(*a)}</h3><p>{t(*b)}</p></li>' for a, b in points)
     examples = [('/videos/charm', 'uf67dP5Cg70', 'ktv/photos/charm-stage.webp', 'Charm Music Lounge'), ('/blog/manila2-03', '5mqi8FUpd6g', 'ktv/photos/lex-lounge.webp', 'LEX Music Lounge'), ('/videos/new-kai-moana', 'T4Azkowjg14', 'ktv/photos/newkai-floor.webp', 'New Kai Moana')]
     video = ''.join(f'<li><a href="{h}">{pic(p, "")}<b lang="en">{n}</b><span>{duration_clock(METADATA[v]["duration"])}</span></a></li>' for h, v, p, n in examples)
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("", "店舗の動画取材", "Video coverage for venues"))}<h1>{t("マニラのお店を、旅動画で紹介します", "I film venues in Manila for travel videos")}</h1><p class="guide-lead">{t("KTV、JTV、バー、飲食店が対象です。日本から初めて訪れる人に、店の雰囲気と過ごし方を伝えます。", "KTVs, JTVs, bars and restaurants. I show first-time visitors from Japan what a place is like and how to enjoy it.")}</p><p class="hero-links"><a class="btn btn-main" href="#filming-inquiry">{t("取材を相談する", "Ask about coverage")}</a></p></div></header>
+    lead = f'''<p class="guide-lead">{t("KTV、JTV、バー、飲食店が対象です。日本から初めて訪れる人に、店の雰囲気と過ごし方を伝えます。", "KTVs, JTVs, bars and restaurants. I show first-time visitors from Japan what a place is like and how to enjoy it.")}</p><p class="hero-links"><a class="btn btn-main" href="#filming-inquiry">{t("取材を相談する", "Ask about coverage")}</a></p>'''
+    body = f'''{opening(t, [("", "店舗の動画取材", "Video coverage for venues")], t('マニラのお店を、<br><span class="gold">旅動画</span>で紹介します', 'I film venues in Manila<br>for <span class="gold">travel videos</span>'), lead, photo=pic("ktv/photos/charm-stage.webp", "", sizes=HEAD_SIZES, eager=True), script=t("マニラの夜は、<br>まだ終わらない。", "The Manila night<br>isn’t over yet."))}
 <section class="band is-first travel-shell" aria-labelledby="points-title">{heading(t, ("取材の進め方", "How it works", "points-title"))}<ul class="point-cards">{cards_html}</ul></section>
 <section class="band theme-night night-band" aria-labelledby="examples-title"><div class="travel-shell">{heading(t, ("これまでの取材", "Venues covered so far", "examples-title"), ("/ktv/indexktv", ("KTVマップで見る", "See them on the map")))}<ul class="example-videos">{video}</ul></div></section>
 <section class="band contact-band" id="contact" aria-labelledby="filming-inquiry"><div class="travel-shell contact-grid"><div><h2 id="filming-inquiry" tabindex="-1">{t("取材のご相談", "Ask about coverage")}</h2><p>{t("店名、場所、希望の時期、撮影できる内容をお書きください。マニラにいる日程に合わせて、個別に決めます。", "Please include the venue’s name, location, preferred dates and what can be filmed. We will fit it to my next stay in Manila.")}</p></div>{contact_form(t, subject=("店舗取材のご相談", "Coverage for my venue"), message=("店名、場所、希望の時期、業種など", "Name, location, preferred dates, type of venue"))}</div></section>'''
@@ -424,86 +451,6 @@ def shop_cards(t, shops=SHOPS):
         flag = f'<span class="flag">{t("休業中", "Closed")}</span>' if s.get('closed') else ''
         out += (f'<li class="shop-card"><a href="{s["page"]}"{ext}><span class="shop-photo">{image}{flag}</span><b lang="en">{s["name"]}{" ↗" if ext else ""}</b><small>{say(t, s["area"])}</small></a><p>{t(*s["blurb"])}</p></li>')
     return f'<ul class="shop-cards">{out}</ul>'
-
-
-def ktv_index(lang='ja'):
-    t = Words(lang)
-    path = '/ktv/indexktv' if lang == 'ja' else '/en/ktv/'
-    by_key = {s['key']: s for s in SHOPS}
-    spots = ''.join(f'<a class="map-spot" href="{by_key[k]["page"]}"{EXTERNAL if by_key[k].get("external") else ""} style="left:{x}%;top:{y}%" aria-label="{by_key[k]["name"]}"></a>' for k, x, y in MAP)
-    map_list = ''.join(f'<li><a href="{by_key[k]["page"]}"{EXTERNAL if by_key[k].get("external") else ""}><b lang="en">{by_key[k]["name"]}</b><span>{say(t, by_key[k]["area"])}</span></a></li>' for k, _, _ in MAP)
-    videos = [('/videos/charm', 'uf67dP5Cg70', 'charm-stage', 'Charm Music Lounge', ''), ('/ktv/lex#article-video', '5mqi8FUpd6g', 'lex-lounge', 'LEX Music Lounge', ''),
-              ('/videos/new-kai-moana', 'T4Azkowjg14', 'newkai-floor', 'New Kai Moana', t('休業前の映像 · 21:04', 'Filmed before the closure · 21:04'))]
-    video = ''.join(f'<li><a href="{h}" data-video-id="{v}" data-video-platform="site">{pic(f"ktv/photos/{p}.webp", "")}<b lang="en">{n}</b><span>{note or duration_clock(METADATA[v]["duration"])}</span></a></li>' for h, v, p, n, note in videos)
-    guides = rows_list(t, [('/guide/malate-ktv-price', t('マラテのKTV・JTVの料金', 'KTV and JTV prices in Malate'), t('払った金額と計算のしかた', 'Real bills, and how they add up')), ('/guide/malate-safety', t('マラテの治安', 'Safety in Malate'), t(*SHORT['malate-safety'])),
-                           ('/guide/manila-airport-to-malate', t('マニラ空港からマラテへ', 'Manila airport to Malate'), t(*SHORT['manila-airport-to-malate'])), ('/guide/cebu-jtv-price', t('セブのJTVの料金', 'JTV prices in Cebu'), t(*SHORT['cebu-jtv-price']))], 'answer-rows')
-    body = f'''<header class="guide-head ktv-head"><div class="travel-shell">{crumbs(t, ("", "KTVマップ", "KTV map"))}<h1>{t("マニラ・マラテのKTV・JTVマップ", "KTV and JTV map of Malate, Manila")}</h1><p class="guide-lead">{t("マラテとエルミタの日本式KTV、6店を料金と場所で比べられます。セット料金に税とサービス料の28％が加わります。", "Compare six Japanese-style KTVs in Malate and Ermita by price and location. Add 28% for tax and service to every listed price.")}</p></div></header>
-<section class="band is-first travel-shell" aria-labelledby="compare-title">{heading(t, ("料金を比べる", "Compare prices", "compare-title"))}{shop_table(t)}<p class="fine">{t("単位はペソ。ドリンクは女性に頼む1杯です。Charm、LEX、New Kai Moanaは店の料金表、K.AMIGOとKISS MEは2026年に訪れたときの説明です。「–」は記録のない項目です。料金は変わることがあります。", "In pesos. Charm, LEX and New Kai Moana are from the venues’ price lists; K.AMIGO and KISS ME are what I was told when I visited in 2026. A dash means I have no record. Prices can change.")}</p></section>
-<section class="band travel-shell" aria-labelledby="malate-map-heading">{heading(t, ("地図で場所を見る", "See them on the map", "malate-map-heading"))}<div class="map-grid"><ul class="map-list">{map_list}</ul><div class="map-frame"><img src="/ktv/photos/malate-map.webp" srcset="/ktv/photos/malate-map-720.webp 720w, /ktv/photos/malate-map.webp 1254w" sizes="(min-width:900px) 640px, 94vw" width="1254" height="1254" alt="{t.attr("マラテの地図。KISS ME、K SAYURI、K.AMIGO、NEW KAI、LEX、CHARMの位置", "Map of Malate showing KISS ME, K SAYURI, K.AMIGO, NEW KAI, LEX and CHARM")}" loading="lazy" decoding="async">{spots}</div></div></section>
-<section class="band travel-shell" aria-labelledby="shops-title">{heading(t, ("店ごとの様子", "What each place is like", "shops-title"))}{shop_cards(t)}</section>
-<section class="band travel-shell" aria-labelledby="ktv-videos-heading">{heading(t, ("店内の動画", "Videos from inside", "ktv-videos-heading"), ("/videos/", ("動画の一覧", "All videos")))}<ul class="example-videos">{video}</ul></section>
-<section class="band travel-shell" aria-labelledby="ktv-guides">{heading(t, ("行く前に読む", "Read before you go", "ktv-guides"))}{guides}</section>
-<section class="band travel-shell owner-note" aria-labelledby="owner-title"><h2 id="owner-title">{t("お店の方へ", "For venue owners")}</h2><p>{t("料金や営業時間が変わったとき、動画での紹介を希望されるときは、<a href=\"/filming\">店舗の動画取材</a>のページからご連絡ください。", "If your prices or hours have changed, or you would like to be filmed, please write through the <a href=\"/filming\">video coverage</a> page.")}</p></section>'''
-    title = t('マニラ・マラテのKTV・JTVマップ｜6店の料金比較', 'KTV and JTV map of Malate, Manila: prices at six venues compared')
-    desc = ['マニラ・マラテのKTV（JTV）6店を、地図と料金表で比較。Charm、LEX、New Kai Moana、K.AMIGO、KISS ME、K SAYURIのセット料金、指名料、ドリンク代と店内の動画をまとめています。',
-            'Six KTVs (JTVs) in Malate, Manila compared on a map and in a price table: Charm, LEX, New Kai Moana, K.AMIGO, KISS ME and K SAYURI, with set prices, fees and videos from inside.'][lang == 'en']
-    schema = [{'@type': 'ItemList', '@id': ORIGIN + path + '#shops', 'name': title, 'numberOfItems': len(SHOPS), 'itemListElement': [
-        {'@type': 'ListItem', 'position': i, 'name': s['name'], 'url': s['page'] if s.get('external') else ORIGIN + (ENGLISH[s['page']] if lang == 'en' else s['page'])} for i, s in enumerate(SHOPS, 1)]}]
-    save('ktv/indexktv.html' if lang == 'ja' else 'en/ktv/index.html', page(path=path, title=title, description=desc, body=body, mood='night', current='ktv', lang=lang, image='ktv/photos/malate-map.webp', kind='ktv-index', words=t,
-                                                                          alternates=alternates('/ktv/indexktv'), schema=schema, modified=UPDATED), t, lang)
-
-
-def shop_page(key, lang='ja'):
-    d, t = DETAIL[key], Words(lang)
-    ja_path = '/' + d['file'].removesuffix('.html')
-    path = ENGLISH[ja_path] if lang == 'en' else ja_path
-    notice = f'<p class="shop-notice" role="note">{t(*d["notice"])}</p>' if d.get('notice') else ''
-    facts = ''.join(f'<div><dt>{t(*a)}</dt><dd>{say(t, b)}</dd></div>' for a, b in d['facts'])
-    prices = ''.join(f'<tr><th scope="row">{t(*a)}</th><td>{b}</td></tr>' for a, b in d['prices'])
-    photo = f'<figure class="price-photo">{pic(f"ktv/photos/{d["price_photo"][0]}.webp", t.attr(*d["price_photo"][1]), sizes="(min-width:900px) 320px, 80vw")}<figcaption>{t(*d["price_photo"][1])}</figcaption></figure>' if d.get('price_photo') else ''
-    menus = ''
-    for title, items in d.get('menus', []):
-        menus += f'<details class="menu-box"><summary>{t(*title)}</summary><table class="price-table"><tbody>{"".join(f"<tr><th scope={chr(34)}row{chr(34)}>{say(t, menu_name(a))}</th><td>{b}</td></tr>" for a, b in items)}</tbody></table></details>'
-    gallery = ''.join(f'<figure>{pic(f"ktv/photos/{n}.webp", t.attr(*alt), sizes="(min-width:1100px) 380px, (min-width:650px) 46vw, 92vw", editorial=True)}<figcaption>{t(*alt)}</figcaption></figure>' for n, alt in d['gallery'])
-    qr = f'<div class="qr"><img src="/ktv/photos/{d["line"]}.webp" width="{geometry("ktv/photos/" + d["line"] + ".webp")[0]}" height="{geometry("ktv/photos/" + d["line"] + ".webp")[1]}" alt="{t.attr("LINEで店に連絡するQRコード", "QR code to contact the venue on LINE")}" loading="lazy" decoding="async"><p><a class="btn btn-line" href="{d["line_url"]}"{EXTERNAL}>{t("LINEで連絡 ↗", "Contact on LINE ↗")}</a></p></div>' if d.get('line') else ''
-    faq = ''
-    if d['faq']:
-        items = ''.join(f'<details class="faq-item"><summary>{t(*q)}</summary><div class="faq-answer"><p>{t(*a)}</p></div></details>' for q, a in d['faq'])
-        faq = f'<section class="story-section" aria-labelledby="faq-title" data-faq><h2 id="faq-title">{t("よくある質問", "Questions")}</h2>{items}</section>'
-    first = d['gallery'][0]
-    others = [s for s in SHOPS if s['key'] != key and not s.get('external')]
-    name = d['h1']
-    toc = contents(t, [('prices', t('料金', 'Prices')), ('photos', t('店内の写真', 'Photos')), ('way', t('行き方', 'How to get there'))])
-    article = BY_SLUG[d['slug']]
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("/ktv/indexktv", "KTVマップ", "KTV map"), ("", name, name))}<div class="guide-opening is-shop"><div><h1 lang="en">{name}</h1><p class="guide-lead">{t(*d["lead"])}</p>{notice}<dl class="shop-facts">{facts}</dl></div><figure>{pic(f"ktv/photos/{first[0]}.webp", t.attr(*first[1]), sizes="(min-width:1100px) 620px, 94vw", eager=True)}</figure></div></div></header>
-<div class="reading-grid travel-shell"><article class="story-prose guide-prose"><section class="story-section is-first" id="prices"><h2>{t("料金", "Prices")}</h2><div class="price-grid"><div><table class="price-table"><tbody>{prices}</tbody></table><p class="fine">{t("単位はペソ。税18％とサービス料10％が別に加わります。", "In pesos, plus 18% tax and 10% service.")}</p></div>{photo}</div>{menus}<p class="visit-note">{t(*d["visit"])}</p><p><a href="/guide/malate-ktv-price">{t("ほかの店の料金と比べる", "Compare with other venues")}</a></p></section>
-<section class="story-section" id="video"><h2>{t("動画で見る", "Watch the video")}</h2>{player(t, d["video"], f"ktv/photos/{first[0]}.webp", t.attr(*first[1]))}</section>
-<section class="story-section" id="photos"><h2>{t("店内の写真", "Photos")}</h2><div class="gallery">{gallery}</div></section>
-<section class="story-section" id="way"><h2>{t("行き方", "How to get there")}</h2><p>{t(*d["way"])}</p><figure class="story-photo">{pic(f"ktv/photos/{d["way_photo"][0]}.webp", t.attr(*d["way_photo"][1]), sizes="(min-width:1100px) 720px, 94vw", editorial=True)}<figcaption>{t(*d["way_photo"][1])}</figcaption></figure><p><a class="btn btn-main" href="{esc(d["map"])}"{EXTERNAL}>{t("Googleマップで開く ↗", "Open in Google Maps ↗")}</a></p>{qr}</section>{faq}
-<section class="story-guides"><h2>{t("この店を訪ねた記録", "The visit in full")}</h2>{rows_list(t, [(route(article["file"]), t(title_of(article), TITLES[article["slug"]]["en"]), "")])}</section></article><aside class="story-rail"><div class="rail-sticky"><nav class="desktop-contents" aria-label="{t.attr("このページの内容", "On this page")}"><h2>{t("このページの内容", "On this page")}</h2><ol>{toc}</ol></nav></div></aside></div>
-<section class="band travel-shell" aria-labelledby="others-title">{heading(t, ("ほかの店", "Other venues", "others-title"), ("/ktv/indexktv", ("地図と料金表へ", "Map and price table")))}{shop_cards(t, others + [s for s in SHOPS if s.get("external")][:1])}</section>'''
-    nodes = json.loads(json.dumps(BUSINESS[d['file'][4:-5]]))
-    for n in nodes:
-        n.pop('dateModified', None)
-        if n.get('@type') == 'Article' and lang == 'en':
-            n['headline'] = d['title'][1]
-        elif n.get('@type') == 'Article':
-            n['headline'] = d['title'][0]
-    if lang == 'en':
-        text = json.dumps(nodes, ensure_ascii=False).replace(ORIGIN + ja_path + '#article', ORIGIN + path + '#article').replace(ORIGIN + ja_path + '#webpage', ORIGIN + path + '#webpage')
-        nodes = json.loads(text)
-        nodes = [{k: v for k, v in n.items() if k not in ('description', 'priceRange')} if n.get('@type') != 'Article' else {**n, 'inLanguage': 'en'} for n in nodes]
-    file = d['file'] if lang == 'ja' else path.lstrip('/') + '.html'
-    save(file, page(path=path, title=t(*d['title']), description=d['description'][lang == 'en'], body=body, mood='night', current='ktv', lang=lang, image=f'ktv/photos/{first[0]}.webp', kind='shop', words=t,
-                    alternates=alternates(ja_path), schema=nodes, published=d['published'], modified=UPDATED), t, lang)
-
-
-def menu_name(value):
-    """'いいちこ / Iichiko' -> Japanese and English names."""
-    if ' / ' in value and re.search(r'[\u3040-\u30ff\u4e00-\u9fff]', value):
-        ja, en = value.split(' / ')
-        return (ja, en)
-    return value
 
 
 # ---- videos -----------------------------------------------------------------------------
@@ -550,7 +497,10 @@ def video_pages():
         nav += f'<li><a href="#{key}">{t(*name)}</a></li>'
         inner = f'{heading(t, (*name, key + "-title"), ("/ktv/indexktv", ("KTVマップで見る", "See the KTV map")) if key == "ktv" else (("/guide/" + {"thailand": "pattaya"}.get(key, key), ("街のガイドを読む", "Read the city guide")) if key != "japan" else None))}<div class="video-grid">{"".join(video_card(t, v) for v in group)}</div>'
         sections += f'<section class="band {"theme-night night-band" if key == "ktv" else "travel-shell"}" id="{key}" aria-labelledby="{key}-title">{f"<div class={chr(34)}travel-shell{chr(34)}>{inner}</div>" if key == "ktv" else inner}</section>'
-    body = f'''<header class="guide-head"><div class="travel-shell">{crumbs(t, ("", "動画", "Videos"))}<h1>{t("旅の動画を、場所から探す", "Find a travel video by place")}</h1><p class="guide-lead">{t(f"{len(videos)}本、約{hours}時間。気になる街を選ぶと、動画と一緒に料金や行き方も読めます。", f"{len(videos)} videos, about {hours} hours. Pick a place to watch, then read the prices and directions.")}</p><ul class="jump-links">{nav}<li><a href="{CHANNEL}/videos"{EXTERNAL}>{t("YouTubeの新着 ↗", "Newest on YouTube ↗")}</a></li></ul></div></header>{sections}'''
+    lead = f'''<p class="guide-lead">{t(f"{len(videos)}本、約{hours}時間。気になる街を選ぶと、動画と一緒に料金や行き方も読めます。", f"{len(videos)} videos, about {hours} hours. Pick a place to watch, then read the prices and directions.")}</p><ul class="jump-links">{nav}<li><a href="{CHANNEL}/videos"{EXTERNAL}>{t("YouTubeの新着 ↗", "Newest on YouTube ↗")}</a></li></ul>'''
+    picks = ['manila2-02', 'manila-cebu-07', 'hochiminh2-07', 'thailand-04', 'manila2-08', 'hanoi-hochiminh-01', 'manila3-02', 'manila-cebu-05', 'manila-cebu-01']
+    frames = ''.join(pic(hero(BY_SLUG[k])['output'], '', sizes='(min-width:1000px) 20vw, 34vw', eager=True) for k in picks)
+    body = f'''{opening(t, [("", "動画", "Videos")], t('旅の<span class="gold">動画</span>を、<br>場所から探す', 'Find a travel <span class="gold">video</span><br>by place'), lead, photo=frames, script=t("旅は、<br>まだ終わらない。", "The journey<br>isn’t over yet."), cls="is-frames")}{sections}'''
     ordered = [v for key, _ in PLACES for v in videos if v['place'] == key]
     schema = [{'@type': 'ItemList', '@id': ORIGIN + '/videos/#videos', 'name': '旅の動画一覧', 'numberOfItems': len(ordered),
                'itemListElement': [{'@type': 'ListItem', 'position': i, 'url': ORIGIN + v['target'], 'name': title_of(v['row'])} for i, v in enumerate(ordered, 1)]}]
@@ -591,32 +541,141 @@ def privacy():
     save_words(t.pairs, 'privacy-policy', merge=True)
 
 
-def games():
-    """Give the hand-written game pages the shared header, footer and tokens; their content is left as written."""
-    for file, key in [('games/index.html', 'games/index'), ('games/beat-tripper/index.html', 'games/beat-tripper/index')]:
+# ---- hand-written pages -----------------------------------------------------------
+# The home page and the Japanese KTV pages are written by hand (index.html, ktv/*.html).
+# Only the marked parts are filled in here: <!-- name:start --> ... <!-- name:end -->.
+
+NEON = {'charm': '#ffd45a', 'lex': '#b9d7ff', 'newkai': '#ff4fb8', 'kamigo': '#ff4fb8', 'kissme': '#a7ff8a', 'ksayuri': '#ffe3a1'}
+
+
+def fill(text, name, markup):
+    pattern = re.compile(rf'(<!-- {name}:start -->).*?(<!-- {name}:end -->)', re.S)
+    if len(pattern.findall(text)) != 1:
+        raise ValueError(f'The marker "{name}" must appear exactly once.')
+    return pattern.sub(lambda m: m[1] + markup + m[2], text)
+
+
+HOME_WORDS = [
+    ('東南アジア一人旅の動画と実費｜マニラ・セブ・ホーチミン・パタヤ', 'Solo travel in Southeast Asia: videos and real costs from Manila, Cebu, Ho Chi Minh City and Pattaya'), ('旅の前に知りたいこと', 'What to know before you go'), ('旅先ガイドを見る ›', {'h': 'See all guides <span aria-hidden="true">›</span>'}),
+    ('自分で歩いて、払って分かったことです。', 'Learned by walking there and paying for it myself.'), ('街から選ぶ', 'Choose a city'), ('Charm Music Loungeの店内紹介｜とも旅ちゃんねる', 'A look inside Charm Music Lounge | Tomo Travel Channel'),
+    ('マニラ空港からマラテまで', 'Manila airport to Malate'), ('Grabで290ペソ', '290 pesos by Grab'), ('マラテのKTV', 'KTVs in Malate'), ('90分500〜600ペソ＋28％', '500–600 pesos for 90 min, plus 28%'),
+    ('マラテの夜道', 'Malate after dark'), ('深夜は300mでもGrab', 'Grab even for 300 m'), ('セブのJTV', 'JTVs in Cebu'), ('1時間400〜600ペソ', '400–600 pesos an hour'),
+    ('バンコクからパタヤ', 'Bangkok to Pattaya'), ('バスで131バーツ', '131 baht by bus'), ('一人旅の航空券', 'Flights for one'), ('往復29,400円から', 'From 29,400 yen return'),
+    ('Trip.com: 世界中のホテル予約で使える有名なサイトです。ホテルとセットで航空券の割引なども多くとも旅でも愛用しています。 主にTrip.comやSkyscanner、グーグルフライトを見て比較して買うことが多いです！マジでおすすめ！',
+     'Trip.com: A well-known site for booking hotels worldwide. There are lots of discounts on flights bundled with hotels, and I use it all the time. I usually compare Trip.com, Skyscanner and Google Flights before buying. Seriously recommended!'),
+    ('※上のリンクからご予約いただくと、チャンネル運営の支援になります。旅の応援、ありがとうございます！', '*Booking through the links above supports the channel. Thanks for supporting my travels!'),
+    ('GrabやBoltなどの配車アプリは事前にクレジットカードなど日本で登録しておかないとSMS認証などができなくて詰むことがあるので注意！現地でSIMを買ってからでは遅いケースがあります。',
+     "If you don't register ride-hailing apps like Grab and Bolt with a credit card in Japan beforehand, SMS verification and the like may fail and leave you stuck! Sometimes it's too late once you've bought a local SIM."),
+    ('各国入出国には電子申請が必要なケースが増えています。例えばフィリピンならeTravel、タイならTDAC、アメリカならESTAです。国ごとの手続きと公式サイトは旅の準備にまとめています。帰国時は「Visit Japan Web」に登録しておくと入国がスムーズです。',
+     {'h': 'More and more countries require online forms for entry and exit: eTravel for the Philippines, TDAC for Thailand, ESTA for the US. The forms and official sites are listed in <a href="/guide/travel-prep#entry">Before you go</a>. Registering with “Visit Japan Web” makes re-entering Japan smoother.'}),
+]
+
+
+def refresh_home():
+    t = Words('ja')
+    latest = sorted([r for r in ROWS if r.get('uploadDate') and hero(r)], key=lambda r: r['uploadDate'], reverse=True)
+    cards, links = '', ''
+    for r in latest[:3]:
+        name = title_html(t(title_of(r), TITLES[r['slug']]['en']))
+        cards += (f'\n<div class="article-card"><a href="{route(r["file"])}">{pic(hero(r)["output"], "", sizes="(min-width:640px) 32vw, 92vw")}'
+                  f'<div class="article-card-content"><h3>{name}</h3></div></a></div>')
+    for r in latest[:5]:
+        links += f'\n<li class="recommended-item"><a class="recommended-link" href="{route(r["file"])}"><i class="fas fa-star" aria-hidden="true"></i>{t(title_of(r), TITLES[r["slug"]]["en"])}</a></li>'
+    file = ROOT / 'index.html'
+    text = fill(fill(file.read_text(encoding='utf-8'), 'latest-stories', cards + '\n'), 'latest-links', links + '\n')
+    write_text(file, text)
+    save_words({**t.pairs, **dict(HOME_WORDS)}, 'index', merge=True)
+    # Words of the shared header, used on every page that carries it.
+    save_words({'旅先ガイドへ': 'Go to Guides', 'とも旅ちゃんねるVLOG': {'h': '<span class="brand-gold">Tomo Travel</span> Channel <span class="vlog-text">VLOG</span>', 't': 'Tomo Travel Channel VLOG'}, 'Android版をDL（v42.0.1） ↓': {'h': 'Download for Android (v42.0.1) <span aria-hidden="true">↓</span>'}})
+
+
+def neon_prices(t):
+    head = [('店', 'Venue'), ('セット', 'Set'), ('指名', 'Request'), ('ドリンク', 'Ladies’ drink'), ('延長', 'Extension'), ('営業', 'Hours')]
+
+    def cell(name, value):
+        label = f'<span class="cell-name" aria-hidden="true">{t(*name)}</span>'
+        if value == '–':
+            return f'<td class="is-none">{label}<b>–</b></td>'
+        if isinstance(value, str):
+            return f'<td>{label}<b>{value}</b></td>'
+        (ja, number), en = value[0].rsplit(' ', 1), value[1].rsplit(' ', 1)[0]
+        return f'<td>{label}<b>{number}</b><small>{t(ja, en)}</small></td>'
+    rows = ''
+    for s in SHOPS:
+        rows += (f'<tr style="--neon:{NEON[s["key"]]}"><th scope="row"><a href="{s["page"]}"{EXTERNAL if s.get("external") else ""} lang="en">{s["name"]}{" ↗" if s.get("external") else ""}</a><span class="shop-place">{say(t, s["area"])}</span></th>'
+                 + ''.join(cell(head[i], s[k]) for i, k in enumerate(('set', 'request', 'drink', 'extend'), 1))
+                 + f'<td class="is-text{" is-closed" if s.get("closed") else ""}"><span class="cell-name" aria-hidden="true">{t(*head[5])}</span><b>{say(t, s["status"])}</b></td></tr>')
+    return (f'\n    <section class="price-section" aria-labelledby="ktv-prices-heading"><h2 id="ktv-prices-heading">{t("6店の料金を比べる", "Compare prices at six venues")}</h2>'
+            f'<p>{t("単位はペソです。会計のときに、税とサービス料の<strong>28％</strong>が加わります。", "Prices are in pesos. Tax and service add <strong>28%</strong> to the bill.")}</p>'
+            f'<table class="neon-prices"><thead><tr>{"".join(f"<th scope={chr(34)}col{chr(34)}>{t(*h)}</th>" for h in head)}</tr></thead><tbody>{rows}</tbody></table>'
+            f'<p class="price-note">{t("ドリンクは女性に頼む1杯の料金です。Charm、LEX、New Kai Moanaは店の料金表、K.AMIGOとKISS MEは2026年に訪れたときの説明をもとにしています。「–」は記録のない項目です。料金は変わることがあるため、行く前に店へご確認ください。", "The drink price is for one drink for a host. Charm, LEX and New Kai Moana are from the venues’ price lists; K.AMIGO and KISS ME are what I was told when I visited in 2026. A dash means I have no record. Prices can change, so please check with the venue before you go.")}</p></section>\n')
+
+
+def refresh_games():
+    """The game pages use the home page's header as it is; everything else on them is written by hand."""
+    for name in ('games/index', 'games/beat-tripper/index'):
+        file = ROOT / f'{name}.html'
+        text = file.read_text(encoding='utf-8')
+        header = site_shell.cinema_header('games').split('\n', 1)[1]
+        text, n = re.subn(r'<header id="header">.*?</header>', lambda _: header, text, count=1, flags=re.S)
+        assert n == 1
+        write_text(file, text)
+
+
+KTV_WORDS = [('ほかの店と料金を比べる', 'Compare prices with other venues'), ('訪ねた日の旅行記を読む', 'Read the story of my visit'), ('料金を比べる', 'Compare prices')]
+def refresh_ktv():
+    """Fill the marked parts of the Japanese KTV pages, then write their static English versions."""
+    shared = (ROOT / 'docs/pages/ktv-header.html').read_text(encoding='utf-8')
+    english_meta = {'indexktv': ('KTV and JTV map of Malate, Manila: prices at six venues compared',
+                                 'Six KTVs (JTVs) in Malate, Manila compared on a map and in a price table: Charm, LEX, New Kai Moana, K.AMIGO, KISS ME and K SAYURI, with set prices, fees and videos from inside.'),
+                    **{d['file'][4:-5]: (d['title'][1], d['description'][1]) for d in DETAIL.values()}}
+    for name in english_meta:
         t = Words('ja')
-        text = (ROOT / file).read_text(encoding='utf-8')
-        head, body = text.split('</head>', 1)
-        head = re.sub(r'\s*<link rel="(?:preconnect|stylesheet)" href="https://fonts\.[^>]*>', '', head)
-        head = re.sub(r'\s*<link rel="stylesheet" href="[./]*(?:tokens\.css|assets/home-(?:cinematic|polish)\.css)[^>]*>', '', head)
-        head = re.sub(r'\s*<script defer src="[^"]*home-cinematic\.js[^>]*></script>', '', head)
-        head = re.sub(r'\s*<link rel="stylesheet" href="/assets/site-[^>]*>|\s*<script src="/assets/site\.js[^>]*></script>', '', head)
-        head = re.sub(r'i18n\.js\?v=\d+', 'i18n.js?v=' + I18N_VERSION, head)
-        first = head.index('<link rel="stylesheet"')
-        head = head[:first] + styles() + '\n  ' + head[first:]
-        if 'googletagmanager' not in head:
-            from site_shell import GTAG
-            head = head.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  ' + GTAG, 1)
-        main = re.search(r'<main\b.*</main>', body, re.S)[0].replace('id="page-main"', 'id="main-content"')
-        name = 'game-catalog' if file == 'games/index.html' else 'feature-page'
-        body = f'\n<body id="top" class="travel-site theme-night game-page {name}">\n{header("games", words=t)}\n{main}\n{footer(words=t)}\n</body>\n</html>\n'
-        write_text(ROOT / file, head + '</head>' + body)
-        save_words(t.pairs, key, merge=True)
+        file = ROOT / f'ktv/{name}.html'
+        text = fill(file.read_text(encoding='utf-8'), 'site-header', '\n' + shared)
+        if name == 'indexktv':
+            text = fill(text, 'ktv-prices', neon_prices(t))
+        ja_title = re.search(r'<title>(.*?) \| ', text)[1]
+        for ja, en in KTV_WORDS + [(ja_title, english_meta[name][0])]:
+            t(ja, en)
+        write_text(file, text)
+        save_words(t.pairs, 'ktv/' + name, merge=True)
+        write_ktv_english(name, text, *english_meta[name])
+
+
+def write_ktv_english(name, text, title, description):
+    """/en/ktv/... is the same page as /ktv/..., translated with the page's dictionary."""
+    ja_path = '/ktv/' + name
+    path = ENGLISH[ja_path]
+    head, body = text.split('</head>', 1)
+    missing = []
+    body = english(body, 'ktv/' + name, missing)
+    assert not missing, f'ktv/{name}: no English for {list(dict.fromkeys(missing))}'
+    body = body.replace('<div data-lang-switch></div>', f'<div class="tt-lang" role="group" aria-label="Language"><a class="tt-lang__btn" href="{ja_path}?lang=ja" lang="ja" hreflang="ja">日本語</a><span class="tt-lang__btn" aria-current="true">English</span></div>')
+    for ja, en in ENGLISH.items():
+        body = re.sub(rf'href="(?:{ORIGIN})?{ja}(?=["#])', f'href="{en}', body)
+    head = re.sub(r'<html\b[^>]*>', '<html lang="en">', head, count=1)
+    head = re.sub(r'<title>.*?</title>', f'<title>{esc(title)} | {site_shell.SITE["en"]}</title>', head, count=1, flags=re.S)
+    head = re.sub(r'(<meta name="description" content=")[^"]*"', lambda m: m[1] + esc(description) + '"', head, count=1)
+    head = re.sub(r'\s*<meta\b[^>]*(?:property|name)="(?:og|twitter):(?!image")[^>]*>', '', head)
+    head = re.sub(r'<link\b[^>]*rel="canonical"[^>]*>', f'<link rel="canonical" href="{ORIGIN + path}">', head, count=1)
+    head = re.sub(r'<script\b[^>]*i18n\.js[^>]*></script>', "<script>try{localStorage.setItem('tt-lang','en')}catch(e){}</script>", head)
+    if name == 'indexktv':
+        nodes = [{'@type': 'ItemList', '@id': ORIGIN + path + '#shops', 'name': title, 'numberOfItems': len(SHOPS), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i, 'name': s['name'], 'url': s['page'] if s.get('external') else ORIGIN + ENGLISH[s['page']]} for i, s in enumerate(SHOPS, 1)]}]
+    else:
+        nodes = json.loads(json.dumps(BUSINESS[name]).replace(ORIGIN + ja_path + '#article', ORIGIN + path + '#article').replace(ORIGIN + ja_path + '#webpage', ORIGIN + path + '#webpage'))
+        nodes = [{**{k: v for k, v in n.items() if k != 'dateModified'}, 'inLanguage': 'en', 'headline': title} if n.get('@type') == 'Article' else {k: v for k, v in n.items() if k not in ('description', 'priceRange')} for n in nodes]
+    schema = f'<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": nodes}, ensure_ascii=False)}</script>'
+    head = re.sub(r'\s*<script\b[^>]*application/ld\+json[^>]*>.*?</script>', '', head, flags=re.S) + schema + '\n'
+    write_text(ROOT / (path.lstrip('/') + ('index.html' if path.endswith('/') else '.html')), head + '</head>' + body)
 
 
 def main():
     date.fromisoformat(UPDATED)
-    home()
+    refresh_home()
+    refresh_ktv()
+    refresh_games()
     guide_index()
     prep_page()
     for g in GUIDES:
@@ -627,15 +686,10 @@ def main():
         city_page(key)
     about_page()
     filming_page()
-    for lang in ('ja', 'en'):
-        ktv_index(lang)
-        for key in DETAIL:
-            shop_page(key, lang)
     video_pages()
     privacy()
-    games()
     not_found()
-    print(f'Built home, {len(GUIDES) + 2 + len(CITY)} guide pages, profile, enquiry page, {1 + len(DETAIL)} KTV pages, {1 + len(WATCH)} video pages and {len(ENGLISH)} English pages.')
+    print(f'Refreshed home, {len(GUIDES) + 2 + len(CITY)} guide pages, profile, enquiry page, {1 + len(DETAIL)} KTV pages, {1 + len(WATCH)} video pages and {len(ENGLISH)} English pages.')
 
 
 if __name__ == '__main__':

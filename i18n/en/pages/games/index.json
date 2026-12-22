@@ -1,123 +1,86 @@
 {
-  "text": {
-    "とも旅のゲーム一覧": "Tomo Travel games",
-    "とも旅ちゃんねるVLOG": {
-      "h": "<span class=\"brand-gold\">Tomo Travel</span> Channel <span class=\"vlog-text\">VLOG</span>"
-    },
-    "とも旅のゲーム": "Tomo Travel games",
-    "旅の合間に、ひと遊び。": "A little play between trips.",
-    "旅先で出会った仲間や、旅動画で流れた曲をゲームにしました。4作品ともブラウザで遊べます。": "I turned friends I met on the road and songs from my travel videos into games. All four can be played in the browser.",
-    "とも旅ナイトウォーカー↓": {
-      "h": "Tomo Nightwalker<span aria-hidden=\"true\">↓</span>"
-    },
-    "とも旅ミュージック↓": {
-      "h": "Tomo Travel Music<span aria-hidden=\"true\">↓</span>"
-    },
-    "とも旅ミュージック2↓": {
-      "h": "Tomo Travel Music 2<span aria-hidden=\"true\">↓</span>"
-    },
-    "にゃんこラッシュ！↓": {
-      "h": "Nyanko Rush!<span aria-hidden=\"true\">↓</span>"
-    },
-    "マージパズル": "Merge puzzle",
-    "旅で出会った仲間を落として、同じ玉を合わせると進化します。V2.0では南国の夕景と玉のデザインを一新。落下ガイドで狙いを定め、5連鎖でフィーバーを目指そう。スマホのホーム画面からも遊べます。": "Drop friends from my travels onto the board and merge matching orbs to evolve them. V2.0 brings a new tropical sunset and redesigned orbs. Use the landing guide to line up five merges in a row and trigger Fever. You can also play from your phone’s home screen.",
-    "V2.0のプレイ画面とキャスト図鑑": "V2.0 gameplay and cast guide",
-    "Tomo Game V2.0をブラウザで遊ぶ": "Play Tomo Game V2.0 in the browser",
-    "旅で出会った仲間を盤面に落とし、同じ仲間をくっつけて進化させるパズルです。次にどの仲間になるかは図鑑でチェック。5回連続で合体させるとフィーバーに入ります。": "A puzzle where you drop friends I met on my travels onto the board and stick matching ones together to evolve them. Check the guidebook to see who comes next. Merge five times in a row to enter Fever.",
-    "ブラウザで遊ぶ ↗": {
-      "h": "Play in the browser <span aria-hidden=\"true\">↗</span>"
-    },
-    "南国の盤面と、旅で出会った仲間の図鑑": "The tropical board and a guidebook of friends met on the road",
-    "街歩きRPG": "City-walk RPG",
-    "とも旅ちゃんねるの仲間とチームを組んで、マニラ・マラテの夜を探索します。武器やスキルで敵の弱点を突き、自動で進む戦闘にタップや長押しで追撃できます。": "Team up with friends from Tomo Travel Channel and explore the Manila and Malate night. Hit enemies' weak points with weapons and skills, and add follow-up attacks to the auto-battles with taps and long presses.",
-    "Android版をダウンロード ↓": {
-      "h": "Download for Android <span aria-hidden=\"true\">↓</span>"
-    },
-    "育てた仲間で挑む夜の街のバトル": "Night-city battles with the friends you've trained",
-    "6キーのリズムゲーム": "6-key rhythm game",
-    "6キーのリズムゲーム ＆ リズムバトル": "6-key rhythm game & rhythm battle",
-    "カスタマイズ版「BEAT TRIPPER」が「アクションゲームの庵」に掲載されました。掲載特集を読む →": {
-      "h": "The customized version, \"BEAT TRIPPER,\" was featured on \"Action Game no Iori.\" <a href=\"beat-tripper/index.html\">Read the feature <span aria-hidden=\"true\">→</span></a>"
-    },
-    "「Charm Music Night」の演奏画面": "The play screen of \"Charm Music Night\"",
-    "とも旅ミュージックの更新履歴": "Tomo Travel Music update history",
-    "とも旅ミュージック2の更新履歴": "Tomo Travel Music 2 update history",
-    "とも旅ミュージック2をブラウザで遊ぶ": "Play Tomo Travel Music 2 in the browser",
-    "とも旅ミュージック2のAndroid版をダウンロード": "Download Tomo Travel Music 2 for Android",
-    "旅先で生まれた曲を、6つのキーで演奏しよう。全33曲・198譜面から選べます。「ファイターモード」では、演奏の一打が仲間の攻撃に。ボスをBREAKさせたら、奥義「とも旅ラッシュ」で一気に攻めよう。Android版は旧作に上書きして記録を引き継げます。": "Play 33 travel-inspired songs across 198 charts on six keys. In Fighter Mode, every note you hit becomes an attack. Break the boss’s guard, then unleash a Rush with your party. On Android, update over your previous installation to keep your records.",
-    "v4.0.1では、ファイターモードに8秒間の奥義「とも旅ラッシュ」が登場。光る星で発動し、リズムに合わせて叩くほど最後の一撃が強くなります。14エリアを巡って集める24種類のおみやげ、仲間の絆や連携、依頼も追加しました。リンゴの衣装を一新し、同じボスに時間切れになるたびにHPが10％ずつ、最大60％下がるようにしました。本編では100・300・500コンボで画面のふちが光ります。": "In v4.0.1, hit the rainbow star in Fighter Mode to start an eight-second Rush. Each hit powers up the finishing blow. Travel across 14 regions, collect 24 souvenirs, build bonds, pair up allies and take on quests. Ringo has a new outfit. Each timeout against the same boss reduces its health by 10%, up to 60%. In the main game, the screen edges light up at 100, 300 and 500 combos.",
-    "v3.1.0（とも旅ミュージック2）では、リズム×バトルの「ファイターモード」を大幅刷新して搭載しました。EASY〜CHAOSのどの難易度でも演奏すればST84まで攻略できる難易度補正と、放置だけでは倒せないボスのリズムバリア＆BREAKゲージを導入。50→100→150→200コンボ以上で全員の必殺技とカットイン演出が段階的に激化します。さらにST20〜84の進行で本編のCHAOS全33曲を解放可能（隠し難易度LUNATICは本編通常CHAOSのAAA解禁を維持）。Android版は旧「とも旅ミュージック」にそのまま上書きしてスコア・解禁記録を引き継げます。": "v3.1.0 (Tomo Travel Music 2) launches the overhauled Fighter Mode (rhythm × battle). Density-scaled damage lets active players clear up to ST84 on any difficulty (EASY–CHAOS), while bosses raise a Rhythm Barrier and BREAK gauge so pure idle play cannot defeat them alone. Team specials and cut-ins escalate dramatically at 50, 100, 150, and 200+ combos, and progressing ST20–ST84 unlocks all 33 CHAOS charts in the main game (hidden LUNATIC charts still require STANDARD CHAOS AAA). On Android, install directly over the original Tomo Travel Music to retain all scores and unlocks.",
-    "v2.6.2では、古いAndroid System WebViewでタイトルのSTARTボタンや結果のスコアが表示されない問題を修正しました。ゲームを起動できないほどWebViewが古い場合は、Google Playで更新するための案内が表示されます。": "v2.6.2 fixes an issue where the title's START button and result scores didn't appear on older Android System WebView. If WebView is too old to launch the game, you'll see a prompt to update it on Google Play.",
-    "v2.6.1では、リザルトで演出中の数字が確定スコアに重なる問題を修正しました。演奏キー周りの余分な枠を外し、判定ラインを見やすくしました。": "v2.6.1 fixes numbers in the results animation overlapping the final score. Extra frames around the play keys were removed to make the judgment line easier to see.",
-    "v2.6.0では、Venice、初めてのホーチミンへ、星降る夜に…、旅の終わりに、大人のひとり旅(男性)の5曲が加わりました。「星降る夜に…」の隠し譜面はLUNATIC LV.35です。リゾートプールのステージ背景も更新しました。": "v2.6.0 adds five songs: Venice, To Ho Chi Minh City for the First Time, On a Night of Falling Stars..., At the End of the Journey, and A Grown-up Solo Trip (Male). The hidden chart for \"On a Night of Falling Stars...\" is LUNATIC LV.35. The resort pool stage background was also updated.",
-    "v2.5.0では、タイトルからリザルトまで、夜のクラブをイメージした金色とネオンのデザインに刷新しました。レコード棚で曲を選び、写真入りの演奏券からプレイできます。宝石のようなノーツや判定の火花、ランクメダルを追加しました。光の演出は「設定 → 演出」で調整できます。": "v2.5.0 gives everything from the title to the results a gold-and-neon design inspired by a nightclub. Pick songs from the record shelf and play from a ticket with a photo. Gem-like notes, judgment sparks and rank medals were added. Lighting effects can be adjusted in \"Settings → Effects.\"",
-    "v2.4.3では横画面の見た目を縦画面に揃えました。丸みのある光沢ノーツ、横につぶれない宝石キー、奥行きのあるレーン、大きめの金色フレームで演奏できます。6つのキーの押せる範囲を確保し、ノーツの時刻・判定・速度設定はそのままです。": "v2.4.3 matches the landscape look to portrait. Play with rounded glossy notes, gem keys that don't squash sideways, lanes with depth and a larger gold frame. The press area of the six keys is kept, and note timing, judgment and speed settings are unchanged.",
-    "v2.4.2ではノーツ速度の初期値を3.0倍に変更しました。画像付きのクイックガイドで現在の速度と調整方法を紹介し、「速度を調整」からオプションへ移動できます。0.7〜4.0倍に変更でき、曲のテンポや押すタイミングは同じです。旧初期値の1.0倍・1.3倍は一度だけ3.0倍へ移行し、それ以外の調整値と、この版で選び直した速度は保持します。Android版の上書き更新の問題も修正しました。既存アプリを削除せずに更新できます。": "v2.4.2 changes the default note speed to 3.0x. A quick guide with pictures shows the current speed and how to adjust it, and \"Adjust speed\" takes you to the options. Speed can be set from 0.7x to 4.0x; song tempo and hit timing stay the same. The old defaults of 1.0x and 1.3x move to 3.0x once; other custom values and speeds you choose again in this version are kept. An issue with update-installing the Android version was also fixed, so you can update without deleting the existing app.",
-    "v2.4.0では新曲「MJ」とセブ島のステージを追加しました。難易度はEASY 4／NORMAL 8／HARD 17／HELL 24／CHAOS 29。金色のフレーム、宝石調キー、クリスタルの縁飾り、虹色の判定ラインと照明で、画面も華やかになりました。": "v2.4.0 adds the new song \"MJ\" and a Cebu stage. Difficulties are EASY 4 / NORMAL 8 / HARD 17 / HELL 24 / CHAOS 29. A gold frame, gem-style keys, crystal trim, and a rainbow judgment line and lighting make the screen more glamorous.",
-    "Charm Music NightのCHAOSはLV.27、甘い月のCHAOSはLV.29に譜面を変更。リゾートプールはEASY 7／NORMAL 11／HARD 16／HELL 22／CHAOS 26にし、新しくLUNATIC LV.31を追加しました。": "Charts changed: Charm Music Night CHAOS is now LV.27 and Sweet Moon CHAOS is LV.29. Resort Pool is now EASY 7 / NORMAL 11 / HARD 16 / HELL 22 / CHAOS 26, with a new LUNATIC LV.31.",
-    "新しいLUNATIC解禁条件は、通常CHAOSでAAA（900,000点）以上です。以前に解禁済みの譜面は引き継げます。通常HELLのクリアでCHAOSを解禁でき、FREEならゲージが0%になっても最後まで遊べます。15秒試聴、曲紹介、最高スコア・最高コンボ・クリア記録・レーティングにも対応。Android版は楽曲・背景・試聴を同梱し、オフラインで遊べます。": "The new LUNATIC unlock condition is AAA (900,000 points) or higher on regular CHAOS. Charts you already unlocked carry over. Clearing regular HELL unlocks CHAOS, and in FREE mode you can play to the end even if the gauge hits 0%. Also supports 15-second previews, song introductions, best score, best combo, clear records and ratings. The Android version includes the songs, backgrounds and previews, so it works offline.",
-    "v1.9.1では選曲中の試聴音量を、タイトルやメニューのBGMと同程度に下げました。「メニュー・試聴音量」でまとめて調整できます。演奏中の楽曲音量は従来のままです。": "v1.9.1 lowers the preview volume during song selection to about the level of the title and menu BGM. You can adjust both together in \"Menu / preview volume.\" The song volume during play is unchanged.",
-    "v1.9では17曲を追加し、演奏チケットは全27色に。曲のアタックに合わせた全135譜面を共通のLV基準で調整し、最高CHAOS LV.31まで遊べます。サビ付近の15秒試聴、曲ごとの紹介・動画リンク、最高スコア・最高コンボ・クリア記録に対応。日本語と英語で曲名も切り替わり、縦横どちらでも弾む判定とコンボを見ながら遊べます。": "v1.9 adds 17 songs, and play tickets now come in 27 colors. All 135 charts, matched to each song's attacks, are tuned to a common level standard, with up to CHAOS LV.31. Supports 15-second previews around the chorus, an introduction and video link for each song, and best score, best combo and clear records. Song titles switch between Japanese and English, and you can play in portrait or landscape while watching bouncy judgments and combos.",
-    "弾幕シューティング・ランナー": "Bullet-hell shooter runner",
-    "「+10」「×2」の猫耳ネオンゲートをくぐって仲間ネコと「ニャー！」弾幕を増殖させ、迫りくる猫好き人間の大群をキュン撃退する縦画面アクションです。全24ステージとエンドレスモード、今日のお題、招き猫ガチャ、全8種の描き下ろしエンディングを収録。日本語と英語の切替にも対応しています。": "A portrait-mode action game where you pass through \"+10\" and \"x2\" cat-ear neon gates to multiply your cat allies and \"Meow!\" barrages, and win over a horde of approaching cat lovers. Includes 24 stages, an endless mode, daily challenges, a lucky-cat gacha and 8 newly drawn endings. Switches between Japanese and English.",
-    "タイトル画面と、ネコの大群で挑む弾幕バトル": "The title screen and a barrage battle with a horde of cats",
-    "とも旅ちゃんねる トップへ": "To the Tomo Travel Channel home page",
-    "ホーチミンの旅行記へ": "To the Ho Chi Minh City travel journal",
-    "ゲームを選んで紹介へ移動": "Choose a game and jump to its introduction",
-    "Tomo Gameをブラウザで遊ぶ": "Play Tomo Game in the browser",
-    "丸い仲間を積み重ね、同じ仲間を合体させる盤面": "A board where round friends are stacked and matching ones merge",
-    "登場する仲間が顔写真で並ぶキャラクター図鑑": "A character guidebook with the friends lined up by their faces",
-    "とも旅ナイトウォーカーをブラウザで遊ぶ": "Play Tomo Nightwalker in the browser",
-    "夜の街で編成した仲間が敵と向かい合い、スキルを繰り出すバトル画面": "A battle screen where the team assembled in the night city faces enemies and unleashes skills",
-    "とも旅ミュージックをブラウザで遊ぶ": "Play Tomo Travel Music in the browser",
-    "「Charm Music Night」の演奏画面。色のついたノーツが手前の6つのキーへ流れます。": "The play screen of \"Charm Music Night.\" Colored notes flow toward the six keys in front.",
-    "にゃんこラッシュ！をブラウザで遊ぶ": "Play Nyanko Rush! in the browser",
-    "「にゃんこラッシュ！」のタイトル画面。ステージ選択、今日のお題、ガチャや図鑑が並びます。": "The title screen of \"Nyanko Rush!\" with stage select, daily challenges, gacha and the guidebook.",
-    "仲間ネコを増やしてニャー弾幕で猫好き大群を撃退するプレイ画面": "A play screen where you multiply your cat allies and fend off the cat-lover horde with meow barrages",
-    "ジュークボックスで気になる曲を試聴し、流れてくるノーツに合わせて6つのキーで演奏します。旅をテーマにした曲やオリジナル楽曲を含む全33曲・198譜面。日本語と英語、縦画面と横画面に対応しています。": "Preview songs on the jukebox, then play along with the falling notes on six keys. 33 songs and 198 charts, including travel-themed and original tracks. Supports Japanese and English, and both portrait and landscape.",
-    "v2.9.1では、コンボの表示位置をv2.8.0までと同じ判定文字のすぐ下（判定ラインの少し上）に戻しました。縦画面・横画面とも同じ位置に表示され、色変化や節目の演出はそのままです。": "v2.9.1 returns the combo counter to its previous position right below the judgement text, just above the strike line, in both portrait and landscape. Color changes and combo milestone effects remain unchanged.",
-    "v2.9.0では、演奏画面・リザルト・選曲と演奏券のデザインを更新しました。PERFECTや同時押しの光を強化し、500・1000コンボには専用の効果音が鳴ります。リザルトには自己ベストからの伸びと次のランクまでの点数が表示されます。": "v2.9.0 refreshes the play screen, results, record shelf, and song tickets. Perfect hits and successful chords have stronger visual feedback, and 500- and 1,000-combo milestones have distinct sound effects. Results show your personal-best improvement and the points you need for the next rank.",
-    "v2.8.0では、隠し難易度LUNATICを28曲に追加し、全33曲・198譜面になりました。各曲の通常CHAOSでAAA（900,000点）以上を出すと解禁されます。すでに条件を満たした曲は更新後すぐに遊べます。演奏券に解禁までの残り点数を表示し、Rooftop MagicのCHAOSをLV.30に調整しました。プレイ記録の文字も読みやすくしました。": "v2.8.0 adds the hidden LUNATIC difficulty to 28 songs, bringing the total to 33 songs and 198 charts. Score AAA (900,000 points) or higher on a song’s standard CHAOS chart to unlock it. Songs that already meet the requirement are available immediately after updating. Play tickets show how many points you still need, Rooftop Magic’s CHAOS chart is now LV.30, and play records are easier to read.",
-    "v2.7.6では、選曲画面を以前のレコード棚と金色のローラーに戻し、曲名がもう少し並ぶように余白を詰めました。「曲順」を開くと、15曲目など好きな番号に直接移動できます。「未クリア」の絞り込みは廃止しました。": "v2.7.6 brings back the previous record shelf and gold rollers, with tighter spacing to show more song titles. Open the song index to jump directly to a number such as song 15. The Uncleared filter has been removed.",
-    "v2.7.5では、レコードを曲番号順の一覧から選べます。「11–20」を押すと15曲目の近くへ移動でき、縦長のタブレットでは曲名が2列に並びます。演奏券の「プレイする」の下でノーツ速度、HIDDEN・SUDDEN、MIRROR・RANDOM、通常・FREEを切り替えられます。": "v2.7.5 lets you choose records from a numbered song list. Select 11–20 to jump near song 15. The list uses two columns on tablets in portrait orientation. Below Play on the play ticket, you can change note speed, HIDDEN/SUDDEN, MIRROR/RANDOM, and Standard/FREE.",
-    "v2.7.4では、狭いブラウザで選曲の文字が重なり、「演奏券へ」ボタンが切れる表示を修正しました。設定のタブも小さい画面で収まるよう調整しました。": "v2.7.4 fixes overlapping text on the song selection screen and a clipped play-ticket button in narrow browser windows. Settings tabs also fit smaller screens.",
-    "v2.7.3では、スコア・解禁・お気に入りなどの記録をファイルに書き出し、新しい端末で読み込めるようになりました。選曲の並べ替えと絞り込み、リザルト画像の保存・共有、PCのキー設定、一時停止からのやり直しも追加しました。MIRROR・RANDOM・HIDDEN・SUDDENは演奏券のオプションから選べます。": "v2.7.3 lets you export scores, unlocks, and favorites to a file and import them on a new device. It also adds song sorting and filtering, saving and sharing result images, PC key bindings, and restarting from pause. Choose MIRROR, RANDOM, HIDDEN, and SUDDEN from the play ticket options.",
-    "旅先ガイド": "Guides",
-    "KTVマップ": "KTV map",
-    "動画": "Videos",
-    "ブログ": "Blog",
-    "ゲーム": "Games",
-    "お問い合わせ": "Contact",
-    "本文へ移動": "Skip to content",
-    "とも旅ちゃんねる ホーム": "Tomo Travel Channel home",
-    "メインメニュー": "Main menu",
-    "ひとりで歩いた、旅の記録。": "Notes from travelling solo",
-    "とも旅ちゃんねる": "Tomo Travel Channel",
-    "マニラ": "Manila",
-    "セブ": "Cebu",
-    "ホーチミン": "Ho Chi Minh City",
-    "ハノイ": "Hanoi",
-    "パタヤ": "Pattaya",
-    "旅先": "Destinations",
-    "空港からマラテへ": "Airport to Malate",
-    "マラテの治安": "Safety in Malate",
-    "一人旅の実費": "What trips really cost",
-    "旅の準備": "Before you go",
-    "調べる": "Practical guides",
-    "マラテKTVマップ": "Malate KTV map",
-    "マラテのKTV料金": "KTV prices in Malate",
-    "セブのJTV料金": "JTV prices in Cebu",
-    "ホーチミンの夜": "Ho Chi Minh City at night",
-    "夜の街": "Night out",
-    "プロフィール": "Profile",
-    "店舗の動画取材": "Video coverage for venues",
-    "Webサイト制作": "Web design",
-    "サイトマップ": "Site map",
-    "プライバシーポリシー": "Privacy policy",
-    "このサイト": "About",
-    "楽しかったことも、うまくいかなかったことも。自分で歩いた旅を、動画と文章で。": "The good parts and the parts that went wrong: trips I walked myself, on video and in writing.",
-    "フッターメニュー": "Footer menu",
-    "© 2026 とも旅ちゃんねる": "© 2026 Tomo Travel Channel",
-    "ページの先頭へ ↑": "Back to top ↑"
-  }
+ "text": {
+  "とも旅のゲーム一覧": "Tomo Travel games",
+  "とも旅ちゃんねるVLOG": {
+   "h": "<span class=\"brand-gold\">Tomo Travel</span> Channel <span class=\"vlog-text\">VLOG</span>"
+  },
+  "とも旅のゲーム": "Tomo Travel games",
+  "旅の合間に、ひと遊び。": "A little play between trips.",
+  "旅先で出会った仲間や、旅動画で流れた曲をゲームにしました。4作品ともブラウザで遊べます。": "I turned friends I met on the road and songs from my travel videos into games. All four can be played in the browser.",
+  "とも旅ナイトウォーカー↓": {
+   "h": "Tomo Nightwalker<span aria-hidden=\"true\">↓</span>"
+  },
+  "とも旅ミュージック↓": {
+   "h": "Tomo Travel Music<span aria-hidden=\"true\">↓</span>"
+  },
+  "とも旅ミュージック2↓": {
+   "h": "Tomo Travel Music 2<span aria-hidden=\"true\">↓</span>"
+  },
+  "にゃんこラッシュ！↓": {
+   "h": "Nyanko Rush!<span aria-hidden=\"true\">↓</span>"
+  },
+  "マージパズル": "Merge puzzle",
+  "旅で出会った仲間を落として、同じ玉を合わせると進化します。V2.0では南国の夕景と玉のデザインを一新。落下ガイドで狙いを定め、5連鎖でフィーバーを目指そう。スマホのホーム画面からも遊べます。": "Drop friends from my travels onto the board and merge matching orbs to evolve them. V2.0 brings a new tropical sunset and redesigned orbs. Use the landing guide to line up five merges in a row and trigger Fever. You can also play from your phone’s home screen.",
+  "V2.0のプレイ画面とキャスト図鑑": "V2.0 gameplay and cast guide",
+  "Tomo Game V2.0をブラウザで遊ぶ": "Play Tomo Game V2.0 in the browser",
+  "旅で出会った仲間を盤面に落とし、同じ仲間をくっつけて進化させるパズルです。次にどの仲間になるかは図鑑でチェック。5回連続で合体させるとフィーバーに入ります。": "A puzzle where you drop friends I met on my travels onto the board and stick matching ones together to evolve them. Check the guidebook to see who comes next. Merge five times in a row to enter Fever.",
+  "ブラウザで遊ぶ ↗": {
+   "h": "Play in the browser <span aria-hidden=\"true\">↗</span>"
+  },
+  "南国の盤面と、旅で出会った仲間の図鑑": "The tropical board and a guidebook of friends met on the road",
+  "街歩きRPG": "City-walk RPG",
+  "とも旅ちゃんねるの仲間とチームを組んで、マニラ・マラテの夜を探索します。武器やスキルで敵の弱点を突き、自動で進む戦闘にタップや長押しで追撃できます。": "Team up with friends from Tomo Travel Channel and explore the Manila and Malate night. Hit enemies' weak points with weapons and skills, and add follow-up attacks to the auto-battles with taps and long presses.",
+  "Android版をダウンロード ↓": {
+   "h": "Download for Android <span aria-hidden=\"true\">↓</span>"
+  },
+  "育てた仲間で挑む夜の街のバトル": "Night-city battles with the friends you've trained",
+  "6キーのリズムゲーム": "6-key rhythm game",
+  "6キーのリズムゲーム ＆ リズムバトル": "6-key rhythm game & rhythm battle",
+  "カスタマイズ版「BEAT TRIPPER」が「アクションゲームの庵」に掲載されました。掲載特集を読む →": {
+   "h": "The customized version, \"BEAT TRIPPER,\" was featured on \"Action Game no Iori.\" <a href=\"beat-tripper/index.html\">Read the feature <span aria-hidden=\"true\">→</span></a>"
+  },
+  "「Charm Music Night」の演奏画面": "The play screen of \"Charm Music Night\"",
+  "とも旅ミュージックの更新履歴": "Tomo Travel Music update history",
+  "とも旅ミュージック2の更新履歴": "Tomo Travel Music 2 update history",
+  "とも旅ミュージック2をブラウザで遊ぶ": "Play Tomo Travel Music 2 in the browser",
+  "とも旅ミュージック2のAndroid版をダウンロード": "Download Tomo Travel Music 2 for Android",
+  "旅先で生まれた曲を、6つのキーで演奏しよう。全33曲・198譜面から選べます。「ファイターモード」では、演奏の一打が仲間の攻撃に。ボスをBREAKさせたら、奥義「とも旅ラッシュ」で一気に攻めよう。Android版は旧作に上書きして記録を引き継げます。": "Play 33 travel-inspired songs across 198 charts on six keys. In Fighter Mode, every note you hit becomes an attack. Break the boss’s guard, then unleash a Rush with your party. On Android, update over your previous installation to keep your records.",
+  "v4.0.1では、ファイターモードに8秒間の奥義「とも旅ラッシュ」が登場。光る星で発動し、リズムに合わせて叩くほど最後の一撃が強くなります。14エリアを巡って集める24種類のおみやげ、仲間の絆や連携、依頼も追加しました。リンゴの衣装を一新し、同じボスに時間切れになるたびにHPが10％ずつ、最大60％下がるようにしました。本編では100・300・500コンボで画面のふちが光ります。": "In v4.0.1, hit the rainbow star in Fighter Mode to start an eight-second Rush. Each hit powers up the finishing blow. Travel across 14 regions, collect 24 souvenirs, build bonds, pair up allies and take on quests. Ringo has a new outfit. Each timeout against the same boss reduces its health by 10%, up to 60%. In the main game, the screen edges light up at 100, 300 and 500 combos.",
+  "v3.1.0（とも旅ミュージック2）では、リズム×バトルの「ファイターモード」を大幅刷新して搭載しました。EASY〜CHAOSのどの難易度でも演奏すればST84まで攻略できる難易度補正と、放置だけでは倒せないボスのリズムバリア＆BREAKゲージを導入。50→100→150→200コンボ以上で全員の必殺技とカットイン演出が段階的に激化します。さらにST20〜84の進行で本編のCHAOS全33曲を解放可能（隠し難易度LUNATICは本編通常CHAOSのAAA解禁を維持）。Android版は旧「とも旅ミュージック」にそのまま上書きしてスコア・解禁記録を引き継げます。": "v3.1.0 (Tomo Travel Music 2) launches the overhauled Fighter Mode (rhythm × battle). Density-scaled damage lets active players clear up to ST84 on any difficulty (EASY–CHAOS), while bosses raise a Rhythm Barrier and BREAK gauge so pure idle play cannot defeat them alone. Team specials and cut-ins escalate dramatically at 50, 100, 150, and 200+ combos, and progressing ST20–ST84 unlocks all 33 CHAOS charts in the main game (hidden LUNATIC charts still require STANDARD CHAOS AAA). On Android, install directly over the original Tomo Travel Music to retain all scores and unlocks.",
+  "v2.6.2では、古いAndroid System WebViewでタイトルのSTARTボタンや結果のスコアが表示されない問題を修正しました。ゲームを起動できないほどWebViewが古い場合は、Google Playで更新するための案内が表示されます。": "v2.6.2 fixes an issue where the title's START button and result scores didn't appear on older Android System WebView. If WebView is too old to launch the game, you'll see a prompt to update it on Google Play.",
+  "v2.6.1では、リザルトで演出中の数字が確定スコアに重なる問題を修正しました。演奏キー周りの余分な枠を外し、判定ラインを見やすくしました。": "v2.6.1 fixes numbers in the results animation overlapping the final score. Extra frames around the play keys were removed to make the judgment line easier to see.",
+  "v2.6.0では、Venice、初めてのホーチミンへ、星降る夜に…、旅の終わりに、大人のひとり旅(男性)の5曲が加わりました。「星降る夜に…」の隠し譜面はLUNATIC LV.35です。リゾートプールのステージ背景も更新しました。": "v2.6.0 adds five songs: Venice, To Ho Chi Minh City for the First Time, On a Night of Falling Stars..., At the End of the Journey, and A Grown-up Solo Trip (Male). The hidden chart for \"On a Night of Falling Stars...\" is LUNATIC LV.35. The resort pool stage background was also updated.",
+  "v2.5.0では、タイトルからリザルトまで、夜のクラブをイメージした金色とネオンのデザインに刷新しました。レコード棚で曲を選び、写真入りの演奏券からプレイできます。宝石のようなノーツや判定の火花、ランクメダルを追加しました。光の演出は「設定 → 演出」で調整できます。": "v2.5.0 gives everything from the title to the results a gold-and-neon design inspired by a nightclub. Pick songs from the record shelf and play from a ticket with a photo. Gem-like notes, judgment sparks and rank medals were added. Lighting effects can be adjusted in \"Settings → Effects.\"",
+  "v2.4.3では横画面の見た目を縦画面に揃えました。丸みのある光沢ノーツ、横につぶれない宝石キー、奥行きのあるレーン、大きめの金色フレームで演奏できます。6つのキーの押せる範囲を確保し、ノーツの時刻・判定・速度設定はそのままです。": "v2.4.3 matches the landscape look to portrait. Play with rounded glossy notes, gem keys that don't squash sideways, lanes with depth and a larger gold frame. The press area of the six keys is kept, and note timing, judgment and speed settings are unchanged.",
+  "v2.4.2ではノーツ速度の初期値を3.0倍に変更しました。画像付きのクイックガイドで現在の速度と調整方法を紹介し、「速度を調整」からオプションへ移動できます。0.7〜4.0倍に変更でき、曲のテンポや押すタイミングは同じです。旧初期値の1.0倍・1.3倍は一度だけ3.0倍へ移行し、それ以外の調整値と、この版で選び直した速度は保持します。Android版の上書き更新の問題も修正しました。既存アプリを削除せずに更新できます。": "v2.4.2 changes the default note speed to 3.0x. A quick guide with pictures shows the current speed and how to adjust it, and \"Adjust speed\" takes you to the options. Speed can be set from 0.7x to 4.0x; song tempo and hit timing stay the same. The old defaults of 1.0x and 1.3x move to 3.0x once; other custom values and speeds you choose again in this version are kept. An issue with update-installing the Android version was also fixed, so you can update without deleting the existing app.",
+  "v2.4.0では新曲「MJ」とセブ島のステージを追加しました。難易度はEASY 4／NORMAL 8／HARD 17／HELL 24／CHAOS 29。金色のフレーム、宝石調キー、クリスタルの縁飾り、虹色の判定ラインと照明で、画面も華やかになりました。": "v2.4.0 adds the new song \"MJ\" and a Cebu stage. Difficulties are EASY 4 / NORMAL 8 / HARD 17 / HELL 24 / CHAOS 29. A gold frame, gem-style keys, crystal trim, and a rainbow judgment line and lighting make the screen more glamorous.",
+  "Charm Music NightのCHAOSはLV.27、甘い月のCHAOSはLV.29に譜面を変更。リゾートプールはEASY 7／NORMAL 11／HARD 16／HELL 22／CHAOS 26にし、新しくLUNATIC LV.31を追加しました。": "Charts changed: Charm Music Night CHAOS is now LV.27 and Sweet Moon CHAOS is LV.29. Resort Pool is now EASY 7 / NORMAL 11 / HARD 16 / HELL 22 / CHAOS 26, with a new LUNATIC LV.31.",
+  "新しいLUNATIC解禁条件は、通常CHAOSでAAA（900,000点）以上です。以前に解禁済みの譜面は引き継げます。通常HELLのクリアでCHAOSを解禁でき、FREEならゲージが0%になっても最後まで遊べます。15秒試聴、曲紹介、最高スコア・最高コンボ・クリア記録・レーティングにも対応。Android版は楽曲・背景・試聴を同梱し、オフラインで遊べます。": "The new LUNATIC unlock condition is AAA (900,000 points) or higher on regular CHAOS. Charts you already unlocked carry over. Clearing regular HELL unlocks CHAOS, and in FREE mode you can play to the end even if the gauge hits 0%. Also supports 15-second previews, song introductions, best score, best combo, clear records and ratings. The Android version includes the songs, backgrounds and previews, so it works offline.",
+  "v1.9.1では選曲中の試聴音量を、タイトルやメニューのBGMと同程度に下げました。「メニュー・試聴音量」でまとめて調整できます。演奏中の楽曲音量は従来のままです。": "v1.9.1 lowers the preview volume during song selection to about the level of the title and menu BGM. You can adjust both together in \"Menu / preview volume.\" The song volume during play is unchanged.",
+  "v1.9では17曲を追加し、演奏チケットは全27色に。曲のアタックに合わせた全135譜面を共通のLV基準で調整し、最高CHAOS LV.31まで遊べます。サビ付近の15秒試聴、曲ごとの紹介・動画リンク、最高スコア・最高コンボ・クリア記録に対応。日本語と英語で曲名も切り替わり、縦横どちらでも弾む判定とコンボを見ながら遊べます。": "v1.9 adds 17 songs, and play tickets now come in 27 colors. All 135 charts, matched to each song's attacks, are tuned to a common level standard, with up to CHAOS LV.31. Supports 15-second previews around the chorus, an introduction and video link for each song, and best score, best combo and clear records. Song titles switch between Japanese and English, and you can play in portrait or landscape while watching bouncy judgments and combos.",
+  "弾幕シューティング・ランナー": "Bullet-hell shooter runner",
+  "「+10」「×2」の猫耳ネオンゲートをくぐって仲間ネコと「ニャー！」弾幕を増殖させ、迫りくる猫好き人間の大群をキュン撃退する縦画面アクションです。全24ステージとエンドレスモード、今日のお題、招き猫ガチャ、全8種の描き下ろしエンディングを収録。日本語と英語の切替にも対応しています。": "A portrait-mode action game where you pass through \"+10\" and \"x2\" cat-ear neon gates to multiply your cat allies and \"Meow!\" barrages, and win over a horde of approaching cat lovers. Includes 24 stages, an endless mode, daily challenges, a lucky-cat gacha and 8 newly drawn endings. Switches between Japanese and English.",
+  "タイトル画面と、ネコの大群で挑む弾幕バトル": "The title screen and a barrage battle with a horde of cats",
+  "とも旅ちゃんねる トップへ": "To the Tomo Travel Channel home page",
+  "ホーチミンの旅行記へ": "To the Ho Chi Minh City travel journal",
+  "ゲームを選んで紹介へ移動": "Choose a game and jump to its introduction",
+  "Tomo Gameをブラウザで遊ぶ": "Play Tomo Game in the browser",
+  "丸い仲間を積み重ね、同じ仲間を合体させる盤面": "A board where round friends are stacked and matching ones merge",
+  "登場する仲間が顔写真で並ぶキャラクター図鑑": "A character guidebook with the friends lined up by their faces",
+  "とも旅ナイトウォーカーをブラウザで遊ぶ": "Play Tomo Nightwalker in the browser",
+  "夜の街で編成した仲間が敵と向かい合い、スキルを繰り出すバトル画面": "A battle screen where the team assembled in the night city faces enemies and unleashes skills",
+  "とも旅ミュージックをブラウザで遊ぶ": "Play Tomo Travel Music in the browser",
+  "「Charm Music Night」の演奏画面。色のついたノーツが手前の6つのキーへ流れます。": "The play screen of \"Charm Music Night.\" Colored notes flow toward the six keys in front.",
+  "にゃんこラッシュ！をブラウザで遊ぶ": "Play Nyanko Rush! in the browser",
+  "「にゃんこラッシュ！」のタイトル画面。ステージ選択、今日のお題、ガチャや図鑑が並びます。": "The title screen of \"Nyanko Rush!\" with stage select, daily challenges, gacha and the guidebook.",
+  "仲間ネコを増やしてニャー弾幕で猫好き大群を撃退するプレイ画面": "A play screen where you multiply your cat allies and fend off the cat-lover horde with meow barrages",
+  "ジュークボックスで気になる曲を試聴し、流れてくるノーツに合わせて6つのキーで演奏します。旅をテーマにした曲やオリジナル楽曲を含む全33曲・198譜面。日本語と英語、縦画面と横画面に対応しています。": "Preview songs on the jukebox, then play along with the falling notes on six keys. 33 songs and 198 charts, including travel-themed and original tracks. Supports Japanese and English, and both portrait and landscape.",
+  "v2.9.1では、コンボの表示位置をv2.8.0までと同じ判定文字のすぐ下（判定ラインの少し上）に戻しました。縦画面・横画面とも同じ位置に表示され、色変化や節目の演出はそのままです。": "v2.9.1 returns the combo counter to its previous position right below the judgement text, just above the strike line, in both portrait and landscape. Color changes and combo milestone effects remain unchanged.",
+  "v2.9.0では、演奏画面・リザルト・選曲と演奏券のデザインを更新しました。PERFECTや同時押しの光を強化し、500・1000コンボには専用の効果音が鳴ります。リザルトには自己ベストからの伸びと次のランクまでの点数が表示されます。": "v2.9.0 refreshes the play screen, results, record shelf, and song tickets. Perfect hits and successful chords have stronger visual feedback, and 500- and 1,000-combo milestones have distinct sound effects. Results show your personal-best improvement and the points you need for the next rank.",
+  "v2.8.0では、隠し難易度LUNATICを28曲に追加し、全33曲・198譜面になりました。各曲の通常CHAOSでAAA（900,000点）以上を出すと解禁されます。すでに条件を満たした曲は更新後すぐに遊べます。演奏券に解禁までの残り点数を表示し、Rooftop MagicのCHAOSをLV.30に調整しました。プレイ記録の文字も読みやすくしました。": "v2.8.0 adds the hidden LUNATIC difficulty to 28 songs, bringing the total to 33 songs and 198 charts. Score AAA (900,000 points) or higher on a song’s standard CHAOS chart to unlock it. Songs that already meet the requirement are available immediately after updating. Play tickets show how many points you still need, Rooftop Magic’s CHAOS chart is now LV.30, and play records are easier to read.",
+  "v2.7.6では、選曲画面を以前のレコード棚と金色のローラーに戻し、曲名がもう少し並ぶように余白を詰めました。「曲順」を開くと、15曲目など好きな番号に直接移動できます。「未クリア」の絞り込みは廃止しました。": "v2.7.6 brings back the previous record shelf and gold rollers, with tighter spacing to show more song titles. Open the song index to jump directly to a number such as song 15. The Uncleared filter has been removed.",
+  "v2.7.5では、レコードを曲番号順の一覧から選べます。「11–20」を押すと15曲目の近くへ移動でき、縦長のタブレットでは曲名が2列に並びます。演奏券の「プレイする」の下でノーツ速度、HIDDEN・SUDDEN、MIRROR・RANDOM、通常・FREEを切り替えられます。": "v2.7.5 lets you choose records from a numbered song list. Select 11–20 to jump near song 15. The list uses two columns on tablets in portrait orientation. Below Play on the play ticket, you can change note speed, HIDDEN/SUDDEN, MIRROR/RANDOM, and Standard/FREE.",
+  "v2.7.4では、狭いブラウザで選曲の文字が重なり、「演奏券へ」ボタンが切れる表示を修正しました。設定のタブも小さい画面で収まるよう調整しました。": "v2.7.4 fixes overlapping text on the song selection screen and a clipped play-ticket button in narrow browser windows. Settings tabs also fit smaller screens.",
+  "v2.7.3では、スコア・解禁・お気に入りなどの記録をファイルに書き出し、新しい端末で読み込めるようになりました。選曲の並べ替えと絞り込み、リザルト画像の保存・共有、PCのキー設定、一時停止からのやり直しも追加しました。MIRROR・RANDOM・HIDDEN・SUDDENは演奏券のオプションから選べます。": "v2.7.3 lets you export scores, unlocks, and favorites to a file and import them on a new device. It also adds song sorting and filtering, saving and sharing result images, PC key bindings, and restarting from pause. Choose MIRROR, RANDOM, HIDDEN, and SUDDEN from the play ticket options."
+ }
 }

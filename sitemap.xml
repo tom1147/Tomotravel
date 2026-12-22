@@ -3,12 +3,6 @@
   <url>
     <loc>https://tomotravel-pm.com/about</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-192.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/blog/cebu1st1</loc>
@@ -2524,9 +2518,6 @@
     <loc>https://tomotravel-pm.com/en/guide/malate-ktv-price</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-08/scene-01.webp</image:loc>
     </image:image>
     <image:image>
@@ -2560,10 +2551,16 @@
     <loc>https://tomotravel-pm.com/en/ktv/charm</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-logo.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-bar-stage.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-menu.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-cast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-sofa.webp</image:loc>
@@ -2572,10 +2569,13 @@
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-counter.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-cast.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-bar-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-entrance.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-line.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/uf67dP5Cg70/hqdefault.jpg</video:thumbnail_loc>
@@ -2589,28 +2589,16 @@
     <loc>https://tomotravel-pm.com/en/ktv/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/malate-map.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-exterior.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-floor.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/kamigo.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/ksayuri.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-lounge.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/kamigo.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2620,22 +2608,34 @@
       <image:loc>https://tomotravel-pm.com/ktv/photos/lex-lounge.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-exterior.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/lex-neon.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-vip.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-stage.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-birthday.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/lex-drinks.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-exterior.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-staff.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-front.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-vip.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-birthday.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-logo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-line.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/en/ktv/lex.html</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/5mqi8FUpd6g/hqdefault.jpg</video:thumbnail_loc>
@@ -2649,16 +2649,13 @@
     <loc>https://tomotravel-pm.com/en/ktv/newkaimoana</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-floor.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-runway.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-exterior.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-bar.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-exterior.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-runway.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/T4Azkowjg14/hqdefault.jpg</video:thumbnail_loc>
@@ -2672,9 +2669,6 @@
     <loc>https://tomotravel-pm.com/filming</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
     </image:image>
     <image:image>
@@ -2686,10 +2680,7 @@
   </url>
   <url>
     <loc>https://tomotravel-pm.com/games/beat-tripper/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/beat-tripper/stage.webp</image:loc>
     </image:image>
@@ -2700,9 +2691,6 @@
   <url>
     <loc>https://tomotravel-pm.com/games/</loc>
     <lastmod>2026-12-19</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/tomo-game-v2-cover.webp</image:loc>
     </image:image>
@@ -2738,9 +2726,6 @@
     <loc>https://tomotravel-pm.com/guide/cebu-jtv-price</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-07/scene-02.webp</image:loc>
     </image:image>
     <image:image>
@@ -2756,9 +2741,6 @@
   <url>
     <loc>https://tomotravel-pm.com/guide/cebu</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-05/scene-03.webp</image:loc>
     </image:image>
@@ -2776,9 +2758,6 @@
     <loc>https://tomotravel-pm.com/guide/hanoi</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-01/scene-01.webp</image:loc>
     </image:image>
     <image:image>
@@ -2794,9 +2773,6 @@
   <url>
     <loc>https://tomotravel-pm.com/guide/ho-chi-minh-nightlife</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/hochiminh2/bui-vien-night.webp</image:loc>
     </image:image>
@@ -2817,9 +2793,6 @@
     <loc>https://tomotravel-pm.com/guide/ho-chi-minh</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-07/scene-01.webp</image:loc>
     </image:image>
     <image:image>
@@ -2836,7 +2809,7 @@
     <loc>https://tomotravel-pm.com/guide/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/hero-night.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
@@ -2857,9 +2830,6 @@
   <url>
     <loc>https://tomotravel-pm.com/guide/malate-ktv-price</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila2-08/scene-01.webp</image:loc>
     </image:image>
@@ -2894,9 +2864,6 @@
     <loc>https://tomotravel-pm.com/guide/manila</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
     </image:image>
     <image:image>
@@ -2929,9 +2896,6 @@
     <loc>https://tomotravel-pm.com/guide/pattaya</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-01.webp</image:loc>
     </image:image>
     <image:image>
@@ -2955,9 +2919,6 @@
     <loc>https://tomotravel-pm.com/guide/solo-travel-costs</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-02.webp</image:loc>
     </image:image>
     <image:image>
@@ -2977,7 +2938,7 @@
     <loc>https://tomotravel-pm.com/guide/travel-prep</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/tomoicon-192.webp</image:loc>
@@ -2987,25 +2948,10 @@
     <loc>https://tomotravel-pm.com/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/hero-night.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-05/scene-03.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-07/scene-01.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-01/scene-01.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-01.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-03/scene-01.webp</image:loc>
@@ -3017,10 +2963,61 @@
       <image:loc>https://tomotravel-pm.com/images/travel/manila3-01/scene-01.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/thailand.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-192.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/vietnam.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/philippines.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/story.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/camera.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/phone.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/clothes.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/tissues.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/jacket.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/passport.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/cards.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/vpn.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/booking-expedia.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/booking-trip.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/booking-jtb.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/booking-flights.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/prep-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/prep-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/_design-assets/20261003-c1/contact-scene.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/uf67dP5Cg70/hqdefault.jpg</video:thumbnail_loc>
@@ -3034,10 +3031,16 @@
     <loc>https://tomotravel-pm.com/ktv/charm</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-logo.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-bar-stage.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-menu.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-cast.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-sofa.webp</image:loc>
@@ -3046,10 +3049,13 @@
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-counter.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-cast.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-bar-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/charm-entrance.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-line.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/uf67dP5Cg70/hqdefault.jpg</video:thumbnail_loc>
@@ -3063,28 +3069,16 @@
     <loc>https://tomotravel-pm.com/ktv/indexktv</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/malate-map.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/charm-stage.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-exterior.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-floor.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/kamigo.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/ksayuri.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-lounge.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/kamigo.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -3094,22 +3088,34 @@
       <image:loc>https://tomotravel-pm.com/ktv/photos/lex-lounge.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-exterior.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/lex-neon.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-vip.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-stage.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-birthday.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/lex-drinks.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-exterior.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-staff.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-front.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-vip.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-birthday.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-logo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/lex-line.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/ktv/lex.html</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/5mqi8FUpd6g/hqdefault.jpg</video:thumbnail_loc>
@@ -3123,16 +3129,13 @@
     <loc>https://tomotravel-pm.com/ktv/newkaimoana</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-floor.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-runway.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-exterior.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-bar.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-exterior.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/ktv/photos/newkai-runway.webp</image:loc>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/T4Azkowjg14/hqdefault.jpg</video:thumbnail_loc>
@@ -3149,16 +3152,10 @@
   <url>
     <loc>https://tomotravel-pm.com/privacy-policy</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videos/cebu-jtv</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/z5APVNRi0FQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【セブ島旅行初日夜前編】セブ島JTVってどんな感じ？夜遊びのリアル</video:title>
@@ -3170,9 +3167,6 @@
   <url>
     <loc>https://tomotravel-pm.com/videos/charm</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/uf67dP5Cg70/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【甘すぎ♡】マニラ夜遊び！ホテル内の隠れ家KTVへ【Charm Music Lounge】</video:title>
@@ -3185,15 +3179,36 @@
     <loc>https://tomotravel-pm.com/videos/</loc>
     <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila2-02/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-07/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/hochiminh2-07/scene-03.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/thailand-04/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila2-08/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/hanoi-hochiminh-01/scene-01.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila3-02/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-05/scene-02.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/images/travel/manila-cebu-01/scene-03.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://tomotravel-pm.com/videos/new-kai-moana</loc>
     <lastmod>2026-12-22</lastmod>
-    <image:image>
-      <image:loc>https://tomotravel-pm.com/images/tomoicon-96.webp</image:loc>
-    </image:image>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/T4Azkowjg14/hqdefault.jpg</video:thumbnail_loc>
       <video:title>【フィリピン】マラテのJTVに潜入！マニラの夜遊びでおすすめのお店！【New Kai Moana】</video:title>

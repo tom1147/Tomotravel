@@ -5,22 +5,27 @@ GitHubのmainにpushすると、Netlifyが自動で公開します。
 ## フォルダの中身
 
 ページ
-  index.html               トップ
+  index.html               トップ（手で編集）
   about.html               プロフィール
   filming.html             店舗の動画取材（旧 /traveltest から転送）
   lp-service.html          LP制作の案内。仕事用の独自デザイン（手で編集）
   privacy-policy.html      プライバシーポリシー
   guide/                   旅先ガイド（街ごと、質問ごと）と旅の準備
-  ktv/                     マラテのKTV・JTVマップと店のページ、店の写真（ktv/photos）
+  ktv/                     マラテのKTV・JTVマップと店のページ（手で編集）、店の写真（ktv/photos）
   videos/                  動画の一覧と視聴ページ
   blog.html, blog/         旅行記87本とシリーズ一覧
   cebu2nd1.html ほか1本    昔からのURLを残している旅行記
-  games/                   ゲームの紹介（本文は手で編集）
+  games/                   ゲームの紹介（手で編集）
   en/                      英語のページ（検索向け）
   portfolio/               Webサイト制作のページ。元のデータは .portfolio-src/
 
 部品
-  assets/                  共通のデザイン（site-*.css, site.js）と日英の切り替え（i18n.js）
+  tokens.css               トップの色と書体
+  assets/home-*.css, *.js  トップのデザイン。黒と金の元になるもの
+  assets/site-cinema.css   旅先ガイド、動画、プロフィールなど（トップと同じ黒と金）
+  assets/ktv-extras.css    KTVのページの料金表と言語ボタン
+  assets/site-base.css     旅行記。昼は白い紙面、夜の記事は黒と金（色は site-tokens.css）
+  assets/i18n.js           日英の切り替え
   images/travel/           旅行記の写真
   i18n/en/                 英語表示の辞書
 
@@ -37,16 +42,20 @@ GitHubのmainにpushすると、Netlifyが自動で公開します。
 
 ## 直す場所
 
+トップ                  index.html（新着の記事だけは自動で入ります）
+KTVマップと店のページ   ktv/*.html（料金表とヘッダーは自動で入ります）
 旅行記の本文            docs/travel-articles.json、docs/travel-legacy-early.json
 記事のタイトルと昼夜    docs/article-titles.json
 旅先ガイド              scripts/guide_content.py
 旅の準備と広告リンク    scripts/prep_content.py
-KTVの料金と店の情報     scripts/ktv_content.py
-トップ、動画、紹介      scripts/build_site_pages.py
-ヘッダー、フッター      scripts/site_shell.py
+KTVの料金表             scripts/ktv_content.py（店のページの本文は ktv/*.html も直す）
+KTVのヘッダー           docs/pages/ktv-header.html
+動画、プロフィール、取材 scripts/build_site_pages.py
+ヘッダー、フッター      index.html のヘッダーが、旅先ガイドなどにも使われます。フッターと旅行記は scripts/site_shell.py
 プライバシーポリシー    docs/pages/privacy-policy.html
 
-生成されるHTMLは直接直しても、次の生成で元に戻ります。
+「手で編集」以外のHTMLは、直接直しても次の生成で元に戻ります。
+手で編集するページの中の <!-- 名前:start --> から <!-- 名前:end --> までは、自動で書き換わります。
 
 ## 作り直しと確認
 

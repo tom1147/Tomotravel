@@ -89,7 +89,7 @@ h1, h2, h3, h4, p, figure { margin: 0; }
 .story-intro > p:first-child::first-line { font-weight: 700; }
 .pr-disclosure { display: flex; gap: 10px; align-items: center; font-size: 12px; line-height: 1.7; color: var(--muted); margin-bottom: 26px; }
 .pr-disclosure span { font-family: var(--font-latin); font-size: 12px; font-weight: 800; letter-spacing: .1em; border: 1px solid currentColor; padding: 1px 6px; border-radius: 2px; }
-.record-note { font-size: 13px; color: var(--muted); border-left: 2px solid var(--accent); padding: 8px 16px; margin: 26px 0 40px; line-height: 1.8; }
+
 .story-section { position: relative; margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
 .section-number { font-family: var(--font-latin); font-size: 12px; letter-spacing: .14em; color: var(--accent); line-height: 1; font-weight: 700; margin-bottom: 14px; }
 .story-section h2 { font-family: var(--font-display); font-size: 27px; line-height: 1.65; margin-bottom: 18px; font-weight: 800; }
@@ -318,11 +318,10 @@ h1, h2, h3, h4, p, figure { margin: 0; }
 .faq-item[open] summary::after { transform: rotate(45deg); }
 .faq-answer { padding: 0 0 20px; font-size: 14px; line-height: 2; color: var(--muted); }
 
-
 @media (min-width: 1500px) { :root { --shell: 1240px; } }
 @media (max-width: 1100px) {
   .travel-shell { width: calc(100% - 56px); }
-  .opening-grid{ gap: 34px; }
+  .opening-grid { gap: 34px; }
   .reading-grid { grid-template-columns: minmax(0, 1fr) 220px; gap: 40px; }
   .article-grid { gap: 40px 24px; }
   .post-copy h2, .post-copy h3 { font-size: 16px; }
@@ -340,9 +339,9 @@ h1, h2, h3, h4, p, figure { margin: 0; }
   .mobile-contents li a { font-size: 13px; border-top: 1px solid var(--line); }
   .mobile-contents ol ol a { border-top: 0; }
   .travel-video { margin-bottom: 36px; }
-  .opening-grid{ grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .opening-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .opening-note { max-width: 680px; }
-  .story-opening h1{ font-size: 30px; }
+  .story-opening h1 { font-size: 30px; }
   .article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .collection-opening { grid-template-columns: minmax(0, 1fr); gap: 30px; padding-bottom: 48px; }
   .collection-opening figure { order: -1; }
@@ -360,7 +359,7 @@ h1, h2, h3, h4, p, figure { margin: 0; }
   .travel-breadcrumb a { white-space: normal; }
   .story-opening { padding: 22px 0 26px; }
   .eyebrow { font-size: 12px; margin-bottom: 10px; letter-spacing: .1em; }
-  .story-opening h1{ font-size: 24px; line-height: 1.6; }
+  .story-opening h1 { font-size: 24px; line-height: 1.6; }
   .standfirst { font-size: 13px; }
   .story-meta { margin-top: 22px; font-size: 12px; gap: 6px 0; }
   .story-meta li { margin-right: 20px; }

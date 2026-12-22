@@ -873,7 +873,15 @@
     "セブ島ファースト編｜動画と写真で読む旅行記": "Cebu, trip 1: stories, videos and photos",
     "セブ島セカンド編｜動画と写真で読む旅行記": "Cebu, trip 2: stories, videos and photos",
     "セブ島サード編｜動画と写真で読む旅行記": "Cebu, trip 3: stories, videos and photos",
-    "旅ブログ｜タイ・ベトナム・フィリピン・日本のひとり旅": "Travel blog: solo trips in Thailand, Vietnam, the Philippines and Japan"
+    "旅ブログ｜タイ・ベトナム・フィリピン・日本のひとり旅": "Travel blog: solo trips in Thailand, Vietnam, the Philippines and Japan",
+    "Android版をDL（v42.0.1） ↓": {
+      "h": "Download for Android (v42.0.1) <span aria-hidden=\"true\">↓</span>"
+    },
+    "旅先ガイドへ": "Go to Guides",
+    "とも旅ちゃんねるVLOG": {
+      "h": "<span class=\"brand-gold\">Tomo Travel</span> Channel <span class=\"vlog-text\">VLOG</span>",
+      "t": "Tomo Travel Channel VLOG"
+    }
   },
   "patterns": [
     [

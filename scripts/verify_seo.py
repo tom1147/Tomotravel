@@ -160,7 +160,7 @@ def main(output=None):
                                 errors.append(f'{source}: missing video destination anchor {target}')
         link_graph[url] = outgoing
         for ident in ['header-placeholder', 'footer-placeholder', 'sidebar-placeholder', 'site-header']:
-            if f'id="{ident}"' in text and f'seo-include:{ident}:start' not in text:
+            if f'id="{ident}"' in text and f'{ident}:start -->' not in text:
                 errors.append(f'{source}: {ident} depends on JavaScript')
     reachable, todo = set(), [ORIGIN + '/']
     while todo:

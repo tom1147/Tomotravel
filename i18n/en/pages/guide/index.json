@@ -1,5 +1,6 @@
 {
   "text": {
+    "自分で歩いて払った記録から、旅の前に知りたいことを街ごと、質問ごとにまとめました。": "What you want to know before a trip, by city and by question, from places I walked and prices I paid.",
     "マニラ空港からマラテへ": "Manila airport to Malate",
     "Grabで290ペソ": "290 pesos by Grab",
     "マラテの治安": "Safety in Malate",
@@ -20,10 +21,12 @@
     "ホーチミンの夜の街": "Ho Chi Minh City at night",
     "3つのエリアを比較": "Three areas compared",
     "夜の街": "Night out",
-    "ホーム": "Home",
     "旅先ガイド": "Guides",
+    "旅で出会う、もうひとつの世界。": {
+      "h": "Another world,<br>met on the road."
+    },
+    "ホーム": "Home",
     "パンくず": "Breadcrumb",
-    "自分で歩いて払った記録から、旅の前に知りたいことを街ごと、質問ごとにまとめました。": "What you want to know before a trip, by city and by question, from places I walked and prices I paid.",
     "街から選ぶ": "Choose a city",
     "マニラ": "Manila",
     "旅行記22本": "22 stories",
@@ -36,16 +39,6 @@
     "パタヤ": "Pattaya",
     "旅行記8本": "8 stories",
     "旅先ガイド｜マニラ・セブ・ホーチミン・ハノイ・パタヤの一人旅": "Guides: solo travel in Manila, Cebu, Ho Chi Minh City, Hanoi and Pattaya",
-    "KTVマップ": "KTV map",
-    "動画": "Videos",
-    "ブログ": "Blog",
-    "ゲーム": "Games",
-    "お問い合わせ": "Contact",
-    "本文へ移動": "Skip to content",
-    "とも旅ちゃんねる ホーム": "Tomo Travel Channel home",
-    "メインメニュー": "Main menu",
-    "ひとりで歩いた、旅の記録。": "Notes from travelling solo",
-    "とも旅ちゃんねる": "Tomo Travel Channel",
     "旅先": "Destinations",
     "空港からマラテへ": "Airport to Malate",
     "調べる": "Practical guides",
@@ -60,6 +53,7 @@
     "プライバシーポリシー": "Privacy policy",
     "このサイト": "About",
     "楽しかったことも、うまくいかなかったことも。自分で歩いた旅を、動画と文章で。": "The good parts and the parts that went wrong: trips I walked myself, on video and in writing.",
+    "とも旅ちゃんねる": "Tomo Travel Channel",
     "フッターメニュー": "Footer menu",
     "© 2026 とも旅ちゃんねる": "© 2026 Tomo Travel Channel",
     "ページの先頭へ ↑": "Back to top ↑"

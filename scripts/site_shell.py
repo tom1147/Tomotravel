@@ -1,9 +1,9 @@
-"""The one header, footer and page frame shared by every page of the site.
+"""Page frames shared by the generated pages.
 
-Two looks, one brand:
-- day   (theme-day):   travel stories, city guides, how-to pages. White paper, navy ink.
-- night (theme-night): KTV/JTV, bars and night-out stories, games. Navy-black, gold.
-The LP service page and the portfolio are business pages with their own design.
+- look='cinema': guides, videos, profile, enquiries and the like. Black and gold, with the header
+  of the home page (index.html is the original; the header is copied from there at build time).
+- look='paper' : the blog. White paper by day (theme-day), black and gold for nights out (theme-night).
+The home page, the KTV pages and the games are written by hand; the LP and the portfolio are separate.
 """
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ SITE = {'ja': 'とも旅ちゃんねる', 'en': 'Tomo Travel Channel'}
 UPDATED = '2026-12-22'
 CHANNEL = 'https://www.youtube.com/@TomoTravel-PM'
 X_ACCOUNT = 'https://x.com/tomotravel_pm'
-VERSION = '20261222'
+VERSION = '20261223'
 I18N_VERSION = '20261222'
 
 # key, path, Japanese, English
@@ -97,6 +97,33 @@ def styles(pages=False):
     return ''.join(f'<link rel="stylesheet" href="/assets/{s}?v={VERSION}">' for s in sheets) + f'<script src="/assets/site.js?v={VERSION}" defer></script>'
 
 
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@500;600;700&amp;family=Klee+One:wght@400;600&amp;display=swap">')
+
+
+def cinema_styles():
+    return FONTS + styles(True) + f'<link rel="stylesheet" href="/tokens.css?v={VERSION}"><link rel="stylesheet" href="/assets/site-cinema.css?v={VERSION}"><script src="/assets/home-cinematic.js?v={VERSION}" defer></script>'
+
+
+def cinema_header(current='', lang='ja', alternate='/'):
+    """The home page's own header, with its section links pointed back at the home page."""
+    source = (Path(__file__).resolve().parents[1] / 'index.html').read_text(encoding='utf-8')
+    text = re.search(r'<header id="header">.*?</header>', source, re.S)[0]
+    text = re.sub(r'>\s+<', '><', text).replace('href="#destinations"', 'href="/videos/"').replace('href="#', 'href="/#').replace(ORIGIN + '/"', '/"').replace(f'href="{ORIGIN}/', 'href="/')
+    target = {'guide': '/guide/', 'ktv': '/ktv/indexktv', 'videos': '/videos/', 'contact': '/#contact'}.get(current)
+    if target:
+        text = text.replace(f'href="{target}"', f'href="{target}" aria-current="page"', 1)
+    if lang == 'en':
+        from translate_html import english
+        missing = []
+        text = english(text, 'index', missing)
+        assert not missing, f'No English for the header: {missing}'
+        text = text.replace('href="/ktv/indexktv"', 'href="/en/ktv/"').replace(
+            '<div data-lang-switch></div>', f'<div class="tt-lang" role="group" aria-label="Language"><a class="tt-lang__btn" href="{alternate}?lang=ja" lang="ja" hreflang="ja">日本語</a><span class="tt-lang__btn" aria-current="true">English</span></div>')
+        assert 'aria-current="true">English' in text
+    return f'<a class="skip-link" href="#main-content">{"Skip to content" if lang == "en" else "本文へ移動"}</a>\n{text}'
+
+
 def lang_switch(lang, alternate):
     if lang == 'en':
         return (f'<div class="header-lang"><div class="tt-lang tt-lang--inline" role="group" aria-label="Language"><a class="tt-lang__btn" href="{alternate}?lang=ja" lang="ja" hreflang="ja">日本語</a>'
@@ -136,7 +163,7 @@ def footer(lang='ja', words=None):
 
 
 def page(*, path, title, description, body, mood='day', current='', lang='ja', image='', kind='page', words=None,
-         alternates=None, head='', body_class='', schema=None, published='', modified='', pages_css=True, header_mood='', wrap=True):
+         alternates=None, head='', body_class='', schema=None, published='', modified='', pages_css=True, header_mood='', wrap=True, look='paper'):
     """A complete document. build_seo.py adds canonical-derived metadata and JSON-LD afterwards."""
     t = words or Words(lang)
     alternates = alternates or {}
@@ -147,17 +174,20 @@ def page(*, path, title, description, body, mood='day', current='', lang='ja', i
     dates = (f'<meta property="article:published_time" content="{published}">' if published else '') + (f'<meta property="article:modified_time" content="{modified or published}">' if published else '')
     script = f'<script src="/assets/i18n.js?v={I18N_VERSION}"></script>' if lang == 'ja' else "<script>try{localStorage.setItem('tt-lang','en')}catch(e){}</script>"
     full = f'{title} | {SITE[lang]}'
+    cinema = look == 'cinema'
+    theme = '#0a0f0d' if cinema else '#080d0c' if mood == 'night' else '#faf9f5'
+    top = cinema_header(current, lang, alternates.get('ja', '/')) if cinema else header(current, lang, alternates.get('ja', '/'), t, header_mood)
     return f'''<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {GTAG}
 <title>{esc(full)}</title>
 <meta name="description" content="{esc(description)}"><meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="theme-color" content="{'#0b1220' if mood == 'night' else '#faf9f5'}"><meta name="site-page-type" content="{kind}">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="theme-color" content="{theme}"><meta name="site-page-type" content="{kind}">
 {dates}<meta property="og:image" content="{image if image.startswith('http') else ORIGIN + '/' + (image or '/images/tomoicon.png').lstrip('/')}">
 <link rel="canonical" href="{ORIGIN + path}"><link rel="icon" href="/favicon.ico">{links}
-{styles(pages_css)}{head}
+{cinema_styles() if cinema else styles(pages_css)}{head}
 {script}{graph}
-</head><body id="top" class="travel-site theme-{mood} {body_class}" data-page-type="{kind}">{header(current, lang, alternates.get('ja', '/'), t, header_mood)}
+</head><body id="top" class="travel-site {'cinema' if cinema else 'theme-' + mood} {body_class}" data-page-type="{kind}">{top}
 {f'<main id="main-content" tabindex="-1">{body}</main>' if wrap else body}
 {footer(lang, t)}</body></html>
 '''

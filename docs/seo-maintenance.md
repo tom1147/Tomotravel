@@ -32,13 +32,14 @@
 
 ## 英語のページ
 
-`/en/` 以下は、検索から直接来る人のための英語ページ。日本語ページと `hreflang` で結ばれている。追加するときは、`scripts/guide_content.py` の対象ガイドに `'english': True` を付ける。
+`/en/` 以下は、検索から直接来る人のための英語ページ。日本語ページと `hreflang` で結ばれている。追加するときは、`scripts/guide_content.py` の対象ガイドに `'english': True` を付ける。`/en/ktv/` は、日本語のKTVのページと辞書から自動で作られる。訳のない文があると、生成が止まって知らせる。
 
 ## 店の休業や料金の変更
 
-1. `scripts/ktv_content.py` の `SHOPS` と `DETAIL` を直す。休業中は `closed` と `notice` を使う。
+1. `scripts/ktv_content.py` の `SHOPS` を直す。KTVマップの料金表、旅先ガイド、英語のページに反映される。休業中は `closed` を付ける。
+   店のページの本文（`ktv/charm.html` など）と英語（`i18n/en/pages/ktv/`）は、別に手で直す。
 2. 店のJSON-LDは `docs/ktv-business-data.json`。休業中の店に、現在の営業時間や料金を残さない。
-3. New Kai Moanaは2026年9月19日の時点で改装休業中と案内している。再開を確認したら、`closed`、`notice`、`status` を外し、JSON-LDに営業時間を戻す。
+3. New Kai Moanaは2026年9月19日の時点で改装休業中と案内している。再開を確認したら、`closed` と `status` を直し、`ktv/newkaimoana.html` と `ktv/indexktv.html` の案内を外し、JSON-LDに営業時間を戻す。
 
 ## 動画
 
