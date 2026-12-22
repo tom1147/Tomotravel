@@ -1,0 +1,416 @@
+{
+ "charm": [
+  {
+   "@type": "Article",
+   "@id": "https://tomotravel-pm.com/ktv/charm#article",
+   "mainEntityOfPage": {
+    "@id": "https://tomotravel-pm.com/ktv/charm#webpage"
+   },
+   "headline": "Charm KTV Malate（チャーム）｜マラテKTV/JTV料金・アクセス",
+   "description": "マニラ・マラテのKTV/JTV（日本式KTV）「Charm KTV Malate（Charm Music Lounge）」を紹介。料金システム、店内写真、LINE問い合わせ、アクセス、Manila Crown Palace Hotel 3階の場所を案内します。",
+   "inLanguage": "ja",
+   "datePublished": "2026-06-04T18:00:00+09:00",
+   "author": {
+    "@id": "https://tomotravel-pm.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://tomotravel-pm.com/#organization"
+   },
+   "image": [
+    "https://tomotravel-pm.com/ktv/photos/charm-stage.webp",
+    "https://tomotravel-pm.com/ktv/photos/charm-entrance.webp",
+    "https://tomotravel-pm.com/ktv/photos/charm-menu.webp"
+   ],
+   "about": {
+    "@id": "https://tomotravel-pm.com/ktv/charm#business"
+   },
+   "mainEntity": {
+    "@id": "https://tomotravel-pm.com/ktv/charm#business"
+   },
+   "mentions": [
+    {
+     "@type": "Place",
+     "name": "Malate, Manila"
+    },
+    {
+     "@type": "Thing",
+     "name": "Charm KTV"
+    },
+    {
+     "@type": "Thing",
+     "name": "Charm JTV"
+    },
+    {
+     "@type": "Thing",
+     "name": "JTV（日本式KTV）"
+    },
+    {
+     "@type": "Thing",
+     "name": "マラテKTV"
+    },
+    {
+     "@type": "Thing",
+     "name": "マラテJTV"
+    }
+   ],
+   "keywords": [
+    "Charm KTV",
+    "Charm KTV Malate",
+    "Charm JTV",
+    "Charm Music Lounge",
+    "Charm Malate",
+    "チャーム KTV",
+    "マラテKTV",
+    "マラテJTV",
+    "日本式KTV",
+    "Japanese KTV Manila"
+   ],
+   "isPartOf": {
+    "@id": "https://tomotravel-pm.com/#website"
+   }
+  },
+  {
+   "@type": [
+    "EntertainmentBusiness",
+    "LocalBusiness"
+   ],
+   "@id": "https://tomotravel-pm.com/ktv/charm#business",
+   "name": "Charm Music Lounge",
+   "alternateName": [
+    "Charm KTV",
+    "Charm JTV",
+    "Charm Malate",
+    "Charm KTV Malate",
+    "Charm JTV Malate",
+    "Charm KTV Manila",
+    "Charm JTV Manila",
+    "Charm Music Lounge Manila",
+    "Charm Japanese KTV Manila",
+    "チャーム KTV",
+    "チャーム JTV",
+    "チャーム マラテ",
+    "Charm マラテ",
+    "Charm KTV マラテ"
+   ],
+   "description": "フィリピン・マニラのマラテ、Manila Crown Palace Hotel 3階にある日本式KTV（JTV）ラウンジ。Charm KTV Malate / Charm Music Loungeとして探される店舗で、ホテル入口の黄色いCharmサインと3階が目印です。",
+   "url": "https://tomotravel-pm.com/ktv/charm",
+   "telephone": "+63 947 758 3127",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://tomotravel-pm.com/ktv/photos/charm-logo.webp",
+    "width": 360,
+    "height": 360
+   },
+   "image": [
+    "https://tomotravel-pm.com/ktv/photos/charm-stage.webp",
+    "https://tomotravel-pm.com/ktv/photos/charm-entrance.webp",
+    "https://tomotravel-pm.com/ktv/photos/charm-menu.webp"
+   ],
+   "priceRange": "Set 90 min PHP 600, Request PHP 500, Ladies Drink PHP 500, VIP Room & Set PHP 1,500",
+   "currenciesAccepted": "PHP",
+   "areaServed": [
+    "Malate",
+    "Manila",
+    "Metro Manila"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3rd Floor, Manila Crown Palace Hotel, 1726 Adriatico St, Malate",
+    "addressLocality": "Manila",
+    "addressRegion": "Metro Manila",
+    "postalCode": "1004",
+    "addressCountry": "PH"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Charm%20Music%20Lounge%201726%20Adriatico%20St%20Malate%20Manila%20Crown%20Palace%20Hotel",
+   "sameAs": [
+    "https://www.facebook.com/profile.php?id=61583704600825"
+   ],
+   "keywords": "Charm KTV, Charm KTV Malate, Charm JTV, Charm JTV Malate, Charm Music Lounge, Charm Malate, Charm KTV Manila, Charm JTV Manila, チャーム KTV, チャーム JTV, チャーム マラテ, マラテKTV, マラテJTV, マニラKTV, マニラJTV, 日本式KTV, Japanese KTV Manila",
+   "containedInPlace": {
+    "@type": "Hotel",
+    "name": "Manila Crown Palace Hotel",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "1726 Adriatico St, Malate",
+     "addressLocality": "Manila",
+     "addressRegion": "Metro Manila",
+     "postalCode": "1004",
+     "addressCountry": "PH"
+    }
+   },
+   "amenityFeature": [
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "VIP Room",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "KTV Lounge",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "JTV / Japanese KTV Lounge",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "LINE Contact",
+     "value": true
+    }
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Charm KTV 料金システム",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "name": "Set 90 min",
+      "price": "500",
+      "priceCurrency": "PHP",
+      "url": "https://tomotravel-pm.com/ktv/charm#menu-title"
+     },
+     {
+      "@type": "Offer",
+      "name": "Request",
+      "price": "500",
+      "priceCurrency": "PHP",
+      "url": "https://tomotravel-pm.com/ktv/charm#menu-title"
+     },
+     {
+      "@type": "Offer",
+      "name": "Ladies Drink",
+      "price": "400",
+      "priceCurrency": "PHP",
+      "url": "https://tomotravel-pm.com/ktv/charm#menu-title"
+     },
+     {
+      "@type": "Offer",
+      "name": "VIP Room & Set",
+      "price": "1500",
+      "priceCurrency": "PHP",
+      "url": "https://tomotravel-pm.com/ktv/charm#menu-title"
+     }
+    ]
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Business type",
+     "value": "KTV（JTV／日本式KTV）"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Search name",
+     "value": "Charm KTV Malate / Charm JTV Malate / Charm Music Lounge"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Location note",
+     "value": "Manila Crown Palace Hotel内3階。場所が分かりにくいため、ホテル入口の黄色いCharmサインを目印にしてください。"
+    }
+   ]
+  }
+ ],
+ "lex": [
+  {
+   "@type": "NightClub",
+   "@id": "https://tomotravel-pm.com/ktv/lex#business",
+   "name": "LEX Music Lounge",
+   "alternateName": "LEX Music Lounge Malate",
+   "description": "フィリピン・マニラのマラテにある日本式KTV（JTV）。ブルーネオンが印象的な店内で、音楽、お酒、マラテの夜の雰囲気を楽しめる店舗です。",
+   "url": "https://tomotravel-pm.com/ktv/lex",
+   "image": [
+    "https://tomotravel-pm.com/ktv/photos/lex-stage.webp",
+    "https://tomotravel-pm.com/ktv/photos/lex-lounge.webp",
+    "https://tomotravel-pm.com/ktv/photos/lex-exterior.webp"
+   ],
+   "telephone": "09530650690",
+   "priceRange": "₱₱",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "522 Alonzo St, Malate",
+    "addressLocality": "Manila",
+    "addressRegion": "Metro Manila",
+    "postalCode": "1004",
+    "addressCountry": "PH"
+   },
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=522%20Alonzo%20St%2C%20Malate%2C%20Manila%2C%201004%20Metro%20Manila%2C%20Philippines",
+   "areaServed": [
+    "Malate",
+    "Manila",
+    "Metro Manila"
+   ],
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "opens": "19:00",
+     "closes": "03:00"
+    }
+   ],
+   "sameAs": [
+    "https://www.tiktok.com/@lex.music.lounge",
+    "https://www.facebook.com/profile.php?id=61581105310403",
+    "https://line.me/ti/p/Mm56vaXdLX"
+   ],
+   "mainEntityOfPage": {
+    "@id": "https://tomotravel-pm.com/ktv/lex#webpage"
+   }
+  }
+ ],
+ "newkaimoana": [
+  {
+   "@type": "Article",
+   "@id": "https://tomotravel-pm.com/ktv/newkaimoana#article",
+   "mainEntityOfPage": {
+    "@id": "https://tomotravel-pm.com/ktv/newkaimoana#webpage"
+   },
+   "headline": "New Kai Moana（ニューカイモアナ）｜マラテKTV/JTV料金・アクセス",
+   "description": "New Kai Moana（ニューカイモアナ）は現在リニューアルのためクローズ中とのことです。マニラ・マラテの日本式KTV/JTVの休業前の店内、料金システム、VIPルーム、アクセス、公式SNSを紹介する記事です。",
+   "inLanguage": "ja",
+   "datePublished": "2026-05-20T18:00:00+09:00",
+   "author": {
+    "@id": "https://tomotravel-pm.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://tomotravel-pm.com/#organization"
+   },
+   "image": [
+    "https://tomotravel-pm.com/ktv/photos/newkai-floor.webp",
+    "https://tomotravel-pm.com/ktv/photos/newkai-exterior.webp",
+    "https://tomotravel-pm.com/ktv/photos/newkai-runway.webp"
+   ],
+   "about": {
+    "@id": "https://tomotravel-pm.com/ktv/newkaimoana#localbusiness"
+   },
+   "mentions": [
+    {
+     "@type": "Place",
+     "name": "Malate, Manila"
+    },
+    {
+     "@type": "Thing",
+     "name": "JTV（日本式KTV）"
+    },
+    {
+     "@type": "Thing",
+     "name": "KTV"
+    },
+    {
+     "@type": "Thing",
+     "name": "マラテKTV"
+    },
+    {
+     "@type": "Thing",
+     "name": "マラテJTV"
+    }
+   ],
+   "keywords": [
+    "New Kai Moana",
+    "ニューカイモアナ",
+    "マラテKTV",
+    "マラテJTV",
+    "マニラKTV",
+    "日本式KTV",
+    "Japanese KTV Manila",
+    "Malate nightlife"
+   ],
+   "isPartOf": {
+    "@id": "https://tomotravel-pm.com/#website"
+   },
+   "mainEntity": {
+    "@id": "https://tomotravel-pm.com/ktv/newkaimoana#localbusiness"
+   }
+  },
+  {
+   "@type": [
+    "EntertainmentBusiness",
+    "LocalBusiness"
+   ],
+   "@id": "https://tomotravel-pm.com/ktv/newkaimoana#localbusiness",
+   "name": "New Kai Moana",
+   "description": "現在リニューアルのためクローズ中とのことです。以下は休業前の紹介情報です。フィリピン・マニラのマラテ、Gen. Malvar Street沿いにある日本式KTV（JTV）ラウンジ。青紫ネオンの店内、ランウェイ式ショーアップ、ローテーションシステム、VIPルームが特徴です。",
+   "telephone": "+63-2-8559-9439",
+   "sameAs": [
+    "https://www.instagram.com/newkaimoana/",
+    "https://www.facebook.com/p/New-Kai-Moana-61583296700657/",
+    "https://x.com/New_Kai_Moana",
+    "https://www.tiktok.com/@newkaimoana.jtv"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2floor, 558 Gen. Malvar St, Malate",
+    "addressLocality": "Manila",
+    "addressRegion": "Metro Manila",
+    "postalCode": "1004",
+    "addressCountry": "PH"
+   },
+   "image": [
+    "https://tomotravel-pm.com/ktv/photos/newkai-floor.webp",
+    "https://tomotravel-pm.com/ktv/photos/newkai-exterior.webp",
+    "https://tomotravel-pm.com/ktv/photos/newkai-runway.webp"
+   ],
+   "url": "https://tomotravel-pm.com/ktv/newkaimoana",
+   "alternateName": [
+    "New Kai Moana JTV",
+    "New Kai Moana KTV",
+    "New Kai Moana Malate",
+    "ニューカイモアナ",
+    "ニューカイモアナ マラテ",
+    "マラテ New Kai Moana"
+   ],
+   "keywords": "New Kai Moana, New Kai Moana Malate, New Kai Moana JTV, New Kai Moana KTV, ニューカイモアナ, マラテKTV, マラテJTV, マニラKTV, マニラJTV, 日本式KTV, Japanese KTV Manila",
+   "currenciesAccepted": "PHP",
+   "areaServed": [
+    "Malate",
+    "Manila",
+    "Metro Manila"
+   ],
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=New%20Kai%20Moana%20558%20Gen.%20Malvar%20St%20Malate%20Manila%201004%20Metro%20Manila%20Philippines",
+   "amenityFeature": [
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Runway Show-up",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "Rotation System",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "VIP Room",
+     "value": true
+    },
+    {
+     "@type": "LocationFeatureSpecification",
+     "name": "JTV / Japanese KTV Lounge",
+     "value": true
+    }
+   ],
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "Business type",
+     "value": "JTV（日本式KTV）/ KTV Lounge"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "Location note",
+     "value": "Gen. Malvar Street沿いの2階にあるマラテのJTV/KTVラウンジ。"
+    }
+   ]
+  }
+ ]
+}

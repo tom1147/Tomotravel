@@ -1,0 +1,437 @@
+{
+ "thailand-01": {
+  "mood": "day",
+  "ja": "往復3万6,000円でバンコクへ｜北京乗り継ぎと深夜到着の初日",
+  "en": "Bangkok for 36,000 yen return: a Beijing layover and a late-night arrival"
+ },
+ "thailand-02": {
+  "mood": "day",
+  "ja": "バンコクからパタヤへバスで移動｜エカマイの窓口とホテル選び",
+  "en": "Bangkok to Pattaya by bus: the Ekkamai ticket window and picking a hotel"
+ },
+ "thailand-03": {
+  "mood": "night",
+  "ja": "パタヤのソイ6とソイブッカオを歩く｜昼と夜の違い",
+  "en": "Walking Pattaya's Soi 6 and Soi Buakhao, by day and by night"
+ },
+ "thailand-04": {
+  "mood": "day",
+  "ja": "パタヤからラン島へ日帰り｜フェリー30バーツとサマエビーチ",
+  "en": "Day trip from Pattaya to Koh Larn: the 30-baht ferry and Samae Beach"
+ },
+ "thailand-05": {
+  "mood": "night",
+  "ja": "パタヤの夜、バーで会った人と屋台へ行った話",
+  "en": "A Pattaya night: from a bar to a street stall with someone I had just met"
+ },
+ "thailand-06": {
+  "mood": "day",
+  "ja": "パタヤのタイガーパーク体験｜トラに触れてバンコクへ戻る日",
+  "en": "Tiger Park Pattaya: touching a tiger, then the bus back to Bangkok"
+ },
+ "thailand-07": {
+  "mood": "day",
+  "ja": "バンコクのエカマイからナナへ｜初めての電車とラーメン、体調を崩した日",
+  "en": "Ekkamai to Nana in Bangkok: first train ride, ramen, and a day I fell ill"
+ },
+ "thailand-08": {
+  "mood": "day",
+  "ja": "バンコクから空港へ電車で移動｜3泊5日タイ一人旅の最終日",
+  "en": "Bangkok to the airport by train: the last day of a five-day solo trip"
+ },
+ "manila-01": {
+  "mood": "day",
+  "ja": "初めてのマラテを歩く｜声かけの断り方とホテルの部屋",
+  "en": "First walk around Malate: turning down strangers, and my hotel room"
+ },
+ "manila-02": {
+  "mood": "night",
+  "ja": "マラテの夜とリサール公園をあきらめた昼",
+  "en": "Malate by night, and the day I gave up on Rizal Park"
+ },
+ "manila-03": {
+  "mood": "day",
+  "ja": "ベニス・グランドキャナルモールのゴンドラ｜1人500ペソ",
+  "en": "The gondola at Venice Grand Canal Mall, Manila: 500 pesos each"
+ },
+ "manila-04": {
+  "mood": "night",
+  "ja": "マラテの「真理子」で予算オーバー｜会計は約9,000ペソ",
+  "en": "Over budget at Mariko in Malate: a bill of about 9,000 pesos"
+ },
+ "manila-05": {
+  "mood": "day",
+  "ja": "ディビソリアの168モールで買い物｜Tシャツ1枚100ペソ",
+  "en": "Shopping at 168 Mall in Divisoria: T-shirts for 100 pesos"
+ },
+ "manila-06": {
+  "mood": "night",
+  "ja": "ディビソリアの市場から夜のマラテへ｜Grab待ち1時間",
+  "en": "From Divisoria market to Malate at night, after an hour waiting for Grab"
+ },
+ "manila-07": {
+  "mood": "day",
+  "ja": "マラテから空港ターミナル1へ｜Grabで約40分の帰国日",
+  "en": "Malate to Terminal 1: about 40 minutes by Grab on departure day"
+ },
+ "kanazawa-01": {
+  "mood": "day",
+  "ja": "冬の金沢駅で寿司3軒を食べ歩き｜一人旅の値段",
+  "en": "Three sushi spots around Kanazawa Station in winter, with prices"
+ },
+ "cebu4-01": {
+  "mood": "day",
+  "ja": "セブ空港からITパークへ｜メータータクシー303ペソと待ち合わせの夜",
+  "en": "Cebu airport to IT Park: a 303-peso metered taxi and an awkward first meeting"
+ },
+ "cebu4-02": {
+  "mood": "night",
+  "ja": "セブで現金が消えた夜｜ネオトーキョーとコラッセ",
+  "en": "The night my cash went missing in Cebu: Neo Tokyo and Colasse"
+ },
+ "cebu4-03": {
+  "mood": "night",
+  "ja": "セブのJTV「Wing」と深夜の韓国料理｜会計の記録",
+  "en": "JTV Wing in Cebu and late-night Korean food, with the bills"
+ },
+ "cebu4-04": {
+  "mood": "day",
+  "ja": "セブのMiau Cafeとプール｜疲れた2日目の過ごし方",
+  "en": "Miau Cafe and a pool in Cebu: how I spent a tired second day"
+ },
+ "cebu4-05": {
+  "mood": "night",
+  "ja": "セブの「Cebubase」は1時間500ペソ飲み放題｜初訪問の記録",
+  "en": "Cebubase in Cebu: 500 pesos an hour, all you can drink"
+ },
+ "cebu4-06": {
+  "mood": "night",
+  "ja": "セブのBlueとFull Moon｜撮影できない店の夜",
+  "en": "Blue and Full Moon in Cebu: a night at places you cannot film"
+ },
+ "cebu4-07": {
+  "mood": "night",
+  "ja": "体調不良で迎えたセブ最終夜｜CebubaseとAries",
+  "en": "Under the weather on my last night in Cebu: Cebubase and Aries"
+ },
+ "hochiminh2-01": {
+  "mood": "day",
+  "ja": "ホーチミン空港からブイビエンへ｜入国審査39分と両替",
+  "en": "Ho Chi Minh City airport to Bui Vien: 39 minutes at immigration, and changing money"
+ },
+ "hochiminh2-02": {
+  "mood": "night",
+  "ja": "レタントンのB2 Lounge Bar｜1時間80万ドンのカラオケ",
+  "en": "B2 Lounge Bar in Le Thanh Ton: karaoke at 800,000 dong an hour"
+ },
+ "hochiminh2-03": {
+  "mood": "day",
+  "ja": "ホーチミンの猫カフェとPizza 4P’s｜注文と値段",
+  "en": "A cat cafe and Pizza 4P's in Ho Chi Minh City: ordering and prices"
+ },
+ "hochiminh2-04": {
+  "mood": "night",
+  "ja": "ホーチミンの老舗カラオケスナック「Forte」｜料金と4時間の夜",
+  "en": "Forte, a long-running karaoke snack bar in Ho Chi Minh City: prices and a four-hour night"
+ },
+ "hochiminh2-05": {
+  "mood": "night",
+  "ja": "ブイビエンのバーMelioraとIVENUS｜飲み物の値段",
+  "en": "Meliora and IVENUS near Bui Vien: what the drinks cost"
+ },
+ "hochiminh2-06": {
+  "mood": "day",
+  "ja": "ホーチミンでInsta360 X5を購入｜髙島屋と東京カメラ",
+  "en": "Buying an Insta360 X5 in Ho Chi Minh City: Takashimaya and Tokyo Camera"
+ },
+ "hochiminh2-07": {
+  "mood": "night",
+  "ja": "グエンフエ通りからサイゴン川へ｜4人で歩いたホーチミンの夜",
+  "en": "Nguyen Hue to the Saigon River: a Ho Chi Minh City night with friends"
+ },
+ "hochiminh2-08": {
+  "mood": "day",
+  "ja": "ホーチミンのメトロに乗る｜ベンタインからタンカン、切符の失敗",
+  "en": "Riding the Ho Chi Minh City metro: Ben Thanh to Tan Cang, and a ticket mistake"
+ },
+ "hochiminh2-09": {
+  "mood": "night",
+  "ja": "ホーチミン最後の夜とホテルの正直な感想",
+  "en": "Last night in Ho Chi Minh City, and an honest hotel review"
+ },
+ "manila-cebu-01": {
+  "mood": "day",
+  "ja": "マニラ空港ターミナル3からマラテへ｜Grab乗り場と両替の列",
+  "en": "Manila airport Terminal 3 to Malate: the Grab pick-up point and the exchange queue"
+ },
+ "manila-cebu-02": {
+  "mood": "night",
+  "ja": "マラテのJTV「New Kai Moana」｜指名なしの会計は768ペソ",
+  "en": "New Kai Moana, a JTV in Malate: 768 pesos with no request"
+ },
+ "manila-cebu-03": {
+  "mood": "night",
+  "ja": "マラテの居酒屋「ドンちゃん」と深夜のチャーハン",
+  "en": "Izakaya Don-chan in Malate and late-night fried rice"
+ },
+ "manila-cebu-04": {
+  "mood": "day",
+  "ja": "マニラからセブのbai Hotelへ｜AYAさんとの再会",
+  "en": "Manila to bai Hotel Cebu: meeting AYA again"
+ },
+ "manila-cebu-05": {
+  "mood": "day",
+  "ja": "セブのbai Hotel宿泊記｜21階プールバーの夜景と部屋",
+  "en": "Staying at bai Hotel Cebu: the 21st-floor pool bar view and the room"
+ },
+ "manila-cebu-06": {
+  "mood": "day",
+  "ja": "セブで予約と違う部屋に案内された話｜返金までの経緯",
+  "en": "Shown a different room from the one I booked in Cebu, and how I got a refund"
+ },
+ "manila-cebu-07": {
+  "mood": "night",
+  "ja": "セブの夜の料金を記録｜Pink 350ペソ、Cebubase 1,344ペソ",
+  "en": "What a night in Cebu cost: Pink 350 pesos, Cebubase 1,344 pesos"
+ },
+ "manila-cebu-08": {
+  "mood": "day",
+  "ja": "セブのランドリーとITパーク｜待ち合わせがすれ違った日",
+  "en": "A laundry and IT Park in Cebu: the day our plans fell apart"
+ },
+ "manila-cebu-09": {
+  "mood": "night",
+  "ja": "セブのBonitaで一人飲み｜気まずい夜の過ごし方",
+  "en": "Drinking alone at Bonita in Cebu after an awkward evening"
+ },
+ "manila-cebu-10": {
+  "mood": "night",
+  "ja": "セブ最終日｜ステーキ、マッサージ、Wing、そして空港へ",
+  "en": "Last day in Cebu: steak, massage, Wing and the airport"
+ },
+ "manila-cebu-11": {
+  "mood": "day",
+  "ja": "セブからの帰国便で会った2人を新宿へ案内した日",
+  "en": "Showing two passengers from my Cebu flight around Shinjuku"
+ },
+ "takanawa-01": {
+  "mood": "day",
+  "ja": "MoN Takanawaの歩き方｜屋上と水辺のテラスで休む",
+  "en": "A walk through MoN Takanawa: the rooftop and the waterside terrace"
+ },
+ "manila2-01": {
+  "mood": "day",
+  "ja": "マニラ空港からマラテへGrabで290ペソ｜両替とホテルの記録",
+  "en": "Manila airport to Malate by Grab for 290 pesos: money exchange and hotel"
+ },
+ "manila2-02": {
+  "mood": "day",
+  "ja": "マラテの治安を歩いて確かめる｜3つの通りの雰囲気",
+  "en": "Is Malate safe? What three streets felt like on foot"
+ },
+ "manila2-03": {
+  "mood": "night",
+  "ja": "マラテのKTV「LEX Music Lounge」｜90分で約6,200ペソ",
+  "en": "LEX Music Lounge, a KTV in Malate: about 6,200 pesos for 90 minutes"
+ },
+ "manila2-04": {
+  "mood": "day",
+  "ja": "ディビソリアの問屋街で服をまとめ買い｜約10点2,510ペソ",
+  "en": "Bulk-buying clothes in Divisoria: about ten items for 2,510 pesos"
+ },
+ "manila2-05": {
+  "mood": "night",
+  "ja": "マラテのKTV「K.Amigo」｜約1時間で2,500ペソ",
+  "en": "K.Amigo, a KTV in Malate: about 2,500 pesos for an hour"
+ },
+ "manila2-06": {
+  "mood": "night",
+  "ja": "着ぐるみで夜のマラテを配信｜LEXを再訪",
+  "en": "Livestreaming Malate at night in a costume, and back to LEX"
+ },
+ "manila2-07": {
+  "mood": "day",
+  "ja": "マラテで洗濯を預ける｜220ペソと受け取り時間",
+  "en": "Dropping off laundry in Malate: 220 pesos and the pick-up time"
+ },
+ "manila2-08": {
+  "mood": "night",
+  "ja": "マラテのKTV「Charm Music Lounge」｜90分で2,304ペソ",
+  "en": "Charm Music Lounge, a KTV in Malate: 2,304 pesos for 90 minutes"
+ },
+ "manila2-09": {
+  "mood": "night",
+  "ja": "マラテのKISS MEとG-style｜深夜2時半に空港へ",
+  "en": "KISS ME and G-style in Malate, then the airport at 2:30 a.m."
+ },
+ "manila3-01": {
+  "mood": "day",
+  "ja": "深夜着のマニラ空港ターミナル3からマラテへ｜Grab待ち20分",
+  "en": "Landing late at Manila Terminal 3: a 20-minute wait for Grab to Malate"
+ },
+ "manila3-02": {
+  "mood": "day",
+  "ja": "昼のマラテとマニラ湾のHarbor View｜客引きとお釣りに注意",
+  "en": "Malate by day and Harbor View on Manila Bay: touts, and counting your change"
+ },
+ "manila3-03": {
+  "mood": "night",
+  "ja": "深夜のマラテは300mでもGrab｜暗い道を避けた理由",
+  "en": "Taking Grab for 300 metres in Malate: why I avoided the dark streets"
+ },
+ "hanoi-hochiminh-01": {
+  "mood": "day",
+  "ja": "ハノイ・ノイバイ空港からミーディンへ｜バスを逃してGrabで32万ドン",
+  "en": "Noi Bai airport to My Dinh, Hanoi: missed the bus, took Grab for 320,000 dong"
+ },
+ "hanoi-hochiminh-02": {
+  "mood": "night",
+  "ja": "ハノイ・ミーディンのマッサージ店を取材した夜",
+  "en": "An evening visit to a massage shop in My Dinh, Hanoi"
+ },
+ "hanoi-hochiminh-03": {
+  "mood": "night",
+  "ja": "ハノイの個室ラウンジ「CUN CUN」｜ミーディンの夜",
+  "en": "CUN CUN, a private-room lounge in Hanoi's My Dinh"
+ },
+ "hanoi-hochiminh-04": {
+  "mood": "day",
+  "ja": "ハノイのカフェForemostと98Spa｜ミーディンの昼",
+  "en": "Foremost cafe and 98Spa: daytime in Hanoi's My Dinh"
+ },
+ "hochiminh1": {
+  "mood": "day",
+  "ja": "ホーチミン空港から152番バスで市内へ｜5,000ドンの初日",
+  "en": "Ho Chi Minh City airport to downtown on bus 152 for 5,000 dong"
+ },
+ "hochiminh2": {
+  "mood": "night",
+  "ja": "ホーチミンのファンビッチャンで寿司と梅酒｜路地裏の失敗も",
+  "en": "Sushi and plum wine on Pham Viet Chanh, plus a back-alley mistake"
+ },
+ "hochiminh3": {
+  "mood": "night",
+  "ja": "ホーチミンのDJカフェとコンカフェに行った日",
+  "en": "A DJ cafe and a concept cafe in Ho Chi Minh City"
+ },
+ "hochiminh4": {
+  "mood": "night",
+  "ja": "ホーチミンの1泊1,100円の宿と「雅」のVIPルーム",
+  "en": "A 1,100-yen room and the VIP room at Miyabi in Ho Chi Minh City"
+ },
+ "hochiminh5": {
+  "mood": "night",
+  "ja": "レタントンのガールズバー「匠」｜料金の説明と会計",
+  "en": "Takumi, a girls' bar in Le Thanh Ton: how the prices work"
+ },
+ "hochiminh6": {
+  "mood": "day",
+  "ja": "ホーチミン最終日｜味仙の台湾ラーメンと混み合う出国手続き",
+  "en": "Last day in Ho Chi Minh City: Misen's Taiwan ramen and a busy departure"
+ },
+ "cebu1st1": {
+  "mood": "day",
+  "ja": "初めてのセブ島一人旅｜マニラ経由の初日と失敗",
+  "en": "My first solo trip to Cebu: a rough first day via Manila"
+ },
+ "cebu1st2": {
+  "mood": "night",
+  "ja": "セブのマンゴーストリートを夜に歩く｜ジョリビーとJTV",
+  "en": "Mango Street, Cebu, at night: Jollibee and a JTV"
+ },
+ "cebu1st3": {
+  "mood": "day",
+  "ja": "セブのパークモールとサントニーニョ教会｜スーパーの物価",
+  "en": "Parkmall and Santo Nino church in Cebu, plus supermarket prices"
+ },
+ "cebu1st4": {
+  "mood": "night",
+  "ja": "セブITパークのルーフトップバーで見た夜景",
+  "en": "The night view from a rooftop bar at Cebu IT Park"
+ },
+ "cebu1st5": {
+  "mood": "night",
+  "ja": "セブのClub Wingは2,400ペソ｜ローカルプールの入り方も",
+  "en": "Club Wing in Cebu for 2,400 pesos, and how to use a local pool"
+ },
+ "cebu1st6": {
+  "mood": "day",
+  "ja": "セブ3泊4日の最終日｜ホテル選びの反省と渋滞",
+  "en": "Last day in Cebu: lessons on choosing a hotel, and the traffic"
+ },
+ "cebu2nd1": {
+  "mood": "day",
+  "ja": "東横INNセブの部屋と周辺｜空港タクシー1時間半待ち",
+  "en": "Toyoko Inn Cebu: the room, the area and a 90-minute taxi queue"
+ },
+ "cebu2nd2": {
+  "mood": "night",
+  "ja": "セブのJTV体験｜B-pinkとClub Kの料金と雰囲気",
+  "en": "JTVs in Cebu: prices and atmosphere at B-pink and Club K"
+ },
+ "cebu2nd3": {
+  "mood": "night",
+  "ja": "セブのJTV「Club Blue」｜会計4,800ペソの夜",
+  "en": "Club Blue, a JTV in Cebu: a 4,800-peso night"
+ },
+ "cebu2nd4": {
+  "mood": "night",
+  "ja": "セブで飲みすぎた夜｜マッサージ、ピザ、Club K",
+  "en": "Too much tequila in Cebu: massage, pizza and Club K"
+ },
+ "cebu2nd5": {
+  "mood": "night",
+  "ja": "セブのJTVでボトルをねだられて帰った夜",
+  "en": "The night I walked out of a JTV in Cebu over a bottle"
+ },
+ "cebu2nd6": {
+  "mood": "day",
+  "ja": "セブのローカルバスとITパーク｜3日目の街歩き",
+  "en": "A local bus and IT Park: walking around Cebu on day three"
+ },
+ "cebu2nd7": {
+  "mood": "night",
+  "ja": "セブ最大級のJTV「Wing」｜ライブショーと東横INNの感想",
+  "en": "Wing, one of Cebu's biggest JTVs: the live show, and Toyoko Inn"
+ },
+ "cebu2nd8": {
+  "mood": "night",
+  "ja": "セブ最終夜の飲みすぎと、ぼったくりタクシー",
+  "en": "Too many drinks and an overpriced taxi on my last night in Cebu"
+ },
+ "cebu3rd1": {
+  "mood": "day",
+  "ja": "ベイフロントホテル・セブの部屋とステーキの夕食",
+  "en": "Bayfront Hotel Cebu: the room, and a steak dinner"
+ },
+ "cebu3rd2": {
+  "mood": "day",
+  "ja": "セブITパークの買い物とルーフトップ｜旅の持ち物も紹介",
+  "en": "Shopping and a rooftop at Cebu IT Park, plus my packing list"
+ },
+ "cebu3rd3": {
+  "mood": "day",
+  "ja": "セブのマンゴーストリートで予定が全部くずれた日",
+  "en": "The day every plan fell through on Mango Street, Cebu"
+ },
+ "cebu3rd4": {
+  "mood": "night",
+  "ja": "フィリピンの選挙と禁酒令｜セブのJTVが閉まっていた夜",
+  "en": "Elections and the liquor ban: the night Cebu's JTVs were closed"
+ },
+ "cebu3rd5": {
+  "mood": "day",
+  "ja": "セブのプールと格安マッサージで過ごす最終日",
+  "en": "A pool and a cheap massage on my last day in Cebu"
+ },
+ "cebu3rd6": {
+  "mood": "day",
+  "ja": "セブ最終日の別れ｜マクタン空港の780ペソのラーメン",
+  "en": "Goodbyes in Cebu, and a 780-peso ramen at Mactan airport"
+ },
+ "insta360x4": {
+  "mood": "day",
+  "ja": "Insta360 X4を旅で使った感想｜使い方と注意点",
+  "en": "Using the Insta360 X4 on trips: how-to and things to watch"
+ }
+}

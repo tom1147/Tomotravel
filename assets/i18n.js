@@ -3,6 +3,7 @@
  * Japanese in the HTML is the source. English comes from /i18n/en/common.json
  * and /i18n/en/pages/<canonical path>.json, keyed by the Japanese text.
  * Default language is Japanese; the visitor's choice is remembered.
+ * A page with <link rel="alternate" hreflang="en"> sends the visitor to that page instead.
  * ?lang=en / ?lang=ja picks a language from a link; ?i18n-debug=1 lists missing text.
  */
 (function () {
@@ -322,7 +323,12 @@
       '<button type="button" class="tt-lang__btn" data-lang="en" lang="en">English</button>';
     box.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('[data-lang]') : null;
-      if (b) setLang(b.getAttribute('data-lang'));
+      if (!b) return;
+      var lang = b.getAttribute('data-lang');
+      // Some pages have their own English address; go there instead of translating in place.
+      var own = lang === 'en' && current === 'ja' ? doc.querySelector('link[rel="alternate"][hreflang="en"]') : null;
+      if (own) { remember('en'); location.href = new URL(own.href).pathname; return; }
+      setLang(lang);
     });
     var slot = doc.querySelector('[data-lang-switch]');
     if (slot) { box.classList.add('tt-lang--inline'); slot.appendChild(box); } else doc.body.appendChild(box);

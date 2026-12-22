@@ -1,6 +1,5 @@
 # 本番ビルドと画像素材
 
-トップページのデザイン素材は、作業フォルダに画像を追加しない運用です。
 `assets/design-assets.json` に、素材専用ブランチ `codex/design-assets-20261003` の固定コミットURLとSHA-256を記録しています。
 元の生成画像と確認用スクリーンショットはこのリポジトリには含めません。
 
@@ -8,8 +7,8 @@
 
 `netlify.toml` のビルドコマンドが `scripts/build_production.py` を実行します。
 公開画像を取得・検証し、既存サイトと一緒に `dist/` に配置します。Netlifyの公開フォルダも `dist` です。
-22枚のWebPはバージョン付きの `/_design-assets/20261003-c1/` で配信し、長期間キャッシュできます。
-ブログF案用の `blog-f1-hero.webp` と `blog-f1-topics.webp` は、素材専用ブランチ `codex/blog-daylight-assets-20261003` に追加しました。ホーム用20枚のファイル名と内容は従来のままです。
+素材のWebPはバージョン付きの `/_design-assets/20261003-c1/` で配信し、長期間キャッシュできます。
+いま使っているのは、トップの夜景 `hero-night.webp` です。スマホ用の軽い画像は `images/home/` にあります。
 画像の取得失敗やハッシュ不一致、SEO検証エラーがある場合、ビルドは失敗して公開を止めます。
 Netlifyが前回の `dist/` を復元した場合は、素材とSEOの検証後にその出力だけを作り直します。
 自動削除の対象は `NETLIFY=true` のときのリポジトリ直下の `dist/` のみです。ローカルの既存出力や別フォルダは上書きしません。
@@ -28,6 +27,7 @@ python scripts/preview_site.py --root C:\path\outside-clone\release --port 8767
 ```
 
 本番ビルドはPython標準ライブラリのみを使います。PillowやNode.jsのインストールは不要です。
+ページの作り直し（`build_travel_articles.py`、`build_site_pages.py`、`build_seo.py`）は公開前に手元で行い、できたHTMLもGitに入れます。Netlifyでは作り直しません。
 Windowsで見逃されやすい旧ファイル名の大文字・小文字の違いも、公開URLに合わせて出力します。
 
 ## 素材の更新

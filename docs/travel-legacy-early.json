@@ -1,5 +1,5 @@
 {
-  "note": "Frozen from the published early articles by scripts/migrate_legacy_articles.py. Edit text here; then run build_travel_articles.py.",
+  "note": "Text, dates, tags and photos of the 21 early articles. Edit this file to change them, then run the builders.",
   "articles": [
     {
       "slug": "cebu1st1",
@@ -94,12 +94,6 @@
           "alt": "コペンハーゲンメインレジデンスの外観",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu1st1/1.jpg",
-        "/images/cebu1st1/2.jpg",
-        "/images/cebu1st1/3.jpg",
-        "/images/cebu1st1/4.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -213,13 +207,6 @@
           "alt": "セブ島の夜の街並みとタクシー",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu1st2/1.jpg",
-        "/images/cebu1st2/2.jpg",
-        "/images/cebu1st2/3.jpg",
-        "/images/cebu1st2/4.jpg",
-        "/images/cebu1st2/5.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -359,15 +346,6 @@
           "alt": "セブ島のスーパーマーケット",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu1st3/1.jpg",
-        "/images/cebu1st3/2.jpg",
-        "/images/cebu1st3/3.jpg",
-        "/images/cebu1st3/4.jpg",
-        "/images/cebu1st3/5.jpg",
-        "/images/cebu1st3/6.jpg",
-        "/images/cebu1st3/7.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -534,17 +512,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu1st4/1.jpg",
-        "/images/cebu1st4/2.jpg",
-        "/images/cebu1st4/3.jpg",
-        "/images/cebu1st4/4.jpg",
-        "/images/cebu1st4/5.jpg",
-        "/images/cebu1st4/6.jpg",
-        "/images/cebu1st4/7.jpg",
-        "/images/cebu1st4/8.jpg",
-        "/images/cebu1st4/9.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -703,16 +670,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu1st5/1.jpg",
-        "/images/cebu1st5/2.jpg",
-        "/images/cebu1st5/3.jpg",
-        "/images/cebu1st5/4.jpg",
-        "/images/cebu1st5/5.jpg",
-        "/images/cebu1st5/6.jpg",
-        "/images/cebu1st5/7.jpg",
-        "/images/cebu1st5/8.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -867,14 +824,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu1st6/1.jpg",
-        "/images/cebu1st6/2.jpg",
-        "/images/cebu1st6/3.jpg",
-        "/images/cebu1st6/4.jpg",
-        "/images/cebu1st6/5.jpg",
-        "/images/cebu1st6/6.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -1028,17 +977,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu2nd/cebu2nd2.png",
-        "/images/cebu2nd/cebu2nd3.png",
-        "/images/cebu2nd/cebu2nd4.png",
-        "/images/cebu2nd/cebu2nd5.png",
-        "/images/cebu2nd/cebu2nd6.png",
-        "/images/cebu2nd/cebu2nd7.png",
-        "/images/cebu2nd/cebu2nd8.png",
-        "/images/cebu2nd/cebu2nd9.png",
-        "/images/cebu2nd/cebu2nd10.png"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -1139,12 +1077,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu2nd2/21.png",
-        "/images/cebu2nd2/22.png",
-        "/images/cebu2nd2/23.png",
-        "/images/cebu2nd2/24.png"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -1240,12 +1172,6 @@
           "alt": "マッサージ後の清々しいセブ島の朝",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu2nd3/blog1.jpg",
-        "/images/cebu2nd3/blog2.jpg",
-        "/images/cebu2nd3/blog3.jpg",
-        "/images/cebu2nd3/blog4.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -1387,15 +1313,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu2nd4/1.jpg",
-        "/images/cebu2nd4/2.jpg",
-        "/images/cebu2nd4/3.jpg",
-        "/images/cebu2nd4/4.jpg",
-        "/images/cebu2nd4/5.jpg",
-        "/images/cebu2nd4/6.jpg",
-        "/images/cebu2nd4/7.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -1526,13 +1443,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu2nd5/1.jpg",
-        "/images/cebu2nd5/2.jpg",
-        "/images/cebu2nd5/3.jpg",
-        "/images/cebu2nd5/4.jpg",
-        "/images/cebu2nd5/5.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -1642,11 +1552,6 @@
           "alt": "ITパーク内の緑豊かな中庭スペースのベンチ",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu2nd6/2.jpg",
-        "/images/cebu2nd6/3.jpg",
-        "/images/cebu2nd6/4.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -1777,13 +1682,6 @@
           "alt": "Wingでのライブパフォーマンスの様子（イメージ）",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu2nd7/1.jpg",
-        "/images/cebu2nd7/2.jpg",
-        "/images/cebu2nd7/3.jpg",
-        "/images/cebu2nd7/4.jpg",
-        "/images/cebu2nd7/5.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -1917,13 +1815,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu2nd8/1.jpg",
-        "/images/cebu2nd8/2.jpg",
-        "/images/cebu2nd8/3.jpg",
-        "/images/cebu2nd8/4.jpg",
-        "/images/cebu2nd8/5.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -2034,12 +1925,6 @@
           "alt": "カーサヴェルデのステーキとパスタ",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu3rd1/1.jpg",
-        "/images/cebu3rd1/2.jpg",
-        "/images/cebu3rd1/3.jpg",
-        "/images/cebu3rd1/4.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -2161,13 +2046,6 @@
           "alt": "Tomoの旅の持ち物一式（イメージ）",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu3rd2/1.jpg",
-        "/images/cebu3rd2/2.jpg",
-        "/images/cebu3rd2/3.jpg",
-        "/images/cebu3rd2/4.jpg",
-        "/images/cebu3rd2/5.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -2292,13 +2170,6 @@
           "processing": "original-photo"
         }
       ],
-      "imageSources": [
-        "/images/cebu3rd3/1.jpg",
-        "/images/cebu3rd3/2.jpg",
-        "/images/cebu3rd3/3.jpg",
-        "/images/cebu3rd3/4.jpg",
-        "/images/cebu3rd3/5.jpg"
-      ],
       "heroIndex": 1,
       "imageStatus": "complete"
     },
@@ -2404,13 +2275,6 @@
           "alt": "えびす屋のうどん",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu3rd4/1.jpg",
-        "/images/cebu3rd4/2.jpg",
-        "/images/cebu3rd4/3.jpg",
-        "/images/cebu3rd4/4.jpg",
-        "/images/cebu3rd4/5.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -2524,13 +2388,6 @@
           "alt": "夕暮れのセブの街並み",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu3rd5/1.jpg",
-        "/images/cebu3rd5/2.jpg",
-        "/images/cebu3rd5/3.jpg",
-        "/images/cebu3rd5/4.jpg",
-        "/images/cebu3rd5/5.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -2651,13 +2508,6 @@
           "alt": "成田空港に到着",
           "processing": "original-photo"
         }
-      ],
-      "imageSources": [
-        "/images/cebu3rd6/1.jpg",
-        "/images/cebu3rd6/2.jpg",
-        "/images/cebu3rd6/3.jpg",
-        "/images/cebu3rd6/4.jpg",
-        "/images/cebu3rd6/5.jpg"
       ],
       "heroIndex": 1,
       "imageStatus": "complete"
@@ -2798,7 +2648,6 @@
       "legacyKind": "early",
       "hasPromotion": true,
       "images": [],
-      "imageSources": [],
       "heroIndex": 1,
       "imageStatus": "none"
     }

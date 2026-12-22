@@ -7,7 +7,8 @@ from pathlib import Path
 import re
 import urllib.request
 import urllib.error
-from urllib.parse import urlsplit
+
+from build_travel_articles import hub_url, load_rows, title_of
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,15 +27,14 @@ def main():
     p.add_argument('--sha')
     args = p.parse_args()
     origin = args.origin.rstrip('/')
-    rows = json.loads((ROOT / 'docs/travel-articles.json').read_text(encoding='utf-8'))['articles']
-    legacy = json.loads((ROOT / 'docs/travel-legacy-index.json').read_text(encoding='utf-8'))
+    rows = load_rows()
     checks = []
     for row in rows:
-        checks.append({'path': '/' + row['file'].removesuffix('.html'), 'title': row['youtubeTitle'], 'video': row['youtubeId']})
-    hubs = sorted(set('/blog/hochiminh' if r['series'] == 'hochiminh' else '/blog/series-' + r['series'] for r in rows))
+        checks.append({'path': '/' + row['file'].removesuffix('.html'), 'title': title_of(row), 'video': row.get('youtubeId')})
+    hubs = sorted({hub_url(r['series']) for r in rows})
     checks += [{'path': path} for path in hubs]
-    checks += [{'path': '/blog', 'cards': len(rows) + len(legacy)}, {'path': '/games/'}, {'path': '/sitemap.xml'}, {'path': '/llms.txt'}, {'path': '/llms-full.txt'}]
-    photos = sorted(set('/' + next((p for p in r['images'] if p['index'] == r['heroIndex']), r['images'][0])['output'] for r in rows))
+    checks += [{'path': '/blog', 'cards': len(rows)}, {'path': '/'}, {'path': '/guide/'}, {'path': '/ktv/indexktv'}, {'path': '/en/ktv/'}, {'path': '/videos/'}, {'path': '/about'}, {'path': '/filming'}, {'path': '/games/'}, {'path': '/sitemap.xml'}, {'path': '/llms.txt'}, {'path': '/llms-full.txt'}]
+    photos = sorted(set('/' + next((p for p in r['images'] if p['index'] == r['heroIndex']), r['images'][0])['output'] for r in rows if r['images']))
     checks += [{'path': path, 'head': True} for path in photos]
     def check(item):
         url = origin + item['path']
@@ -48,7 +48,7 @@ def main():
                 actual = html.unescape(re.sub(r'<[^>]+>', '', titles[0])) if titles else ''
                 if actual != item['title']:
                     errors.append('Article title differs')
-                if '/embed/' + item['video'] not in result['text']:
+                if item['video'] and '/embed/' + item['video'] not in result['text']:
                     errors.append('Expected YouTube player missing')
             if item.get('cards') and len(re.findall(r'<article class="post-card"', result['text'])) != item['cards']:
                 errors.append('Blog card count differs')

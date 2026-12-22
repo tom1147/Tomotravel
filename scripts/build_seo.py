@@ -21,18 +21,23 @@ import xml.etree.ElementTree as ET
 
 from audit_seo import Document, LD, ORIGIN, ROOT, resolve_file
 from site_files import write_text
+import site_shell
+from site_shell import UPDATED, Words, esc, page as site_page, save_words
 from PIL import Image
 
-NAME = 'とも旅ちゃんねるVLOG'
+NAME = 'とも旅ちゃんねる'
 LOGO = ORIGIN + '/images/tomoicon.png'
-FRAGMENTS = {'blog/header.html', 'blog/footer.html', 'blog/sidebar.html', 'ktv/header.html', 'test.html', 'shinsa.html', '404.html'}
+# Published, but not offered to search engines (each file also carries robots noindex).
+NOINDEX = {'404.html', 'shinsa.html', 'VideoInstructionEditor.html', 'website/memorylog/index.html'}
+# Page types whose main content is a list of other pages.
+COLLECTIONS = {'series', 'index', 'ktv-index', 'guide-index', 'city', 'video-index', 'games'}
 SOCIAL = ['https://www.youtube.com/@TomoTravel-PM', 'https://x.com/tomotravel_pm']
 GAME_HOSTING = json.loads((ROOT / 'assets/game-hosting.json').read_text(encoding='utf-8'))
 
 
 # Separately built sites and local work folders are not pages of this site. The portfolio
 # is published with its own sitemap (sitemap-index.xml); its HTML is never rewritten here.
-NOT_SITE = {'artifacts', 'portfolio', 'dist', 'node_modules', 'output', 'Claude outputs'}
+NOT_SITE = {'artifacts', 'docs', 'portfolio', 'dist', 'node_modules', 'output', 'Claude outputs'}
 
 
 def is_site_page(path):
@@ -49,9 +54,10 @@ ALIASES = {
     '/blog/cebu2nd1': '/cebu2nd1', '/blog/cebu2nd1.html': '/cebu2nd1',
     '/blog/cebu2nd2': '/cebu2nd2', '/blog/cebu2nd2.html': '/cebu2nd2',
     '/category/philippines-ktv': '/ktv/indexktv', '/category/philippines-ktv/': '/ktv/indexktv',
-    '/blog/category/cebu': '/blog', '/blog/category/cebu/': '/blog',
+    '/blog/category/cebu': '/guide/cebu', '/blog/category/cebu/': '/guide/cebu',
     '/search': '/blog#articles',
-    '/author/tomo': '/#about', '/author/tomo/': '/#about',
+    '/author/tomo': '/about', '/author/tomo/': '/about',
+    '/traveltest': '/filming', '/traveltest.html': '/filming',
 }
 
 
@@ -131,6 +137,9 @@ def normalize_links(text, source, pages, *, local_links=False):
             if local_links and target.startswith(ORIGIN + '/'):
                 target = target[len(ORIGIN):]
             tag = re.sub(r'\bhref\s*=\s*([\"\']).*?\1', lambda _: 'href="' + html.escape(target, quote=True) + '"', tag, count=1, flags=re.S)
+        # The ahamo programme asks for its code to be used exactly as issued (rel="nofollow").
+        if 'a8mat=4BGGBB' in html.unescape(value):
+            return re.sub(r'\brel\s*=\s*([\"\']).*?\1', 'rel="nofollow"', tag, count=1, flags=re.S)
         if re.search(r'(?:a8\.net|afi-b\.com|af\.moshimo\.com)', value) or ('trip.com' in value and 'Allianceid' in value):
             rel = set(a.get('rel', '').split()) | {'sponsored', 'nofollow', 'noopener'}
             tag = re.sub(r'\s+rel\s*=\s*([\"\']).*?\1', '', tag, flags=re.S)
@@ -174,7 +183,7 @@ def common_nodes():
 
 
 def author_node():
-    return {'@type': 'Person', '@id': ORIGIN + '/#author', 'name': 'Tomo', 'alternateName': 'とも', 'url': ORIGIN + '/#about',
+    return {'@type': 'Person', '@id': ORIGIN + '/#author', 'name': 'Tomo', 'alternateName': 'とも', 'url': ORIGIN + '/about',
             'image': LOGO, 'description': 'ひとり旅を動画と文章で記録する「とも旅ちゃんねる」の運営者・書き手。',
             'sameAs': SOCIAL, 'worksFor': {'@id': ORIGIN + '/#organization'}}
 
@@ -191,17 +200,11 @@ def faq_node(text, url):
             'mainEntity': [{'@type': 'Question', 'name': text_content(q), 'acceptedAnswer': {'@type': 'Answer', 'text': text_content(a)}} for q, a in items]}
 
 
-def breadcrumbs(url, title, source, series_name=None, series_url=None):
-    rows = [('ホーム', ORIGIN + '/')]
-    if source.startswith('blog/') or source.startswith('cebu'):
-        rows.append(('ブログ', ORIGIN + '/blog'))
-    elif source.startswith('ktv/') and source != 'ktv/indexktv.html':
-        rows.append(('フィリピンKTV紹介', ORIGIN + '/ktv/indexktv'))
-    elif source.startswith('videos/') and source != 'videos/index.html':
-        rows.append(('動画一覧', ORIGIN + '/videos/'))
-    if series_name and series_url and series_url != url:
-        rows.append((series_name, series_url))
-    rows.append(('ブログ' if source == 'blog.html' else title, url))
+def breadcrumbs(text, url, title):
+    """The same trail the reader sees; the last item carries the page's own title."""
+    trail = re.search(r'<nav class="travel-breadcrumb"[^>]*>(.*?)</nav>', text, re.S)
+    rows = [(text_content(label), urljoin(ORIGIN, html.unescape(href))) for href, label in re.findall(r'<a href="([^"]+)">(.*?)</a>', trail[1], re.S)] if trail else [('ホーム', ORIGIN + '/')]
+    rows.append((title, url))
     return {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': name, 'item': link} for i, (name, link) in enumerate(rows)
     ]}
@@ -215,14 +218,6 @@ def walk(value):
     elif isinstance(value, list):
         for v in value:
             yield from walk(v)
-
-
-def static_include(text, ident, content):
-    start, end = f'<!-- seo-include:{ident}:start -->', f'<!-- seo-include:{ident}:end -->'
-    if start in text:
-        return re.sub(re.escape(start) + r'.*?' + re.escape(end), lambda _: start + '\n' + content + '\n' + end, text, flags=re.S)
-    pattern = r'(<(?P<tag>div|aside)\b[^>]*\bid=[\"\']' + re.escape(ident) + r'[\"\'][^>]*>)\s*(</(?P=tag)>)'
-    return re.sub(pattern, lambda m: m[1] + start + '\n' + content + '\n' + end + m[3], text, count=1, flags=re.S)
 
 
 def blog_listing(text, url, *, series=False):
@@ -246,6 +241,55 @@ def blog_listing(text, url, *, series=False):
             'numberOfItems': len(items), 'itemListElement': items}
 
 
+def directory_page(records):
+    """A readable list of every public page, in the shared design."""
+    t = Words('ja')
+    common = json.loads((ROOT / 'i18n/en/common.json').read_text(encoding='utf-8'))['text']
+    groups = [(('はじめに', 'Start here'), lambda r: r['source'] in ('index.html', 'about.html', 'filming.html', 'lp-service.html', 'privacy-policy.html')),
+              (('旅先ガイド', 'Guides'), lambda r: r['source'].startswith('guide/')),
+              (('マラテのKTV・JTV', 'KTVs and JTVs in Malate'), lambda r: r['source'].startswith('ktv/')),
+              (('動画', 'Videos'), lambda r: r['source'].startswith('videos/')),
+              (('ゲーム', 'Games'), lambda r: r['source'].startswith('games/')),
+              (('旅のシリーズ', 'Trips'), lambda r: r['source'] == 'blog.html' or r['kind'] == 'series'),
+              (('旅行記', 'Travel stories'), lambda r: r['kind'] == 'article'),
+              (('English', 'English'), lambda r: r['lang'] == 'en')]
+    # Same order as the reader meets the pages in the menus and lists.
+    lists = ''.join((ROOT / f).read_text(encoding='utf-8') for f in ('index.html', 'guide/index.html', 'ktv/indexktv.html', 'blog.html', 'videos/index.html'))
+    def place(r):
+        at = lists.find('href="' + (urlsplit(r['url']).path or '/') + '"')
+        return at if at >= 0 else len(lists)
+    # Stories follow the full archive on the blog page, newest trip first.
+    archive = lists[lists.index('id="articles"'):]
+    records = sorted(records, key=lambda r: archive.find('href="' + urlsplit(r['url']).path + '"') if r['kind'] == 'article' else place(r))
+    sections, placed = '', set()
+    for label, wanted in groups:
+        rows = [r for r in records if wanted(r) and r['source'] not in placed]
+        placed |= {r['source'] for r in rows}
+        items = ''.join(f'<li><a href="{directory_url(r).removeprefix(ORIGIN) or "/"}"{" lang=en" if r["lang"] == "en" else ""}>{esc(re.split(r" [|] |｜とも旅ちゃんねる", r["title"])[0])}</a></li>' for r in rows)
+        sections += f'<section class="trip-list"><h2>{t(*label)}</h2><ul>{items}</ul></section>'
+    missed = [r['source'] for r in records if r['source'] not in placed and r['source'] != GAME_HOSTING['source']]
+    assert not missed, 'Pages missing from the directory: ' + ', '.join(missed)
+    home = t('ホーム', 'Home')
+    name = t('サイトマップ', 'Site map')
+    body = (f'<div class="travel-shell"><header class="guide-head"><nav class="travel-breadcrumb" aria-label="{t.attr("パンくず", "Breadcrumb")}"><a href="/">{home}</a><span>/</span><span>{name}</span></nav><h1>{name}</h1></header>'
+            f'<div class="directory">{sections}</div></div>')
+    url, title = ORIGIN + '/sitemap', 'サイトマップ | ' + NAME
+    graph = common_nodes() + [{'@type': 'CollectionPage', '@id': url + '#webpage', 'url': url, 'name': title, 'inLanguage': 'ja', 'isPartOf': {'@id': ORIGIN + '/#website'}, 'breadcrumb': {'@id': url + '#breadcrumb'}},
+                              breadcrumbs(body, url, 'サイトマップ')]
+    write_text(ROOT / 'sitemap.html', site_page(path='/sitemap', title=name, description='とも旅ちゃんねるの全ページの一覧。旅先ガイド、KTV・JTVマップ、動画、旅行記、ゲームを分類から探せます。', body=body, kind='directory', words=t, schema=graph))
+    # Page names double as link text here, so their English comes from the pages' own dictionaries.
+    english = {}
+    for r in records:
+        key = re.split(r' [|] |｜とも旅ちゃんねる', r['title'])[0]
+        path = ROOT / 'i18n/en/pages' / (r['source'].removesuffix('.html').lower() + '.json')
+        own = json.loads(path.read_text(encoding='utf-8'))['text'] if path.exists() else {}
+        value = common.get(key) or own.get(key) or own.get(r['title'])
+        if value and r['lang'] == 'ja':
+            value = value if isinstance(value, str) else text_content(value.get('t') or value.get('h', ''))
+            english[key] = re.split(r' [|] Tomo Travel', value)[0]
+    save_words({**english, **t.pairs}, 'sitemap')
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', help='Actual date of this significant technical update, YYYY-MM-DD')
@@ -260,24 +304,10 @@ def main():
     video_metadata = json.loads(video_metadata_path.read_text(encoding='utf-8')) if video_metadata_path.exists() else {}
     if args.date:
         date.fromisoformat(args.date)
-    pages = {p.relative_to(ROOT).as_posix(): p.read_text(encoding='utf-8-sig') for p in ROOT.rglob('*.html')
+    pages = {p.relative_to(ROOT).as_posix(): p.read_text(encoding='utf-8-sig') for p in sorted(ROOT.rglob('*.html'))
              if is_site_page(p) and '<head' in p.read_text(encoding='utf-8-sig').lower()
-             and p.relative_to(ROOT).as_posix() not in FRAGMENTS and p.name != 'sitemap.html'}
-    pages['sitemap.html'] = (ROOT / 'sitemap.html').read_text(encoding='utf-8') if (ROOT / 'sitemap.html').exists() else ''
-    # Shared fragments use root-relative or absolute links, also when inlined at /blog.
-    fragments = {}
-    for name in ['blog/header.html', 'blog/footer.html', 'blog/sidebar.html', 'ktv/header.html']:
-        value = (ROOT / name).read_text(encoding='utf-8-sig')
-        if name == 'blog/header.html':
-            value = value.replace('href="./"', 'href="/blog"')
-        if name == 'blog/footer.html':
-            value = re.sub(r'href="#(about|videos|travel|equipment|booking|preparation|contact)"', r'href="/#\1"', value)
-            if '/sitemap"' not in value:
-                value = value.replace('<!-- ▼▼▼', '<a href="/sitemap">サイトマップ</a>\n                <!-- ▼▼▼', 1)
-        value = normalize_links(value, name, pages)
-        fragments[name] = value
-        write_text(ROOT / name, value)
-
+             and p.relative_to(ROOT).as_posix() not in NOINDEX and p.name != 'sitemap.html'}
+    pages['sitemap.html'] = ''
     records = []
     for source, original in list(pages.items()):
         if source == 'sitemap.html':
@@ -287,48 +317,26 @@ def main():
         md = metadata(text)
         title = text_content(re.search(r'<title[^>]*>(.*?)</title>', text, re.S | re.I)[1])
         url = canonical(source)
+        kind = md.get('site-page-type') or md.get('travel-page-type', '')
+        lang = 'en' if source.startswith('en/') else 'ja'
         series_hub = md.get('travel-page-type') == 'series'
         blog_article = (source.startswith('blog/') or source.startswith('cebu')) and not series_hub
         previous = next((x for x in old if x.get('@type') in ('BlogPosting', 'Article')), {})
-        description = md.get('description') or md.get('og:description') or {
-            'traveltest.html': 'とも旅ちゃんねるのお仕事のご依頼・店舗紹介・取材に関するご案内とお問い合わせ。',
-            'TomoGame_V1.0/index.html': 'Tomo Game V2.0 - Tropical Magic。ブラウザで楽しめるマージパズルゲーム。',
-            'VideoInstructionEditor.html': 'AI動画生成の指示書を編集するブラウザツール。シーン構成や動画指示を整理できます。',
-            'website/memorylog/index.html': 'Tomo Travel Memories。とも旅の旅の記録を紹介します。',
-        }.get(source, title)
-        description = text_content(description)
-        # Preserve all editorial text; repair metadata and markup only.
-        if source == 'index.html':
-            text = re.sub(r'\A.*?(?=<!DOCTYPE)', '', text, count=1, flags=re.S | re.I)
-            text = text.replace('<h1 class="thank-you-title">', '<h2 class="thank-you-title">').replace('お問い合わせありがとうございます！</h1>', 'お問い合わせありがとうございます！</h2>')
-            text = re.sub(r'<h2(\b[^>]*>)KTVポータルはこちら！</h2>', r'<h1\1KTVポータルはこちら！</h1>', text, count=1)
-            text = text.replace('.hero h2', '.hero h1')
-        if source == 'cebu2nd1.html':
-            text = re.sub(r'<h1 class="logo-text">(.*?)</h1>', r'<div class="logo-text">\1</div>', text, flags=re.S)
-        if source == 'privacy-policy.html':
-            text = text.replace('<h2 id="privacy-policy-heading">プライバシーポリシー</h2>', '<h1 id="privacy-policy-heading" style="font-size:2rem">プライバシーポリシー</h1>')
-        if source in ('cebu2nd1.html', 'cebu2nd2.html'):
-            text = re.sub(r'<link\b[^>]*href=[\"\'](?:\./)?style.css[\"\'][^>]*>', '', text)
-        if source == 'blog/insta360x4.html':
-            text = re.sub(r'<img\b[^>]*src=[\"\']\./images/insta360-x4-intro.jpg[\"\'][^>]*>', '', text)
-        text = normalize_links(text, source, pages, local_links=md.get('travel-page-type') in ('article', 'series', 'index'))
-        for ident, fragment in [('header-placeholder', 'blog/header.html'), ('footer-placeholder', 'blog/footer.html'), ('sidebar-placeholder', 'blog/sidebar.html')]:
-            text = static_include(text, ident, fragments[fragment])
-        if source.startswith(('ktv/', 'videos/')):
-            text = static_include(text, 'site-header', fragments['ktv/header.html'])
+        description = text_content(md.get('description') or md.get('og:description') or title)
+        text = normalize_links(text, source, pages, local_links=bool(kind))
         # JSON-LD is the single source of structured data. Legacy microdata had incomplete
         # VideoObjects and ImageObjects, plus conflicting author/date values.
         text = re.sub(r'<(?:meta|link)\b[^>]*\bitemprop=[\"\'][^\"\']*[\"\'][^>]*>', '', text, flags=re.I)
         text = re.sub(r'\s+item(?:prop|type|id|ref)\s*=\s*([\"\']).*?\1', '', text, flags=re.S | re.I)
         text = re.sub(r'\s+itemscope(?:\s*=\s*([\"\']).*?\1)?', '', text, flags=re.I)
-        images = image_urls(text.split('seo-include:sidebar-placeholder:start')[0], source)
+        images = image_urls(text, source)
         image = urljoin(ORIGIN + '/' + source, md.get('og:image', ''))
         remote_thumbnail = urlsplit(image).scheme == 'https' and urlsplit(image).netloc in ('i.ytimg.com', 'img.youtube.com') and re.fullmatch(r'/vi/[\w-]{11}/hqdefault\.jpg', urlsplit(image).path)
         if not remote_thumbnail and (urlsplit(image).netloc != urlsplit(ORIGIN).netloc or not resolve_file(image)):
             image = images[0] if images else LOGO
         if not urlsplit(image).path.lower().endswith(('.jpg', '.jpeg', '.png', '.webp', '.gif')):
             image = images[0] if images else LOGO
-        if source in ('index.html', 'blog.html') and image not in images:
+        if source in ('index.html', 'blog.html') and image not in images and image != LOGO:
             images.insert(0, image)
         # Image geometry prevents avoidable layout shifts; files are not rewritten.
         def fix_image(m):
@@ -342,16 +350,14 @@ def main():
                 extra += ' decoding="async"'
             return tag.rstrip('/> ') + extra + (' />' if tag.endswith('/>') else '>')
         text = re.sub(r'<img\b[^>]*>', fix_image, text, flags=re.I)
-        # If dimensions are added to fluid content images, maintain their aspect ratio.
-        if 'id="seo-image-layout"' not in text:
-            text = text.replace('</head>', '<style id="seo-image-layout">.blog-content img, .blog-sidebar img, .post-thumbnail img { height: auto; }</style>\n</head>', 1)
         text = LD.sub('', text)
-        text = re.sub(r'<link\b[^>]*hreflang=[\"\'][^\"\']*[\"\'][^>]*>', '', text, flags=re.I)
+        if not kind:  # generated pages declare their own language versions
+            text = re.sub(r'<link\b[^>]*hreflang=[\"\'][^\"\']*[\"\'][^>]*>', '', text, flags=re.I)
         text = update_tag(text, 'link', 'rel', 'canonical', {'rel': 'canonical', 'href': url})
         text = update_tag(text, 'link', 'rel', 'icon', {'rel': 'icon', 'href': '/favicon.ico', 'type': 'image/x-icon'})
         values = {'description': description, 'robots': 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
-                  'og:title': title, 'og:description': description, 'og:url': url, 'og:type': 'article' if blog_article or source in ['ktv/charm.html', 'ktv/lex.html', 'ktv/newkaimoana.html'] else 'website',
-                  'og:site_name': NAME, 'og:locale': 'ja_JP', 'og:image': image, 'og:image:alt': title if image != LOGO else NAME,
+                  'og:title': title, 'og:description': description, 'og:url': url, 'og:type': 'article' if blog_article or kind in ('shop', 'guide') else 'website',
+                  'og:site_name': site_shell.SITE[lang], 'og:locale': 'en_US' if lang == 'en' else 'ja_JP', 'og:image': image, 'og:image:alt': title if image != LOGO else NAME,
                   'twitter:card': 'summary_large_image', 'twitter:title': title, 'twitter:description': description, 'twitter:image': image, 'twitter:image:alt': title if image != LOGO else NAME}
         size = dimensions(image)
         if remote_thumbnail:
@@ -364,11 +370,14 @@ def main():
         # An update notice may contain the first <time> on the page. Keep the
         # explicit publication date instead of treating that notice as publication.
         published = md.get('article:published_time') or previous.get('datePublished') or (dates[0] if blog_article and dates else None)
-        git_date = subprocess.run(['git', 'log', '-1', '--format=%as', '--', source], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-        modified = args.date or max([v[:10] for v in [previous.get('dateModified'), md.get('article:modified_time'), git_date] + [n.get('dateModified') for n in old] if v] or ['2026-09-19'])
+        # Dates come from the page itself. Git is asked only when a page has never had one,
+        # so rebuilding or moving files does not make old articles look newly edited.
+        known = [v[:10] for v in [md.get('article:modified_time')] + [n.get('dateModified') for n in old] if v] if kind != 'article' else [md.get('article:modified_time', '')[:10]]
+        git_date = '' if any(known) else subprocess.run(['git', 'log', '-1', '--format=%as', '--', source], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        modified = args.date or max([v for v in known + [git_date] if v] or [UPDATED])
         graph = common_nodes()
-        page = {'@type': 'CollectionPage' if series_hub or source in ('blog.html', 'ktv/indexktv.html', 'website/memorylog/index.html', 'videos/index.html') else 'WebPage',
-                '@id': url + '#webpage', 'url': url, 'name': title, 'description': description, 'inLanguage': 'ja',
+        page = {'@type': 'ProfilePage' if kind == 'about' else 'CollectionPage' if kind in COLLECTIONS or source == 'games/index.html' else 'WebPage',
+                '@id': url + '#webpage', 'url': url, 'name': title, 'description': description, 'inLanguage': lang,
                 'isPartOf': {'@id': ORIGIN + '/#website'}, 'publisher': {'@id': ORIGIN + '/#organization'}, 'dateModified': modified,
                 'primaryImageOfPage': {'@type': 'ImageObject', '@id': url + '#primaryimage', 'url': image}}
         if size:
@@ -406,12 +415,29 @@ def main():
             graph.append(article)
             graph.append(author_node())
             page['mainEntity'] = {'@id': url + '#article'}
-        elif source.startswith('ktv/'):
+        elif kind == 'guide':
+            heading = re.search(r'<h1\b[^>]*>(.*?)</h1>', text, re.S)
+            guide = {'@type': 'Article', '@id': url + '#article', 'url': url, 'headline': title.rsplit(' | ', 1)[0], 'description': description, 'image': [image],
+                     'mainEntityOfPage': {'@id': url + '#webpage'}, 'isPartOf': {'@id': ORIGIN + '/#website'}, 'author': {'@id': ORIGIN + '/#author'}, 'publisher': {'@id': ORIGIN + '/#organization'},
+                     'inLanguage': lang, 'isAccessibleForFree': True, 'datePublished': published, 'dateModified': modified}
+            graph += [guide, author_node()]
+            page['mainEntity'] = {'@id': guide['@id']}
+        elif kind == 'about':
+            graph.append(author_node())
+            page['mainEntity'] = {'@id': ORIGIN + '/#author'}
+        elif source.startswith('games/'):
+            # The game pages describe their own games; only the site-wide facts are refreshed here.
+            own = next((n for n in old if n.get('@id') == page['@id']), {})
+            graph[-1] = page = {**own, **page, **({'mainEntity': own['mainEntity']} if own.get('mainEntity') else {})}
+            graph += [copy.deepcopy(n) for n in old if n.get('@type') not in ('Organization', 'WebSite', 'WebPage', 'CollectionPage', 'BreadcrumbList', 'ImageObject', 'VideoObject')]
+            for n in graph:
+                if n.get('@type') == 'Article':
+                    n['description'] = description
+                    n['dateModified'] = modified
+        elif kind in ('shop', 'ktv-index'):
             for node in old:
-                kind = node.get('@type')
-                if kind in ('Organization', 'WebSite', 'WebPage', 'CollectionPage', 'BreadcrumbList', 'ImageObject', 'VideoObject'):
-                    continue
-                if source == 'ktv/indexktv.html' and kind == 'Article':
+                node_type = node.get('@type')
+                if node_type in ('Organization', 'WebSite', 'WebPage', 'CollectionPage', 'BreadcrumbList', 'ImageObject', 'VideoObject'):
                     continue
                 node = copy.deepcopy(node)
                 # These existing business facts remain identical to the published page.
@@ -424,7 +450,7 @@ def main():
                         return normalized_url(obj, source, pages)
                     return obj
                 node = fix_urls(node)
-                if kind == 'Article':
+                if node_type == 'Article':
                     node['description'] = description
                     if published:
                         node['datePublished'] = published
@@ -435,7 +461,7 @@ def main():
                     node['publisher'] = {'@id': ORIGIN + '/#organization'}
                     node['mainEntityOfPage'] = {'@id': url + '#webpage'}
                     page['mainEntity'] = {'@id': node['@id']}
-                if kind == 'ItemList':
+                if node_type == 'ItemList':
                     page['mainEntity'] = {'@id': node['@id']}
                 graph.append(node)
             business = next((n for n in graph if n.get('@type') == 'NightClub' or isinstance(n.get('@type'), list)), None)
@@ -472,7 +498,7 @@ def main():
             video = {k: copy.deepcopy(node[k]) for k in ('name', 'description', 'uploadDate', 'duration') if k in node}
             video.update({'@type': 'VideoObject', '@id': url + '#video-' + vid[1],
                           'embedUrl': 'https://www.youtube.com/embed/' + vid[1], 'url': 'https://www.youtube.com/watch?v=' + vid[1],
-                          'thumbnailUrl': 'https://i.ytimg.com/vi/' + vid[1] + '/hqdefault.jpg', 'inLanguage': 'ja',
+                          'thumbnailUrl': 'https://i.ytimg.com/vi/' + vid[1] + '/hqdefault.jpg', 'inLanguage': 'ja', 'description': description,
                           'publisher': {'@id': ORIGIN + '/#organization'}, 'isPartOf': {'@id': url + '#webpage'}})
             verified = video_metadata.get(vid[1], {})
             if verified.get('uploadDate'):
@@ -489,7 +515,7 @@ def main():
                     if isinstance(obj.get(k), dict) and obj[k].get('@id', '').endswith('#video'):
                         obj[k] = {'@id': video['@id']}
         if source != 'index.html':
-            graph.append(breadcrumbs(url, title, source, md.get('travel-series-name'), md.get('travel-series-url')))
+            graph.append(breadcrumbs(text, url, title.rsplit(' | ', 1)[0]))
         if source == 'blog.html' or series_hub:
             listing = blog_listing(text, url, series=series_hub)
             graph.append(listing)
@@ -498,6 +524,7 @@ def main():
                 page['about'] = {'@type': 'Country', 'name': md['travel-country']}
         faq = faq_node(text, url)
         if faq:
+            faq['inLanguage'] = lang
             graph.append(faq)
             page.setdefault('hasPart', []).append({'@id': faq['@id']})
         payload = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=2).replace('</', '<\\/')
@@ -505,25 +532,11 @@ def main():
         head, body_content = text.split('</head>', 1)
         text = re.sub(r'\n(?:[ \t]*\n)+', '\n\n', head) + '</head>' + body_content
         text = re.sub(r'(<a[^>]*>)[ \t]+\n', r'\1\n', text)
-        # These existing applications use CRLF in Git; preserve their established
-        # convention rather than changing thousands of unrelated application lines.
-        newline = '\r\n' if source in {'VideoInstructionEditor.html', 'traveltest.html', 'website/memorylog/index.html'} else '\n'
-        write_text(ROOT / source, text, newline=newline)
-        records.append({'source': source, 'url': url, 'title': title, 'description': description, 'lastmod': modified, 'images': images, 'graph': graph})
+        write_text(ROOT / source, text)
+        records.append({'source': source, 'url': url, 'title': title, 'description': description, 'kind': kind, 'lang': lang, 'lastmod': max(modified, UPDATED) if kind else modified, 'images': images, 'graph': graph})
 
-    # A human-readable directory also provides plain HTML paths to every public page.
-    groups = [('主要ページ', lambda r: r['source'] in ['index.html', 'blog.html', 'ktv/indexktv.html', 'traveltest.html', 'lp-service.html', 'privacy-policy.html']),
-              ('KTV・JTV紹介', lambda r: r['source'].startswith('ktv/') and r['source'] != 'ktv/indexktv.html'),
-              ('動画で見るフィリピン', lambda r: r['source'].startswith('videos/')),
-              ('ゲームで遊ぶ', lambda r: r['source'].startswith('games/')),
-              ('旅ブログ・機材', lambda r: r['source'].startswith(('blog/', 'cebu'))),
-              ('その他のページ・ツール', lambda r: r['source'] in ['TomoGame_V1.0/index.html', 'VideoInstructionEditor.html', 'website/memorylog/index.html'])]
-    sections = ''.join('<section><h2>' + label + '</h2><ul>' + ''.join('<li><a href="' + directory_url(r) + '">' + html.escape(r['title']) + '</a></li>' for r in records if predicate(r)) + '</ul></section>' for label, predicate in groups)
+    directory_page(records)
     sitemap_date = max(r['lastmod'] for r in records)
-    directory = '<!DOCTYPE html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>サイトマップ | ' + NAME + '</title><meta name="description" content="とも旅ちゃんねるの旅ブログ、KTV・JTV紹介、サービスとツールのページ一覧。"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="' + ORIGIN + '/sitemap"><link rel="icon" href="/favicon.ico"><style>body{font-family:system-ui,sans-serif;background:#070b18;color:#e5e7eb;line-height:1.8;margin:0}main{max-width:960px;margin:auto;padding:40px 24px}a{color:#93c5fd}h1{font-size:2rem}h2{font-size:1.25rem;margin-top:2rem}li{margin:.6rem 0}footer{border-top:1px solid #334155;margin-top:2rem;padding-top:1rem}</style><script src="/assets/i18n.js?v=20261211"></script></head><body><main><nav aria-label="パンくず"><a href="/">ホーム</a> / サイトマップ</nav><h1>サイトマップ</h1>' + sections + '<footer><a href="/">とも旅ちゃんねるVLOG</a> · <a href="/privacy-policy">プライバシーポリシー</a></footer></main></body></html>\n'
-    directory_graph = common_nodes() + [{'@type': 'CollectionPage', '@id': ORIGIN + '/sitemap#webpage', 'url': ORIGIN + '/sitemap', 'name': 'サイトマップ | ' + NAME, 'inLanguage': 'ja', 'isPartOf': {'@id': ORIGIN + '/#website'}, 'breadcrumb': {'@id': ORIGIN + '/sitemap#breadcrumb'}}, breadcrumbs(ORIGIN + '/sitemap', 'サイトマップ', 'sitemap.html')]
-    directory = directory.replace('</head>', '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': directory_graph}, ensure_ascii=False) + '</script></head>')
-    write_text(ROOT / 'sitemap.html', directory)
     records.append({'source': 'sitemap.html', 'url': ORIGIN + '/sitemap', 'title': 'サイトマップ', 'lastmod': sitemap_date, 'images': [], 'graph': []})
     ns, img_ns, video_ns = 'http://www.sitemaps.org/schemas/sitemap/0.9', 'http://www.google.com/schemas/sitemap-image/1.1', 'http://www.google.com/schemas/sitemap-video/1.1'
     ET.register_namespace('', ns); ET.register_namespace('image', img_ns); ET.register_namespace('video', video_ns)
@@ -545,7 +558,7 @@ def main():
                     ET.SubElement(vd, '{' + video_ns + '}' + target).text = v[key]
     ET.indent(root, space='  ')
     write_text(ROOT / 'sitemap.xml', ET.tostring(root, encoding='utf-8', xml_declaration=True).decode('utf-8'))
-    llms = ('# とも旅ちゃんねるVLOG\n\n'
+    llms = ('# とも旅ちゃんねる\n\n'
             '> タイ・ベトナム・フィリピンと日本のひとり旅を、本人のYouTube動画・写真・体験記で紹介する日本語サイト。運営・書き手はTomo（とも）。\n\n'
             '料金・設備・利用条件は撮影時点の記録です。撮影日、動画公開日、記事公開日は別の情報です。個人の感想を都市・店舗全体の客観的評価として扱わないでください。'
             '引用・要約するときは記事URLを出典として示してください。\n\n'
@@ -553,8 +566,11 @@ def main():
             '- 書き手: Tomo（とも）。ひとり旅を動画と文章で記録するYouTubeチャンネル「とも旅ちゃんねる」の運営者。\n'
             '- 記事の作り方: 本人が撮影した旅の動画と体験をもとに、時系列でまとめています。2026年10月以降の記事は日本語字幕・本編映像を確認して書き、各段落の場面に動画の再生位置を添えています。\n'
             '- 写真: 本編映像から切り出したものです。一部はAIによる画像補修で国旗・字幕・テロップを除去しています。\n'
-            '- 広告: 記事の末尾に広告（Google AdSense）を表示します。プロモーションリンクを含む記事は、記事の冒頭に明記しています。\n\n'
+            '- 広告: 記事の末尾に広告（Google AdSense）を表示します。プロモーションリンクを含む記事は、記事の冒頭に明記しています。\n'
+            '- くわしい紹介: ' + ORIGIN + '/about\n\n'
             '## はじめに\n\n'
+            '- [旅先ガイド](' + ORIGIN + '/guide/): 街ごと、質問ごとに、移動、治安、費用、夜の店の料金をまとめています。\n'
+            '- [マニラ・マラテのKTV・JTVマップ](' + ORIGIN + '/ktv/indexktv): 6店の料金表と地図。\n'
             '- [旅ブログとシリーズ一覧](' + ORIGIN + '/blog): 旅先、シリーズ、テーマから検索できます。\n'
             '- [旅行記の本文と出典](' + ORIGIN + '/llms-full.txt): 全記事の本文、要約、公開動画、公開日、撮影日が確認できる場合の記録。\n'
             '- [XMLサイトマップ](' + ORIGIN + '/sitemap.xml)\n\n')
@@ -569,12 +585,12 @@ def main():
             info = SERIES[key]
             group = series_rows(stories, key)
             uploads = sorted(japan_date(r['uploadDate']) for r in group if r.get('uploadDate'))
-            facts = ['旅先: ' + info[2], '全' + str(len(group)) + '回']
+            facts = ['旅先: ' + info[1], '全' + str(len(group)) + '回']
             if uploads:
                 facts.append('動画公開: ' + uploads[0][:7].replace('-', '.') + (' – ' + uploads[-1][:7].replace('-', '.') if uploads[-1][:7] != uploads[0][:7] else ''))
             if any(r.get('duration') for r in group):
                 facts.append('動画の合計: ' + total_clock(group))
-            llms += '## ' + info[0] + '\n\n' + info[5] + '\n\n' + ' / '.join(facts) + '\n\n'
+            llms += '## ' + info[0] + '\n\n' + info[2] + '\n\n' + ' / '.join(facts) + '\n\n'
             if key not in NO_HUB:
                 llms += '- [シリーズ一覧](' + ORIGIN + route(hub_path(key)) + ')\n'
                 listed.add(hub_path(key))
@@ -598,7 +614,7 @@ def main():
     # would therefore loop. Only redirect genuinely different paths.
     redirects += [src + ' ' + dest + ' 301!' for src, dest in ALIASES.items() if not src.endswith('/')]
     # The legacy game folder uses uppercase locally; Netlify serves its public URL lowercase.
-    redirects += ['/tomogame_v1.0/index.html /tomogame_v1.0/ 301!', '/scripts/* /404.html 404!', '/artifacts/* /404.html 404!', '/docs/* /404.html 404!', '/readme /404.html 404!']
+    redirects += ['/tomogame_v1.0/index.html /tomogame_v1.0/ 301!', '/VideoInstructionEditor.html /videoinstructioneditor 301!', '/website/memorylog/index.html /website/memorylog/ 301!', '/scripts/* /404.html 404!', '/artifacts/* /404.html 404!', '/docs/* /404.html 404!', '/readme /404.html 404!']
     write_text(ROOT / '_redirects', '\n'.join(redirects) + '\n')
     out = ROOT / 'artifacts/seo/generated.json'
     out.parent.mkdir(parents=True, exist_ok=True)

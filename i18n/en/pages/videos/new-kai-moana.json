@@ -1,13 +1,60 @@
 {
- "text": {
-  "New Kai Moanaの紹介動画｜マラテJTV・休業前の店内": "New Kai Moana introduction video | Malate JTV, before its closure",
-  "とも旅ちゃんねるVLOG": {
-   "h": "Tomo Travel Channel <span class=\"vlog-text\">VLOG</span>"
-  },
-  "とも旅ちゃんねる · 21:04 · 2026-02-15 公開": {
-   "h": "Tomo Travel Channel · 21:04 · Published <time datetime=\"2026-02-15T01:00:39-08:00\">2026-02-15</time>"
-  },
-  "※New Kai Moanaは現在リニューアルのためクローズ中とのことです。休業前の記録としてご覧ください。（2026年9月19日追記）": "*New Kai Moana is reportedly closed for renovation. Please watch this as a record from before the closure. (Added September 19, 2026)",
-  "マニラ・マラテのNew Kai Moanaを訪れた動画です。休業前の店内、ランウェイ式ショーアップ、ローテーションの様子を紹介しています。現在はリニューアルのためクローズ中とのことです。": "A video of my visit to New Kai Moana in Malate, Manila. It shows the place before its closure, the runway-style show-up and the rotation. It's reportedly closed for renovation at the moment."
- }
+  "text": {
+    "改装のため休業中とのことです（2026年9月19日に確認）。以下は休業前の内容です。": "Reported closed for renovation (checked September 19, 2026). The details below are from before the closure.",
+    "料金を見る": "See the prices",
+    "この日の旅行記を読む": "Read the full story",
+    "YouTubeで見る ↗": "Watch on YouTube ↗",
+    "ホーム": "Home",
+    "動画": "Videos",
+    "New Kai Moanaの店内動画": "Inside New Kai Moana",
+    "パンくず": "Breadcrumb",
+    "New Kai Moanaの店内動画マラテのJTV・休業前の記録": {
+      "h": "Inside New Kai Moana<span class=\"h1-sub\">A JTV in Malate, before it closed</span>"
+    },
+    "動画の公開": "Published",
+    "動画の長さ": "Length",
+    "マラテのNew Kai Moanaを訪ねた動画です。ランウェイのショーアップと、指名をしないローテーションの様子がわかります。改装で休業する前の記録です。": "A visit to New Kai Moana in Malate, showing the runway show-up and the rotation system without a request. Filmed before it closed for renovation.",
+    "動画の一覧": "All videos",
+    "あわせて見たい動画": "More to watch",
+    "マラテのKTV「Charm Music Lounge」｜90分で2,304ペソ": "Charm Music Lounge, a KTV in Malate: 2,304 pesos for 90 minutes",
+    "マラテのKTV「LEX Music Lounge」｜90分で約6,200ペソ": "LEX Music Lounge, a KTV in Malate: about 6,200 pesos for 90 minutes",
+    "深夜のマラテは300mでもGrab｜暗い道を避けた理由": "Taking Grab for 300 metres in Malate: why I avoided the dark streets",
+    "New Kai Moanaの店内動画｜マラテのJTV・休業前の記録": "Inside New Kai Moana: a JTV in Malate, before it closed",
+    "旅先ガイド": "Guides",
+    "KTVマップ": "KTV map",
+    "ブログ": "Blog",
+    "ゲーム": "Games",
+    "お問い合わせ": "Contact",
+    "本文へ移動": "Skip to content",
+    "とも旅ちゃんねる ホーム": "Tomo Travel Channel home",
+    "メインメニュー": "Main menu",
+    "ひとりで歩いた、旅の記録。": "Notes from travelling solo",
+    "とも旅ちゃんねる": "Tomo Travel Channel",
+    "マニラ": "Manila",
+    "セブ": "Cebu",
+    "ホーチミン": "Ho Chi Minh City",
+    "ハノイ": "Hanoi",
+    "パタヤ": "Pattaya",
+    "旅先": "Destinations",
+    "空港からマラテへ": "Airport to Malate",
+    "マラテの治安": "Safety in Malate",
+    "一人旅の実費": "What trips really cost",
+    "旅の準備": "Before you go",
+    "調べる": "Practical guides",
+    "マラテKTVマップ": "Malate KTV map",
+    "マラテのKTV料金": "KTV prices in Malate",
+    "セブのJTV料金": "JTV prices in Cebu",
+    "ホーチミンの夜": "Ho Chi Minh City at night",
+    "夜の街": "Night out",
+    "プロフィール": "Profile",
+    "店舗の動画取材": "Video coverage for venues",
+    "Webサイト制作": "Web design",
+    "サイトマップ": "Site map",
+    "プライバシーポリシー": "Privacy policy",
+    "このサイト": "About",
+    "楽しかったことも、うまくいかなかったことも。自分で歩いた旅を、動画と文章で。": "The good parts and the parts that went wrong: trips I walked myself, on video and in writing.",
+    "フッターメニュー": "Footer menu",
+    "© 2026 とも旅ちゃんねる": "© 2026 Tomo Travel Channel",
+    "ページの先頭へ ↑": "Back to top ↑"
+  }
 }

@@ -1,0 +1,44 @@
+/* Shared tokens. One brand, two looks:
+   .theme-day   travel stories, city guides, practical pages
+   .theme-night KTV/JTV, bars, night-out stories, games            */
+:root {
+  /* Sturdy Japanese faces first: Hiragino on Apple, Noto on Android, BIZ UDPGothic/Meiryo on Windows. */
+  --font-body: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "BIZ UDPGothic", Meiryo, system-ui, sans-serif;
+  --font-serif: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", serif;
+  --font-latin: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-serif);
+  --paper: #faf9f5;
+  --surface: #f0eee6;
+  --raised: #ffffff;
+  --ink: #14202e;
+  --muted: #59636b;
+  --line: #d9d8cf;
+  --accent: #1d4f86;
+  --accent-soft: #e4ecf4;
+  --on-accent: #ffffff;
+  --gold: #7d5a17;
+  --strong: #14202e;
+  --on-strong: #ffffff;
+  --white: #ffffff;
+  --video-black: #0b1016;
+  --overlay: #0b1220cc;
+  --shell: 1184px;
+  --measure: 720px;
+  --radius: 4px;
+  color-scheme: light;
+}
+.theme-night {
+  --paper: #0b1220;
+  --surface: #131d2e;
+  --raised: #172338;
+  --ink: #f3f0e7;
+  --muted: #a9b3c0;
+  --line: #2a3850;
+  --accent: #dcb768;
+  --accent-soft: #2a2a24;
+  --on-accent: #17130a;
+  --gold: #dcb768;
+  --strong: #dcb768;
+  --on-strong: #17130a;
+  color-scheme: dark;
+}

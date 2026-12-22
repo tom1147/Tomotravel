@@ -1,84 +1,139 @@
 {
- "text": {
-  "フィリピン旅行・KTV動画一覧｜マニラ・セブ島": "Philippines travel and KTV videos | Manila and Cebu",
-  "とも旅ちゃんねるVLOG": {
-   "h": "Tomo Travel Channel <span class=\"vlog-text\">VLOG</span>"
-  },
-  "マニラも、セブ島も。動画で旅の雰囲気を知る。": {
-   "h": "Manila and Cebu too.<br>Get a feel for the trip through video."
-  },
-  "とも旅ちゃんねるのマニラ・マラテKTV紹介、セブ島JTV体験、ホテル、街歩き、一人旅の動画を一覧で探せます。店内の雰囲気は動画で、料金やアクセスは紹介記事で確認できます。": "Browse Tomo Travel Channel's videos: Manila and Malate KTV introductions, Cebu JTV experiences, hotels, city walks and solo travel. Get a feel for each place in the videos, and check prices and access in the articles.",
-  "マニラ・マラテ": "Manila and Malate",
-  "チャンネルの新着": "New on the channel",
-  "マニラ・マラテのKTV動画": "KTV videos from Manila and Malate",
-  "セブ島の一人旅・JTV体験動画": "Cebu solo travel and JTV videos",
-  "2025-06-28 公開": {
-   "h": "Published <time datetime=\"2025-06-28T02:30:18-07:00\">2025-06-28</time>"
-  },
-  "2025-06-21 公開": {
-   "h": "Published <time datetime=\"2025-06-21T04:00:20-07:00\">2025-06-21</time>"
-  },
-  "2025-06-08 公開": {
-   "h": "Published <time datetime=\"2025-06-08T02:01:03-07:00\">2025-06-08</time>"
-  },
-  "【全部ダメ】海→プール→マッサージ→ラーメン…全部潰れた日【ひとり旅】": "[Total fail] Beach → pool → massage → ramen... the day everything fell through [Solo trip]",
-  "2025-05-31 公開": {
-   "h": "Published <time datetime=\"2025-05-31T02:00:00-07:00\">2025-05-31</time>"
-  },
-  "2025-05-25 公開": {
-   "h": "Published <time datetime=\"2025-05-25T02:00:29-07:00\">2025-05-25</time>"
-  },
-  "2025-05-18 公開": {
-   "h": "Published <time datetime=\"2025-05-18T02:00:57-07:00\">2025-05-18</time>"
-  },
-  "2025-05-03 公開": {
-   "h": "Published <time datetime=\"2025-05-03T02:01:02-07:00\">2025-05-03</time>"
-  },
-  "【3日目夜前編】セブ最大級のJTV！Wingで美女と夜遊び！プロのライブに酔いしれる夜…！": "[Day 3 Night, Part 1] One of Cebu's biggest JTVs! A night out with beautiful women at Wing! A night lost in a pro live show...!",
-  "2025-04-26 公開": {
-   "h": "Published <time datetime=\"2025-04-26T02:01:11-07:00\">2025-04-26</time>"
-  },
-  "セブのマッサージは気持ちいい": "Cebu massages feel great",
-  "2025-04-21 公開": {
-   "h": "Published <time datetime=\"2025-04-21T05:16:09-07:00\">2025-04-21</time>"
-  },
-  "フィリピンのキャバクラでキレて帰る男【2日目夜後編】": "A guy who loses his temper at a Philippine hostess club and leaves [Day 2 night, Part 2]",
-  "2025-04-12 公開": {
-   "h": "Published <time datetime=\"2025-04-12T02:00:16-07:00\">2025-04-12</time>"
-  },
-  "JTVで飲みすぎるとこうなる【2日目夜前編】": "This is what happens when you drink too much at a JTV [Day 2 Night, Part 1]",
-  "2025-03-29 公開": {
-   "h": "Published <time datetime=\"2025-03-29T02:26:56-07:00\">2025-03-29</time>"
-  },
-  "2025-03-15 公開": {
-   "h": "Published <time datetime=\"2025-03-15T02:00:26-07:00\">2025-03-15</time>"
-  },
-  "2025-03-01 公開": {
-   "h": "Published <time datetime=\"2025-03-01T17:30:28-08:00\">2025-03-01</time>"
-  },
-  "2025-02-21 公開": {
-   "h": "Published <time datetime=\"2025-02-21T22:00:17-08:00\">2025-02-21</time>"
-  },
-  "2024-09-27 公開": {
-   "h": "Published <time datetime=\"2024-09-27T01:50:00-07:00\">2024-09-27</time>"
-  },
-  "【セブ島旅行2日目後半～3日目前半】偶然？運命！？初めて行ったJTVが楽しすぎたｗｗ【ノリでプール行ってみた】": "[Cebu trip Day 2, Part 3 to Day 3, Part 1] Coincidence? Fate!? My first JTV was way too much fun lol [Went to the pool on a whim]",
-  "2024-09-13 公開": {
-   "h": "Published <time datetime=\"2024-09-13T19:00:11-07:00\">2024-09-13</time>"
-  },
-  "2024-09-04 公開": {
-   "h": "Published <time datetime=\"2024-09-04T04:53:19-07:00\">2024-09-04</time>"
-  },
-  "2024-08-26 公開": {
-   "h": "Published <time datetime=\"2024-08-26T01:00:23-07:00\">2024-08-26</time>"
-  },
-  "【セブ島旅行1日目後半】治安が悪い？マンゴーストリートの夜を散策。ジョリビー、バー、JTV巡り！英語が話せなくても楽しめるか！？【フィリピン一人旅】": "[Cebu trip Day 1, Part 2] Is it unsafe? Exploring Mango Street at night: Jollibee, bars and JTVs! Can you have fun without speaking English!? [Philippines solo trip]",
-  "2024-08-12 公開": {
-   "h": "Published <time datetime=\"2024-08-12T00:06:58-07:00\">2024-08-12</time>"
-  },
-  "2024-08-03 公開": {
-   "h": "Published <time datetime=\"2024-08-03T03:20:25-07:00\">2024-08-03</time>"
-  },
-  "動画のエリア": "Video areas"
- }
+  "text": {
+    "マラテのKTV・JTV": "KTVs and JTVs in Malate",
+    "KTVマップで見る": "See the KTV map",
+    "マラテのKTV「Charm Music Lounge」｜90分で2,304ペソ": "Charm Music Lounge, a KTV in Malate: 2,304 pesos for 90 minutes",
+    "マラテのKTV「LEX Music Lounge」｜90分で約6,200ペソ": "LEX Music Lounge, a KTV in Malate: about 6,200 pesos for 90 minutes",
+    "休業前の映像": "Before closure",
+    "マラテのJTV「New Kai Moana」｜指名なしの会計は768ペソ": "New Kai Moana, a JTV in Malate: 768 pesos with no request",
+    "マニラ": "Manila",
+    "街のガイドを読む": "Read the city guide",
+    "深夜のマラテは300mでもGrab｜暗い道を避けた理由": "Taking Grab for 300 metres in Malate: why I avoided the dark streets",
+    "昼のマラテとマニラ湾のHarbor View｜客引きとお釣りに注意": "Malate by day and Harbor View on Manila Bay: touts, and counting your change",
+    "深夜着のマニラ空港ターミナル3からマラテへ｜Grab待ち20分": "Landing late at Manila Terminal 3: a 20-minute wait for Grab to Malate",
+    "マラテのKISS MEとG-style｜深夜2時半に空港へ": "KISS ME and G-style in Malate, then the airport at 2:30 a.m.",
+    "マラテで洗濯を預ける｜220ペソと受け取り時間": "Dropping off laundry in Malate: 220 pesos and the pick-up time",
+    "着ぐるみで夜のマラテを配信｜LEXを再訪": "Livestreaming Malate at night in a costume, and back to LEX",
+    "マラテのKTV「K.Amigo」｜約1時間で2,500ペソ": "K.Amigo, a KTV in Malate: about 2,500 pesos for an hour",
+    "ディビソリアの問屋街で服をまとめ買い｜約10点2,510ペソ": "Bulk-buying clothes in Divisoria: about ten items for 2,510 pesos",
+    "マラテの治安を歩いて確かめる｜3つの通りの雰囲気": "Is Malate safe? What three streets felt like on foot",
+    "マニラ空港からマラテへGrabで290ペソ｜両替とホテルの記録": "Manila airport to Malate by Grab for 290 pesos: money exchange and hotel",
+    "マラテの居酒屋「ドンちゃん」と深夜のチャーハン": "Izakaya Don-chan in Malate and late-night fried rice",
+    "マニラ空港ターミナル3からマラテへ｜Grab乗り場と両替の列": "Manila airport Terminal 3 to Malate: the Grab pick-up point and the exchange queue",
+    "マラテから空港ターミナル1へ｜Grabで約40分の帰国日": "Malate to Terminal 1: about 40 minutes by Grab on departure day",
+    "ディビソリアの市場から夜のマラテへ｜Grab待ち1時間": "From Divisoria market to Malate at night, after an hour waiting for Grab",
+    "ディビソリアの168モールで買い物｜Tシャツ1枚100ペソ": "Shopping at 168 Mall in Divisoria: T-shirts for 100 pesos",
+    "マラテの「真理子」で予算オーバー｜会計は約9,000ペソ": "Over budget at Mariko in Malate: a bill of about 9,000 pesos",
+    "ベニス・グランドキャナルモールのゴンドラ｜1人500ペソ": "The gondola at Venice Grand Canal Mall, Manila: 500 pesos each",
+    "マラテの夜とリサール公園をあきらめた昼": "Malate by night, and the day I gave up on Rizal Park",
+    "初めてのマラテを歩く｜声かけの断り方とホテルの部屋": "First walk around Malate: turning down strangers, and my hotel room",
+    "セブ": "Cebu",
+    "セブ最終日｜ステーキ、マッサージ、Wing、そして空港へ": "Last day in Cebu: steak, massage, Wing and the airport",
+    "セブのBonitaで一人飲み｜気まずい夜の過ごし方": "Drinking alone at Bonita in Cebu after an awkward evening",
+    "セブのランドリーとITパーク｜待ち合わせがすれ違った日": "A laundry and IT Park in Cebu: the day our plans fell apart",
+    "セブの夜の料金を記録｜Pink 350ペソ、Cebubase 1,344ペソ": "What a night in Cebu cost: Pink 350 pesos, Cebubase 1,344 pesos",
+    "セブで予約と違う部屋に案内された話｜返金までの経緯": "Shown a different room from the one I booked in Cebu, and how I got a refund",
+    "セブのbai Hotel宿泊記｜21階プールバーの夜景と部屋": "Staying at bai Hotel Cebu: the 21st-floor pool bar view and the room",
+    "マニラからセブのbai Hotelへ｜AYAさんとの再会": "Manila to bai Hotel Cebu: meeting AYA again",
+    "体調不良で迎えたセブ最終夜｜CebubaseとAries": "Under the weather on my last night in Cebu: Cebubase and Aries",
+    "セブのBlueとFull Moon｜撮影できない店の夜": "Blue and Full Moon in Cebu: a night at places you cannot film",
+    "セブの「Cebubase」は1時間500ペソ飲み放題｜初訪問の記録": "Cebubase in Cebu: 500 pesos an hour, all you can drink",
+    "セブのMiau Cafeとプール｜疲れた2日目の過ごし方": "Miau Cafe and a pool in Cebu: how I spent a tired second day",
+    "セブのJTV「Wing」と深夜の韓国料理｜会計の記録": "JTV Wing in Cebu and late-night Korean food, with the bills",
+    "セブで現金が消えた夜｜ネオトーキョーとコラッセ": "The night my cash went missing in Cebu: Neo Tokyo and Colasse",
+    "セブ空港からITパークへ｜メータータクシー303ペソと待ち合わせの夜": "Cebu airport to IT Park: a 303-peso metered taxi and an awkward first meeting",
+    "セブ最終日の別れ｜マクタン空港の780ペソのラーメン": "Goodbyes in Cebu, and a 780-peso ramen at Mactan airport",
+    "セブのプールと格安マッサージで過ごす最終日": "A pool and a cheap massage on my last day in Cebu",
+    "フィリピンの選挙と禁酒令｜セブのJTVが閉まっていた夜": "Elections and the liquor ban: the night Cebu's JTVs were closed",
+    "セブのマンゴーストリートで予定が全部くずれた日": "The day every plan fell through on Mango Street, Cebu",
+    "セブITパークの買い物とルーフトップ｜旅の持ち物も紹介": "Shopping and a rooftop at Cebu IT Park, plus my packing list",
+    "ベイフロントホテル・セブの部屋とステーキの夕食": "Bayfront Hotel Cebu: the room, and a steak dinner",
+    "セブ最終夜の飲みすぎと、ぼったくりタクシー": "Too many drinks and an overpriced taxi on my last night in Cebu",
+    "セブ最大級のJTV「Wing」｜ライブショーと東横INNの感想": "Wing, one of Cebu's biggest JTVs: the live show, and Toyoko Inn",
+    "セブのローカルバスとITパーク｜3日目の街歩き": "A local bus and IT Park: walking around Cebu on day three",
+    "セブのJTVでボトルをねだられて帰った夜": "The night I walked out of a JTV in Cebu over a bottle",
+    "セブで飲みすぎた夜｜マッサージ、ピザ、Club K": "Too much tequila in Cebu: massage, pizza and Club K",
+    "セブのJTV「Club Blue」｜会計4,800ペソの夜": "Club Blue, a JTV in Cebu: a 4,800-peso night",
+    "セブのJTV体験｜B-pinkとClub Kの料金と雰囲気": "JTVs in Cebu: prices and atmosphere at B-pink and Club K",
+    "東横INNセブの部屋と周辺｜空港タクシー1時間半待ち": "Toyoko Inn Cebu: the room, the area and a 90-minute taxi queue",
+    "セブ3泊4日の最終日｜ホテル選びの反省と渋滞": "Last day in Cebu: lessons on choosing a hotel, and the traffic",
+    "セブのClub Wingは2,400ペソ｜ローカルプールの入り方も": "Club Wing in Cebu for 2,400 pesos, and how to use a local pool",
+    "セブITパークのルーフトップバーで見た夜景": "The night view from a rooftop bar at Cebu IT Park",
+    "セブのパークモールとサントニーニョ教会｜スーパーの物価": "Parkmall and Santo Nino church in Cebu, plus supermarket prices",
+    "セブのマンゴーストリートを夜に歩く｜ジョリビーとJTV": "Mango Street, Cebu, at night: Jollibee and a JTV",
+    "初めてのセブ島一人旅｜マニラ経由の初日と失敗": "My first solo trip to Cebu: a rough first day via Manila",
+    "ホーチミン": "Ho Chi Minh City",
+    "ホーチミン最後の夜とホテルの正直な感想": "Last night in Ho Chi Minh City, and an honest hotel review",
+    "ホーチミンのメトロに乗る｜ベンタインからタンカン、切符の失敗": "Riding the Ho Chi Minh City metro: Ben Thanh to Tan Cang, and a ticket mistake",
+    "グエンフエ通りからサイゴン川へ｜4人で歩いたホーチミンの夜": "Nguyen Hue to the Saigon River: a Ho Chi Minh City night with friends",
+    "ホーチミンでInsta360 X5を購入｜髙島屋と東京カメラ": "Buying an Insta360 X5 in Ho Chi Minh City: Takashimaya and Tokyo Camera",
+    "ブイビエンのバーMelioraとIVENUS｜飲み物の値段": "Meliora and IVENUS near Bui Vien: what the drinks cost",
+    "ホーチミンの老舗カラオケスナック「Forte」｜料金と4時間の夜": "Forte, a long-running karaoke snack bar in Ho Chi Minh City: prices and a four-hour night",
+    "ホーチミンの猫カフェとPizza 4P’s｜注文と値段": "A cat cafe and Pizza 4P's in Ho Chi Minh City: ordering and prices",
+    "レタントンのB2 Lounge Bar｜1時間80万ドンのカラオケ": "B2 Lounge Bar in Le Thanh Ton: karaoke at 800,000 dong an hour",
+    "ホーチミン空港からブイビエンへ｜入国審査39分と両替": "Ho Chi Minh City airport to Bui Vien: 39 minutes at immigration, and changing money",
+    "ホーチミン最終日｜味仙の台湾ラーメンと混み合う出国手続き": "Last day in Ho Chi Minh City: Misen's Taiwan ramen and a busy departure",
+    "レタントンのガールズバー「匠」｜料金の説明と会計": "Takumi, a girls' bar in Le Thanh Ton: how the prices work",
+    "ホーチミンの1泊1,100円の宿と「雅」のVIPルーム": "A 1,100-yen room and the VIP room at Miyabi in Ho Chi Minh City",
+    "ホーチミンのDJカフェとコンカフェに行った日": "A DJ cafe and a concept cafe in Ho Chi Minh City",
+    "ホーチミンのファンビッチャンで寿司と梅酒｜路地裏の失敗も": "Sushi and plum wine on Pham Viet Chanh, plus a back-alley mistake",
+    "ホーチミン空港から152番バスで市内へ｜5,000ドンの初日": "Ho Chi Minh City airport to downtown on bus 152 for 5,000 dong",
+    "ハノイ": "Hanoi",
+    "ハノイのカフェForemostと98Spa｜ミーディンの昼": "Foremost cafe and 98Spa: daytime in Hanoi's My Dinh",
+    "ハノイの個室ラウンジ「CUN CUN」｜ミーディンの夜": "CUN CUN, a private-room lounge in Hanoi's My Dinh",
+    "ハノイ・ミーディンのマッサージ店を取材した夜": "An evening visit to a massage shop in My Dinh, Hanoi",
+    "ハノイ・ノイバイ空港からミーディンへ｜バスを逃してGrabで32万ドン": "Noi Bai airport to My Dinh, Hanoi: missed the bus, took Grab for 320,000 dong",
+    "バンコクとパタヤ": "Bangkok and Pattaya",
+    "バンコクから空港へ電車で移動｜3泊5日タイ一人旅の最終日": "Bangkok to the airport by train: the last day of a five-day solo trip",
+    "バンコクのエカマイからナナへ｜初めての電車とラーメン、体調を崩した日": "Ekkamai to Nana in Bangkok: first train ride, ramen, and a day I fell ill",
+    "パタヤのタイガーパーク体験｜トラに触れてバンコクへ戻る日": "Tiger Park Pattaya: touching a tiger, then the bus back to Bangkok",
+    "パタヤの夜、バーで会った人と屋台へ行った話": "A Pattaya night: from a bar to a street stall with someone I had just met",
+    "パタヤからラン島へ日帰り｜フェリー30バーツとサマエビーチ": "Day trip from Pattaya to Koh Larn: the 30-baht ferry and Samae Beach",
+    "パタヤのソイ6とソイブッカオを歩く｜昼と夜の違い": "Walking Pattaya's Soi 6 and Soi Buakhao, by day and by night",
+    "バンコクからパタヤへバスで移動｜エカマイの窓口とホテル選び": "Bangkok to Pattaya by bus: the Ekkamai ticket window and picking a hotel",
+    "往復3万6,000円でバンコクへ｜北京乗り継ぎと深夜到着の初日": "Bangkok for 36,000 yen return: a Beijing layover and a late-night arrival",
+    "日本": "Japan",
+    "セブからの帰国便で会った2人を新宿へ案内した日": "Showing two passengers from my Cebu flight around Shinjuku",
+    "MoN Takanawaの歩き方｜屋上と水辺のテラスで休む": "A walk through MoN Takanawa: the rooftop and the waterside terrace",
+    "冬の金沢駅で寿司3軒を食べ歩き｜一人旅の値段": "Three sushi spots around Kanazawa Station in winter, with prices",
+    "ホーム": "Home",
+    "動画": "Videos",
+    "パンくず": "Breadcrumb",
+    "旅の動画を、場所から探す": "Find a travel video by place",
+    "86本、約28時間。気になる街を選ぶと、動画と一緒に料金や行き方も読めます。": "86 videos, about 28 hours. Pick a place to watch, then read the prices and directions.",
+    "YouTubeの新着 ↗": "Newest on YouTube ↗",
+    "旅の動画一覧｜マニラ・セブ・ホーチミン・ハノイ・タイ・日本": "Travel videos: Manila, Cebu, Ho Chi Minh City, Hanoi, Thailand and Japan",
+    "旅先ガイド": "Guides",
+    "KTVマップ": "KTV map",
+    "ブログ": "Blog",
+    "ゲーム": "Games",
+    "お問い合わせ": "Contact",
+    "本文へ移動": "Skip to content",
+    "とも旅ちゃんねる ホーム": "Tomo Travel Channel home",
+    "メインメニュー": "Main menu",
+    "ひとりで歩いた、旅の記録。": "Notes from travelling solo",
+    "とも旅ちゃんねる": "Tomo Travel Channel",
+    "パタヤ": "Pattaya",
+    "旅先": "Destinations",
+    "空港からマラテへ": "Airport to Malate",
+    "マラテの治安": "Safety in Malate",
+    "一人旅の実費": "What trips really cost",
+    "旅の準備": "Before you go",
+    "調べる": "Practical guides",
+    "マラテKTVマップ": "Malate KTV map",
+    "マラテのKTV料金": "KTV prices in Malate",
+    "セブのJTV料金": "JTV prices in Cebu",
+    "ホーチミンの夜": "Ho Chi Minh City at night",
+    "夜の街": "Night out",
+    "プロフィール": "Profile",
+    "店舗の動画取材": "Video coverage for venues",
+    "Webサイト制作": "Web design",
+    "サイトマップ": "Site map",
+    "プライバシーポリシー": "Privacy policy",
+    "このサイト": "About",
+    "楽しかったことも、うまくいかなかったことも。自分で歩いた旅を、動画と文章で。": "The good parts and the parts that went wrong: trips I walked myself, on video and in writing.",
+    "フッターメニュー": "Footer menu",
+    "© 2026 とも旅ちゃんねる": "© 2026 Tomo Travel Channel",
+    "ページの先頭へ ↑": "Back to top ↑"
+  }
 }
