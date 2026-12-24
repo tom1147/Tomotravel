@@ -2689,13 +2689,26 @@
     </image:image>
   </url>
   <url>
+    <loc>https://tomotravel-pm.com/games/nightwalker-2/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/games/media/nightwalker2-cover.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/games/media/nightwalker2-crew.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tomotravel-pm.com/games/</loc>
     <lastmod>2026-12-24</lastmod>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/tomo-game-v2-cover.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://tomotravel-pm.com/games/media/nightwalker-cover.webp</image:loc>
+      <image:loc>https://tomotravel-pm.com/games/media/nightwalker2-cover.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://tomotravel-pm.com/games/media/nightwalker2-malate.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://tomotravel-pm.com/games/media/music-cover.webp</image:loc>

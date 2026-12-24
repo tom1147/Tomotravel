@@ -613,7 +613,7 @@ def neon_prices(t):
 
 def refresh_games():
     """The game pages use the home page's header as it is; everything else on them is written by hand."""
-    for name in ('games/index', 'games/beat-tripper/index'):
+    for name in ('games/index', 'games/beat-tripper/index', 'games/nightwalker-2/index'):
         file = ROOT / f'{name}.html'
         text = file.read_text(encoding='utf-8')
         header = site_shell.cinema_header('games').split('\n', 1)[1]
