@@ -54,6 +54,7 @@ export const site = {
     },
     'nyanko-rush': {
       url: 'https://nyanko-rush.pages.dev/',
+      itch: 'https://tomotravel.itch.io/nyanko-rush',
       apk: 'https://nyanko-rush.pages.dev/NyankoRush.apk',
     },
   },
