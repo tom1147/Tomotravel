@@ -489,9 +489,9 @@ const works: RawWork[] = [
       {
         src: img('works/nyanko-rush/play.webp'),
         alt: l(
-          'Bengal tiger, lion and snow leopard selected in the cat collection',
-          'ネコ図鑑でベンガルトラ、ライオン、ユキヒョウを選んだ編成画面',
-          '猫咪图鉴中的队伍由孟加拉虎、狮子和雪豹组成',
+          'The UR Russian Blue captain, Bengal tiger and snow leopard with their individual traits in the cat collection',
+          'URに昇格した隊長ロシアンブルーと、ベンガルトラ、ユキヒョウの特性が並ぶネコ図鑑',
+          '图鉴中可查看已升至UR的俄罗斯蓝猫队长、孟加拉虎和雪豹各自的特性',
         ),
       },
       {
@@ -506,11 +506,11 @@ const works: RawWork[] = [
     text: {
       en: {
         name: 'Nyanko Rush!',
-        short: 'Guide a growing squad of cats through number gates and blast bosses with a rainbow beam.',
+        short: 'Choose two cats to join your captain. Their traits change what happens at each gate and in boss fights.',
         genre: '3D action runner (browser / Android)',
-        headline: 'From a Russian Blue to a Bengal tiger',
+        headline: 'Which two cats will you bring along?',
         summary:
-          'In v7.1.0, collecting a new cat makes the whole squad stronger. Drag to line up with a gate and shoot it to raise its number. Pick skills that fuse as you run. During boss fights, dodge the red zones and use Fever to turn your captain into a giant that fires a rainbow beam.',
+          'Each of the 30 cats in v7.2.0 has a unique trait. A Munchkin recruits an extra cat at every gate. A Bombay keeps the boss’s weak spot open longer. Raise your Russian Blue captain to SSR at level 5 and UR at level 10 for more shields and shots that pierce more enemies.',
         role: 'Game design and development, balance tuning, browser and Android versions',
         features: [
           '60 stages and 14 types of boss',
@@ -523,15 +523,15 @@ const works: RawWork[] = [
       },
       ja: {
         name: 'にゃんこラッシュ！',
-        short: '数字ゲートでネコを増やし、フィーバーの虹色ビームでボスに挑む縦画面の3Dアクションです。',
+        short: '隊長と仲間2匹で全60ステージに挑む3Dアクション。編成次第でゲートの報酬やボス戦の攻め方が変わります。',
         genre: '3Dラッシュアクション（ブラウザ / Android）',
-        headline: 'ロシアンブルーの隊長と、ベンガルトラを仲間にしよう',
+        headline: '隊長と走る2匹、どのネコを選ぶ？',
         summary:
-          'v7.1.0では、ネコ図鑑に新しい仲間が増えるほど軍団全体が強くなります。左右にドラッグして、くぐりたいゲートを狙いましょう。撃つと数字が増えるゲートもあります。道中はスキルの合体を狙い、ボス戦では赤い攻撃範囲をかわして、フィーバーで巨大化した隊長の虹色ビームを放ちましょう。',
+          'v7.2.0で全30種のネコに固有の特性が加わりました。マンチカンはゲートをくぐるたびに仲間を1匹増やし、ボンベイはボスの弱点が光る時間を0.6秒延ばします。隊長のロシアンブルーはLv5でSSR、Lv10でURに自動昇格。開幕のシールドが増え、弾がより多くの敵を貫通します。',
         role: 'ゲームの企画・開発、バランス調整、ブラウザ版・Android版の制作',
         features: [
           '全60ステージ、14種類のボス',
-          '実在するネコ30種類。最高レアのURはピューマ、ユキヒョウ、ライオン、ベンガルトラの4種類',
+          '全30種のネコに固有の特性。ネコ図鑑で編成を選び、バトル中はポーズ画面で効果を確認',
           '18種類のスキルと8種類の合体スキル。スロットで777がそろうとフィーバーが満タンに',
           '今日のお題、エンドレスモード、8種類のエンディング図鑑',
           '日本語・英語をワンタップで切り替え',
@@ -540,11 +540,11 @@ const works: RawWork[] = [
       },
       zh: {
         name: 'Nyanko Rush!',
-        short: '带领猫群穿过数字门，发动狂热模式，用彩虹光束迎战Boss。',
+        short: '从30种猫咪中挑选两名队友，和队长一起闯过60关。队友的特性会改变过门奖励和对战Boss的策略。',
         genre: '3D动作跑酷（浏览器 / 安卓）',
-        headline: '从俄罗斯蓝猫到孟加拉虎',
+        headline: '选哪两只猫和队长一起出发？',
         summary:
-          '在v7.1.0中，图鉴里每增加一只新猫，整个队伍就会变强。左右拖动猫群，瞄准前方的数字门，射击可以提高门上的数值。途中选择能融合的技能，迎战Boss时避开红色预警区，发动狂热模式，让队长变大并发射彩虹光束。',
+          'v7.2.0为全部30种猫咪加入了专属特性。曼基康猫每通过一道门就能多招募一只猫，孟买猫则能延长Boss弱点的显示时间。俄罗斯蓝猫队长在5级时自动晋升为SSR，10级时升至UR。每次晋升都会增加开场护盾，让子弹穿透更多敌人。',
         role: '游戏策划与开发、数值平衡调整、浏览器版与安卓版制作',
         features: [
           '共60关、14种Boss',
