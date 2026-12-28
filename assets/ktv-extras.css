@@ -13,7 +13,7 @@
 
 @media (min-width: 921px) and (max-width: 1230px) {
   #header .nav-menu .nav-icon { display: none !important; }
-  #header .nav-menu :is(a, .nav-games summary) { padding-inline: 7px !important; }
+  #header .nav-menu li a { padding-inline: 7px !important; }
 }
 
 /* Price comparison, in the same frame as the map above it. */

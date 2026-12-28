@@ -110,7 +110,7 @@ def cinema_header(current='', lang='ja', alternate='/'):
     source = (Path(__file__).resolve().parents[1] / 'index.html').read_text(encoding='utf-8')
     text = re.search(r'<header id="header">.*?</header>', source, re.S)[0]
     text = re.sub(r'>\s+<', '><', text).replace('href="#destinations"', 'href="/videos/"').replace('href="#', 'href="/#').replace(ORIGIN + '/"', '/"').replace(f'href="{ORIGIN}/', 'href="/')
-    target = {'guide': '/guide/', 'ktv': '/ktv/indexktv', 'videos': '/videos/', 'contact': '/#contact'}.get(current)
+    target = {'guide': '/guide/', 'ktv': '/ktv/indexktv', 'videos': '/videos/', 'games': '/games/', 'contact': '/#contact'}.get(current)
     if target:
         text = text.replace(f'href="{target}"', f'href="{target}" aria-current="page"', 1)
     if lang == 'en':
